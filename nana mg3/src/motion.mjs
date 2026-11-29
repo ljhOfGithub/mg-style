@@ -1,0 +1,14 @@
+import './vendor/mg-motion.js';
+const M=globalThis.BlackGoldMotion;
+export const {clamp,phase,track,smoothTrack}=M;
+export function sceneAt(frame,config){return config.scenes.find(s=>frame>=s.frames[0]&&frame<s.frames[1]);}
+export function workbenchState(f,options={}){f=f-(options.from??25)+25;return {x:M.track([[25,670],[36,590],[49,150],[61,50],[74,10]],f),y:M.track([[25,140],[38,90],[60,60]],f),scale:M.track([[25,.85],[38,1],[60,1.03]],f),opacity:M.phase(f,25,7)*(1-M.phase(f,options.windowFadeStart??62,options.windowFadeFrames??12)),messageOpacity:1-M.phase(f,options.messageFadeStart??48,options.messageFadeFrames??13),sidebarOpacity:1-M.phase(f,options.sidebarFadeStart??60,options.sidebarFadeFrames??12),shellOpacity:1-M.phase(f,options.shellFadeStart??48,options.shellFadeFrames??13)};}
+export function stackCardState(f,i,options={}){f=f-(options.from??199)+199;if(!Number.isInteger(i)||i<0||i>=(options.count??8))throw Error('叠栈索引须为0–7');const spread=M.phase(f,options.spreadStart??199,options.spreadFrames??9),gather=M.phase(f,options.gatherStart??242,options.gatherFrames??24,options.gatherCurve??'inOutCubic');return {id:i,x:(options.x??660)+i*(options.stepX??42)*spread*(1-gather),y:(options.y??620)-i*(options.stepY??36)*spread*(1-gather),opacity:M.phase(f,options.spreadStart??199,options.spreadFrames??7)*(i===0||options.fadeBack===false?1:1-gather)*(options.exitStart!==undefined?1-M.phase(f,options.exitStart,options.exitFrames??2):1),scale:1,rotate:0};}
+export function dualCardState(f,s,index){const start=s.frames[0]+(index?11:2),end=s.frames[1];const k=M.phase(f,start,13);return {x:index?1300:90,y:470+28*(1-k),opacity:k*(1-M.phase(f,end-8,8)),scale:1};}
+export function gridGroupState(f,s){return {opacity:M.phase(f,s.frames[0],9),y:0,scale:1};}
+export function toolWindowState(f,s){return {opacity:M.phase(f,s.frames[0],5),x:1310,y:175,scale:1};}
+export function comparisonState(f,keys){return M.clamp(M.smoothTrack(keys,f));}
+export function captionAt(seconds,config){const f=Math.round(seconds*config.fps);return config.captions?.find(x=>Number.isInteger(x.from)&&Number.isInteger(x.to)?f>=x.from&&f<x.to:seconds>=x.start&&seconds<x.end)?.text||'';}
+export function validateConfig(c){if(c.width!==1920||c.height!==1080||c.fps!==30)throw Error('本模板以1920×1080/30fps为坐标系');let next=0;for(const s of c.scenes){if(s.frames[0]!==next||s.frames[1]<=next)throw Error('全片时间线有缺口或重叠');next=s.frames[1];}if(next!==981)throw Error('来源必须完整覆盖981帧');for(const m of c.media){const [x,y,r,b]=m.crop;if(x<0||y<0||r>1920||b>1080||r<=x||b<=y||m.rate!==1)throw Error('媒体裁切/原速错误');if((r-x)*(b-y)>=1920*1080*.8)throw Error('禁止整幅源画面套壳');}return true;}
+
+export function workbenchItemState(f,i,options={}){f=f-(options.from??25)+25;const starts=options.itemTextFrames||[36,39,42,45];return{iconOpacity:M.phase(f,(options.itemIconFrames||starts)[i],4),textOpacity:M.phase(f,starts[i],options.itemTextDuration??5)};}

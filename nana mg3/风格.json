@@ -1,0 +1,30 @@
+{
+  "format": "personal-mg-style@1",
+  "id": "nana mg3",
+  "name": "nana mg3",
+  "version": "1.0.0",
+  "engine": "frame-functions",
+  "distribution": "public-components",
+  "project_type": "frame-function-components",
+  "project": ".",
+  "component_library": "components",
+  "component_catalog": "components/catalog.json",
+  "component_count": 6,
+  "scene_count": 14,
+  "example_count": 6,
+  "default_config": "config/remix-v2.json",
+  "preview": "previews/comparison.mp4",
+  "verify_command": [
+    "node",
+    "tools/verify.mjs"
+  ],
+  "reference_source": {
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7670130339578183418",
+    "video_id": "7670130339578183418",
+    "title": "两个Skill提升AI审美",
+    "verification": "既有原制作工程的本地参考片、来源记录及32.7秒完整源分析；未取得原作者工程",
+    "recorded_on": "2026-11-29",
+    "rights": "参考作品链接仅说明可见动作分析来源，不代表取得原视频、声音、角色或真实界面媒体的再分发授权。"
+  }
+}

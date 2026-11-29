@@ -1,0 +1,12 @@
+{
+  "motion_sha256": "427e612a79e7c2f27d02532a895851b2693576c459f90600143a282f1f90a5e7",
+  "style_sha256": "4b8294ecd915548e3d29d2af26346240fd1c3cffc8c7debd20c7a743f2f28a42",
+  "motion_and_style_bytes_unchanged": true,
+  "source_version": "ai-aesthetics-1 v2-r2",
+  "public_changes": [
+    "私人角色图片改为可选actorImage插槽",
+    "移除私有来源元数据和真实案例媒体依赖",
+    "发布通用配置、构建与中文接口"
+  ],
+  "reference_media_published": false
+}
