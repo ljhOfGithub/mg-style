@@ -1,0 +1,14 @@
+{
+  "format": "lizhi-component@1",
+  "component": "06-makers",
+  "duration": 5.8,
+  "content": {
+    "brand": "Data",
+    "caseLabel": "流程示例"
+  },
+  "media": {
+    "actor": "assets/placeholders/actor-alt.svg",
+    "app-case": "assets/placeholders/media.svg",
+    "github-case": "assets/placeholders/media.svg"
+  }
+}

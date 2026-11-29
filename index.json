@@ -97,6 +97,18 @@
       "scene_count": 7,
       "example_count": 2,
       "reference_url": "https://www.xiaohongshu.com/explore/6aec5391000000001a020dad"
+    },
+    {
+      "id": "lizhi-ai-mg-1",
+      "name": "栗知AI mg 1",
+      "version": "1.0.0",
+      "path": "lizhi-ai-mg-1",
+      "engine": "hyperframes",
+      "recreation_compositor": "hypit",
+      "scene_count": 20,
+      "component_count": 20,
+      "distribution": "public-components",
+      "reference_url": "https://www.douyin.com/video/7709356610077871403"
     }
   ]
 }

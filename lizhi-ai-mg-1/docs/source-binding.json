@@ -1,0 +1,13 @@
+{
+  "reference_url": "https://www.douyin.com/video/7709356610077871403",
+  "implementation": "已批准v5场景源码独立提取并参数化；不是原作者工程",
+  "source_hashes": {
+    "tools/first-scenes.mjs": "d5ea3197b811b49be01dec7882a39a65f3ceb91748fad5109dcef787c68d6227",
+    "tools/second-scenes.mjs": "20326edbfdf6759c624bb827c3a56715aa33f841d31e1733a777dcd2d3d58ce3",
+    "packages/orca-scenes/src/render.mjs": "a8ac7e529f1df66910c1c571bf3043ad7a2a4786329839eb3ed311a048a52055"
+  },
+  "runtime_origin": "RefMG，mg-styles-15 01-flat-vector @3164c24e188899fd79b155124cfa7eefc7a906e9",
+  "media_policy": "公开默认仅自绘SVG、OFL字体、保留版权头GSAP与通用预览；不含任何音频、个人角色、原片或第三方案例",
+  "latest_fix": "20-outro指针单个move保持389,558，去除同时间to0,0冲突；其余19组件不改",
+  "share_url": "https://v.douyin.com/G2i_HWudFd8/"
+}

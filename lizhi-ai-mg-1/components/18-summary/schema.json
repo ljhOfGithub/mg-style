@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "三功能回收工作台",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "18-summary"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "labels": {
+          "description": "当前场景实际消费的 labels 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "三点带走"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "● ● ●"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": " ◉ Flow · 工作台"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "01"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "总管派活"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✳ · ›_ · A"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "02"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "工作区各改各的"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "▱ A　▱ B　▱ C"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "03"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "改动逐行审查"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "☆ 一个工作台"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

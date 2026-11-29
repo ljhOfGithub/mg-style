@@ -1,0 +1,148 @@
+{
+  "components": 20,
+  "default_text_duration_combinations": 60,
+  "task_data_variants": 4,
+  "standalone_export": true,
+  "rows": [
+    {
+      "component": "01-opening",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "02-brand",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "03-screen-tease",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "04-counter",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "05-timeline",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "06-makers",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "07-switching",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "08-gather",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "09-platforms",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "10-feature-cloud",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "11-manager",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "12-worktrees",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "13-conflict",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "14-isolated",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "15-diff",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "16-toggle",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "17-behind",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "18-summary",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "19-url",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    },
+    {
+      "component": "20-outro",
+      "default": true,
+      "text_variant": true,
+      "duration_variant": true,
+      "reject_unknown": true
+    }
+  ]
+}

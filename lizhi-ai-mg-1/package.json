@@ -1,0 +1,13 @@
+{
+  "name": "lizhi-ai-mg-1",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "栗知AI mg 1：20个独立参数化Hyperframes场景组件",
+  "scripts": {
+    "test": "node tests/behavior.mjs",
+    "build": "node scripts/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "package": "node scripts/package.mjs"
+  }
+}

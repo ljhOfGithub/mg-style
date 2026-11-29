@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "软件、MIT与三系统",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "09-platforms"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "freeLabel": {
+          "description": "当前场景实际消费的 freeLabel 参数"
+        },
+        "license": {
+          "description": "当前场景实际消费的 license 参数"
+        },
+        "licenseLabel": {
+          "description": "当前场景实际消费的 licenseLabel 参数"
+        },
+        "platformIcons": {
+          "description": "当前场景实际消费的 platformIcons 参数"
+        },
+        "platforms": {
+          "description": "当前场景实际消费的 platforms 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "LICENSE"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "MIT"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "♧ 开源免费"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "macOS"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Windows"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Linux"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

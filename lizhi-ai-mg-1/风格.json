@@ -1,0 +1,34 @@
+{
+  "format": "personal-mg-style@1",
+  "id": "lizhi-ai-mg-1",
+  "name": "栗知AI mg 1",
+  "version": "1.0.0",
+  "engine": "hyperframes",
+  "distribution": "public-components",
+  "project_type": "frame-function-components",
+  "component_api": "buildScene返回HTML/events/customFrame；paused GSAP时间线，由Hyperframes逐帧寻址",
+  "project": ".",
+  "component_library": "components",
+  "component_catalog": "components/catalog.json",
+  "component_count": 20,
+  "scene_count": 20,
+  "example_count": 2,
+  "default_config": "examples/default.json",
+  "preview": "docs/preview-makers/contact-sheet.jpg",
+  "verify_command": [
+    "node",
+    "tools/verify.mjs"
+  ],
+  "scope": "20种可独立导出的HTML/GSAP参数组件；仅通用SVG/截图占位及源码许可，无音频、私人角色、原片或第三方案例媒体",
+  "reference_source": {
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7709356610077871403",
+    "share_url": "https://v.douyin.com/G2i_HWudFd8/",
+    "video_id": "7709356610077871403",
+    "author": "栗知AI",
+    "title": "同时指挥好几个AI干活还不打架，12万星开源工具",
+    "verification": "用户分享短链解析到正式作品号；页面作者/标题、完整3482帧原片及半秒OCR交叉核对；未取得原作者工程",
+    "recorded_on": "2026-11-30",
+    "rights": "来源链接仅说明可见动作和风格分析依据；不授予原片、原声、人物或第三方案例再分发许可。"
+  }
+}

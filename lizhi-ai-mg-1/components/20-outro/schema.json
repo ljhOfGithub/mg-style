@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "自有角色与三操作",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "20-outro"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "description": "当前场景实际消费的 actions 参数"
+        },
+        "bye": {
+          "description": "当前场景实际消费的 bye 参数"
+        },
+        "channel": {
+          "description": "当前场景实际消费的 channel 参数"
+        },
+        "first": {
+          "description": "当前场景实际消费的 first 参数"
+        },
+        "url": {
+          "description": "当前场景实际消费的 url 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "◉"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "继续一起看开源工具"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "☆ 下期见"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "开源工具笔记"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "觉得有用，"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "点赞"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": " · "
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "收藏"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": " · "
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "关注"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "♡"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "点赞"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "☆"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "收藏"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "＋"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "关注"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 已关注"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

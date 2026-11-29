@@ -1,0 +1,407 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "环形任务卡与中心两级强调",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "01-opening"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "conflictCode": {
+          "description": "当前场景实际消费的 conflictCode 参数"
+        },
+        "eyebrow": {
+          "description": "当前场景实际消费的 eyebrow 参数"
+        },
+        "hook": {
+          "description": "当前场景实际消费的 hook 参数"
+        },
+        "managerText": {
+          "description": "当前场景实际消费的 managerText 参数"
+        },
+        "punch": {
+          "description": "当前场景实际消费的 punch 参数"
+        },
+        "relayText": {
+          "description": "当前场景实际消费的 relayText 参数"
+        },
+        "series": {
+          "description": "当前场景实际消费的 series 参数"
+        },
+        "tasks": {
+          "description": "当前场景实际消费的 tasks 参数"
+        },
+        "terminalCode": {
+          "description": "当前场景实际消费的 terminalCode 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        },
+        "tools": {
+          "description": "当前场景实际消费的 tools 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✳"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Claude Code"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "总管"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "目标：制作工具介绍"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "● 合并冲突"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "运行中"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "同时在跑的 AI "
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "实时"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "0"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "个"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "○"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "拆任务"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "○"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "派给 Codex"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "○"
+        },
+        "txt_017": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "收结果"
+        },
+        "txt_018": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "○"
+        },
+        "txt_019": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "剪辑成片"
+        },
+        "txt_020": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "A"
+        },
+        "txt_021": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Antigravity"
+        },
+        "txt_022": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "写稿"
+        },
+        "txt_023": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "口播稿 · 第 3 版"
+        },
+        "txt_024": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "人成了传话筒"
+        },
+        "txt_025": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "已生成 5 段 · 等待拍板"
+        },
+        "txt_026": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "逐行对比 · orchestrator.ts"
+        },
+        "txt_027": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "function split(goal) {"
+        },
+        "txt_028": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "− return [goal]"
+        },
+        "txt_029": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "+ return plan(goal)"
+        },
+        "txt_030": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "+   .map(dispatch)"
+        },
+        "txt_031": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "}"
+        },
+        "txt_032": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "工作区 · worktree"
+        },
+        "txt_033": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "main/"
+        },
+        "txt_034": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "wt-拆视频/"
+        },
+        "txt_035": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "wt-查资料/"
+        },
+        "txt_036": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "wt-写稿/"
+        },
+        "txt_037": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "今日推荐"
+        },
+        "txt_038": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "爆"
+        },
+        "txt_039": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "火"
+        },
+        "txt_040": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "的"
+        },
+        "txt_041": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "开"
+        },
+        "txt_042": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "源"
+        },
+        "txt_043": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "项"
+        },
+        "txt_044": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "目"
+        },
+        "txt_045": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "同时指挥好几个 AI 干活"
+        },
+        "txt_046": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "还不让它们打架"
+        },
+        "txt_047": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "GITHUB 开源推荐 · EP01"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {
+            "#orbit-claude-copy": {
+              "type": "string",
+              "default": "目标：制作工具介绍\n拆成 3 个任务\n→ 派给 Codex × 2\n→ 写稿交给 Antigravity"
+            },
+            "#orbit-conflict-code": {
+              "type": "string",
+              "default": "<<<<<<< agent-1\nconst plan = split(goal)\n=======\nconst plan = [goal]\n>>>>>>> agent-2"
+            },
+            "#orbit-codex-code": {
+              "type": "string",
+              "default": "$ codex exec \"拆对标视频\"\n› 核对任务边界\n› 输出 拆解.md"
+            }
+          }
+        },
+        "counters": {
+          "type": "object",
+          "properties": {
+            "#orbit-count": {
+              "type": "number",
+              "default": 3
+            }
+          }
+        },
+        "bars": {
+          "type": "object",
+          "properties": {
+            "#orbit-tree-bar-0": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.98
+            },
+            "#orbit-tree-bar-1": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.74
+            },
+            "#orbit-tree-bar-2": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.5
+            },
+            "#orbit-tree-bar-3": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.89
+            }
+          }
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

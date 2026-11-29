@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "搜索到行级反馈",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "15-diff"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "description": "当前场景实际消费的 code 参数"
+        },
+        "feedback": {
+          "description": "当前场景实际消费的 feedback 参数"
+        },
+        "filename": {
+          "description": "当前场景实际消费的 filename 参数"
+        },
+        "searchLabel": {
+          "description": "当前场景实际消费的 searchLabel 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "03 逐行审查"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "不用满项目翻"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "● ● ●"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "◉ Flow"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "src/dispatch.ts"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "+4 −2"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "12"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "function dispatch(task) {"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "13"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  const worker = pickAgent(task);"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "14 −"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  await worker.run(task);"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "14 +"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  const out = await worker.run(task);"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "15 +"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  report(out);"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "16"
+        },
+        "txt_017": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  return worker.id;"
+        },
+        "txt_018": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "17 −"
+        },
+        "txt_019": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  cache.set(task.id, true);"
+        },
+        "txt_020": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "17 +"
+        },
+        "txt_021": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "  cache.set(task.id, out);"
+        },
+        "txt_022": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "18"
+        },
+        "txt_023": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "}"
+        },
+        "txt_024": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "+"
+        },
+        "txt_025": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "⊞ diff"
+        },
+        "txt_026": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "这里要存结果，不是 true"
+        },
+        "txt_027": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_ Codex"
+        },
+        "txt_028": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 已收到"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {
+            "#s-feedback-text": {
+              "type": "string",
+              "default": "这里要存结果，不是 true"
+            }
+          }
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}
