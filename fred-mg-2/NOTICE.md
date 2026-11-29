@@ -5,3 +5,5 @@
 基础插值与对象相位改编自 [mg-styles-15 的 flat-vector 演示](https://github.com/Vincentwei1021/mg-styles-15/tree/3164c24e188899fd79b155124cfa7eefc7a906e9/demos/01-flat-vector)。固定版本为 `3164c24e188899fd79b155124cfa7eefc7a906e9`，保留 [MIT 许可](LICENSE-MG-styles-15.txt)。本片实际使用的是独立对象相位、线性插值与父子分组；没有直接搬用演示中的弹跳或不存在于参考片的循环。
 
 当前重做选用Orbitron 900近似宽斜英文标题，正文采用NotoBold；没有认证原片使用了这些字体，也不声称取得原作者字体或工程。公开目录现有字体分别保留 [Noto OFL](assets/fonts/Noto-OFL.txt)、[Smiley Sans OFL](assets/fonts/SmileySans-OFL.txt)。公开包已附[Orbitron字体](assets/fonts/Orbitron-variable.ttf)与[对应OFL](assets/fonts/Orbitron-OFL.txt)，字体字节与当前实现绑定。GSAP 使用其发行包原许可；仓库的 MIT 不替代第三方许可。示例数值仅用于演示模板参数，不代表当前排行榜或使用效果。
+
+2026-11-29纠正：以上mg-styles-15引用说明旧插值代码的实际出处，许可和历史记录继续保留；它不作为原视频MG风格或动作的提取依据。当前源视频提取尚未完成，后续只能以原片对象、分组、构图和真实变化为视觉依据。

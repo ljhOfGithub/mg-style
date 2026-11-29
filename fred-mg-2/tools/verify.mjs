@@ -6,5 +6,5 @@ if(c.frames!==7872||c.width!==1080||c.height!==1920)throw Error('原时序示例
 if(Object.keys(c.media??{}).length||c.captions.length)throw Error('公开示例不得分发原片媒体或口播');
 if(meta.reference_source.url!=='https://www.douyin.com/video/7712675882543975689')throw Error('参考来源错误');
 if(source.events.length!==96)throw Error('原片事件记录不完整');
-execFileSync(process.execPath,['--test','tests/motion.test.mjs'],{cwd:root,stdio:'inherit'});
-console.log(JSON.stringify({status:'SOURCE_CHECKED',scenes:c.scenes.length,events:source.events.length,visual_status:meta.review_status},null,2));
+execFileSync(process.execPath,['--test','tests/motion.test.mjs','tests/extraction-status.test.mjs'],{cwd:root,stdio:'inherit'});
+console.log(JSON.stringify({status:'STRUCTURE_CHECKED_NOT_EXTRACTION_APPROVAL',scenes:c.scenes.length,events:source.events.length,visual_status:meta.review_status},null,2));
