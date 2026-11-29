@@ -4,7 +4,7 @@
 
 ## 风格目录
 
-| 风格 | 内容 | 入口 | 原视频抖音来源 |
+| 风格 | 内容 | 入口 | 原视频来源 |
 |---|---|---|---|
 | fred mg 1 | 黑白紫工作流风格，23个独立参数组件、148项动作事件、单组件预览与本地编辑器 | [打开风格文件夹](fred-mg-1/) · [使用说明](fred-mg-1/README.md) | [原视频](https://www.douyin.com/video/7711624059825491263) |
 | nana mg1 | 深蓝青紫讲解风格，15个独立参数组件、30段原示例、单组件预览与构建 | [打开风格文件夹](nana-mg-1/) · [使用说明](nana-mg-1/README.md) | [原视频](https://www.douyin.com/video/7667501595546180473) |
@@ -13,11 +13,12 @@
 | houzi mg2 | 11个纸格、闭环、流水线与卡片组件族，4个独立预览 | [打开风格文件夹](<houzi mg2/>) · [使用说明](<houzi mg2/README.md>) | [原视频](https://www.douyin.com/video/7677862342813617444) |
 | fred mg2 | 暖金黑底榜单风格，43场原时序组件、96项来源事件，已按专用Python审片修订 | [打开风格文件夹](fred-mg-2/) · [使用说明](fred-mg-2/README.md) | [原视频](https://www.douyin.com/video/7712675882543975689) |
 | nana mg3 | 6类工作台、叠栈、数据双卡、拖动对比、六宫格与仪表盘组件，独立配置和预览 | [打开风格文件夹](<nana mg3/>) · [使用说明](<nana mg3/README.md>) | [原视频](https://www.douyin.com/video/7670130339578183418) |
+| v2code mg 1 | 7个数值、分镜、配音、代码、字幕、汇流与反馈组件，2条独立预览 | [打开风格文件夹](v2code-mg-1/) · [使用说明](v2code-mg-1/README.md) | [原视频](https://www.xiaohongshu.com/explore/6aec5391000000001a020dad) |
 
 ## 添加新风格
 
 1. 在根目录新建风格文件夹，例如 `my-next-style/`，专属文件均放在其中。
-2. 在`风格.json`的`reference_source`登记原视频抖音正式链接、作品号和核实依据，并在`README.md`展示该链接；根目录`index.json`同步`reference_url`。来源链接不代表第三方素材可再分发。
+2. 在`风格.json`的`reference_source`登记原视频所在平台的正式链接、作品号和核实依据，并在`README.md`展示该链接；根目录`index.json`同步`reference_url`。来源链接不代表第三方素材可再分发。
 3. 在该文件夹提供 `README.md`、`风格.json`、模板工程与来源许可；风格 Skill、测试和预览图也放在同一文件夹。
 4. 在根目录[index.json](index.json)登记相对根目录的路径，并在上方风格目录添加入口。
 5. 运行 `python tools/verify_repository.py` 核对配置、默认构建、基线文件与文档链接。

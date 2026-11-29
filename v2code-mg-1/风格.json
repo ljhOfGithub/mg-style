@@ -1,0 +1,31 @@
+{
+  "format": "personal-mg-style@1",
+  "id": "v2code-mg-1",
+  "name": "v2code mg 1",
+  "version": "1.0.0",
+  "engine": "frame-functions",
+  "distribution": "public-components",
+  "project_type": "frame-function-components",
+  "project": ".",
+  "component_library": "components",
+  "component_catalog": "components/catalog.json",
+  "component_count": 7,
+  "scene_count": 7,
+  "example_count": 2,
+  "default_config": "examples/demo.json",
+  "preview": "previews/pipeline.mp4",
+  "verify_command": [
+    "node",
+    "tools/verify.mjs"
+  ],
+  "reference_source": {
+    "platform": "xiaohongshu",
+    "url": "https://www.xiaohongshu.com/explore/6aec5391000000001a020dad",
+    "video_id": "6aec5391000000001a020dad",
+    "author": "v2code",
+    "title": "Codex装上这4个Skill，剪视频从3h变5分钟",
+    "verification": "已有完整本地原片、平台作品标题与来源记录核对；未取得原作者工程",
+    "recorded_on": "2026-11-29",
+    "rights": "参考作品链接仅说明可见运动来源；不代表取得原片、原声或品牌素材的再分发授权。"
+  }
+}

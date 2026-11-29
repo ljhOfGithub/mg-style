@@ -1,0 +1,123 @@
+{
+  "styleId": "v2code-mg-1",
+  "engine": "shared-frame-api",
+  "sourceMediaRequired": false,
+  "components": [
+    {
+      "id": "hook",
+      "name": "耗时对比和四分支",
+      "stateFunction": "hookState",
+      "renderer": "src/render.mjs",
+      "parameters": "heading/oldValue/oldLabel/newValue/newLabel/hub/tag/newCardAt/newCardDuration",
+      "actionStructure": "数字增长→红划线→中枢和四图标错峰→结果卡→四分支连线→标签",
+      "limits": "四工具固定；数字和文案可换",
+      "build": "node tools/build.mjs --config examples/demo.json --component hook --out builds/component-hook",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        0,
+        272
+      ]
+    },
+    {
+      "id": "storyboard",
+      "name": "主题到分镜和时间线",
+      "stateFunction": "storyboardState",
+      "renderer": "src/render.mjs",
+      "parameters": "inputLabel/topic/shots[{label,duration}]/file/inputAt/cardsAt/timelineAt/linksAt/linkDuration/cardStagger/cardDuration",
+      "actionStructure": "输入主题→四条曲线和卡片错峰展开→按时长加权分段→完成勾",
+      "limits": "四分镜，正数时长；非动态软件界面",
+      "build": "node tools/build.mjs --config examples/demo.json --component storyboard --out builds/component-storyboard",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        272,
+        477
+      ]
+    },
+    {
+      "id": "voice",
+      "name": "打字到波形与三滑杆",
+      "stateFunction": "voiceState/waveform",
+      "renderer": "src/render.mjs",
+      "parameters": "draft/controls/result/typeAt/sliderBase/sliderSwing/waveAmplitude/textAt/typeDuration/waveAt/sliderStarts/sliderFrameKeys",
+      "actionStructure": "文本逐字出现→箭头→连续波形→三滑杆错峰→结果标签",
+      "limits": "三调节项；波形为示意，不取源像素",
+      "build": "node tools/build.mjs --config examples/demo.json --component voice --out builds/component-voice",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        477,
+        708
+      ]
+    },
+    {
+      "id": "code",
+      "name": "代码到三素材和渲染条",
+      "stateFunction": "codeState",
+      "renderer": "src/render.mjs",
+      "parameters": "lines/assets/command/assetBoxAt/assetBoxDuration/assetsAt/assetStagger/assetDuration",
+      "actionStructure": "代码块和逐字写入→三素材依次出现→终端条从0到100%",
+      "limits": "三素材；显示Remotion不代表用其渲染",
+      "build": "node tools/build.mjs --config examples/demo.json --component code --out builds/component-code",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        708,
+        911
+      ]
+    },
+    {
+      "id": "captions",
+      "name": "波形到定时词块和高亮",
+      "stateFunction": "captionState/waveform",
+      "renderer": "src/render.mjs",
+      "parameters": "tokens[{text,time}]/method/result/waveAmplitude/wordFrameStarts/wordFrames/highlightFrameStarts/highlightFrames/playheadFrames/timeDigits",
+      "actionStructure": "紫色波形→六词块错峰出现与时间戳→指定词高亮→结果标签",
+      "limits": "六词块固定两排；与下方独立口播字幕分开",
+      "build": "node tools/build.mjs --config examples/demo.json --component captions --out builds/component-captions",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        911,
+        1101
+      ]
+    },
+    {
+      "id": "pipeline",
+      "name": "乱连软件到四节点和批量",
+      "stateFunction": "hubState",
+      "renderer": "src/render.mjs",
+      "parameters": "title/oldNodes/oldLabel/hub/batchCount/countPrefix/countSuffix/toolsAt/toolStagger/toolDuration/linksAt/linkStagger/linkDuration/paths/markersAt/markerPeriod/markerPhases/birthFrames/settleFrames/entryDy/countAt",
+      "actionStructure": "五软件和红连线→旧网退暗与中心出现交棒→四节点和连线→逐条输出与计数",
+      "limits": "五旧节点、四工具、六列输出，1至12条；超出数量需改布局",
+      "build": "node tools/build.mjs --config examples/demo.json --component pipeline --out builds/component-pipeline",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        1101,
+        1339
+      ]
+    },
+    {
+      "id": "outro",
+      "name": "四工具和评论收藏",
+      "stateFunction": "calloutState",
+      "renderer": "src/render.mjs",
+      "parameters": "title/prompt/keyword/save/characterFrames/starAt/starDuration/starPulseFrames/starPulseDuration",
+      "actionStructure": "四图标错峰→评论框→关键词打字→收藏条→星形描边转填充",
+      "limits": "仅原片已有CTA，不增用户动作",
+      "build": "node tools/build.mjs --config examples/demo.json --component outro --out builds/component-outro",
+      "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer",
+      "sourceFrames": [
+        1339,
+        1527
+      ]
+    }
+  ],
+  "shared": [
+    "七阶段指示点",
+    "背景固定格网",
+    "单套独立口播字幕含关键词",
+    "底部真实时间进度"
+  ],
+  "status": "public_components_with_known_visual_residuals",
+  "version": "2.0.0",
+  "primaryCompositor": "host-integration",
+  "independentRenderer": "hyperframes",
+  "sharedFrameAPI": "src/frame-renderer.mjs#createFrameRenderer"
+}

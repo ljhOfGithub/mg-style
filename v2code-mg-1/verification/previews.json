@@ -1,0 +1,30 @@
+{
+  "previews": [
+    {
+      "component": "voice",
+      "video": "previews/voice.mp4",
+      "sha256": "d4d7687d9b3a13d76999043da020efa7535271338e4b289a86f59dd76a8f7b31",
+      "engine": "hyperframes",
+      "frames": 231,
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "ocr": "verification/voice-ocr.json",
+      "half_second_and_last_ocr_samples": 17,
+      "review_scope": "每半秒和末帧各17点实际复核，未见阻断或旧口播残留；不代表所有帧审美完全一致"
+    },
+    {
+      "component": "pipeline",
+      "video": "previews/pipeline.mp4",
+      "sha256": "27130a4ba935726f70ef35ffc118c4ee4b639c49afc6dcc5c2bbfce4aadb68a2",
+      "engine": "hyperframes",
+      "frames": 238,
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "ocr": "verification/pipeline-ocr.json",
+      "half_second_and_last_ocr_samples": 17,
+      "review_scope": "每半秒和末帧各17点实际复核，未见阻断或旧口播残留；不代表所有帧审美完全一致"
+    }
+  ]
+}

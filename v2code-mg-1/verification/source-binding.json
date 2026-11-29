@@ -1,0 +1,18 @@
+{
+  "scope": "公开组件与已验证绘制源码相同；示例内容改为通用配置，内部原片/原声/对比及个人历史未分发",
+  "source_code_sha256": {
+    "src/motion.mjs": "bec769e68d5a97feb6e9fe868bb2495cbdff38d521a7f9636bf90dff95259ef7",
+    "src/render.mjs": "ab3f3c0aad8428ab4b3e64b4d754a1b1c3069173ecc40fe3c1a2d3594674ac03",
+    "src/runtime.mjs": "5d21424a127a0eb9cd071fa7e699f312b30bc7780cc9b202677fbc032e3bd95f",
+    "src/frame-renderer.mjs": "28732096c3f8125afb75df6840c2b52ba8d457ef65f168f80b2e1d4106358e8b",
+    "src/style.css": "0289b6e2b58c661d962d746e6d4ae2fcc053a11c55f5a58638b5e263d0d10dc5"
+  },
+  "demo_changes": [
+    "styleId改为公开名称",
+    "移除来源文件SHA与轨道尾长等内部元数据"
+  ],
+  "source_pixels_used": false,
+  "original_audio_included": false,
+  "publication_rerendered_video": false,
+  "public_tests": "通用内容覆盖原状态测试及本轮中间过程回归，未分发原口播配置"
+}
