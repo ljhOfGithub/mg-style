@@ -8,6 +8,7 @@ import sys
 import tempfile
 import subprocess
 from verify_sources import verify_sources
+from verify_public_audio import verify_public_audio
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +34,7 @@ def main():
         if meta.get('project_type') == 'frame-function-components':
             assert meta['component_count'] == style['component_count']
             assert meta['distribution'] == 'public-components'
-            assert not any(f.suffix.lower() in ['.wav', '.mp3', '.flac', '.m4a'] for f in library.rglob('*'))
+            verify_public_audio(library,meta)
             subprocess.run(['node', 'tools/verify.mjs'], cwd=library, check=True)
             count += 1
             continue

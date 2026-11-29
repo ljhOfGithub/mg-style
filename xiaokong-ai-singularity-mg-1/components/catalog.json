@@ -1,0 +1,134 @@
+{
+  "components": [
+    {
+      "id": "01-phone",
+      "kind": "phone",
+      "name": "手机开场",
+      "chapter": null,
+      "source_frames": [
+        0,
+        87
+      ]
+    },
+    {
+      "id": "02-brand",
+      "kind": "github",
+      "name": "标志聚焦",
+      "chapter": null,
+      "source_frames": [
+        87,
+        123
+      ]
+    },
+    {
+      "id": "03-list",
+      "kind": "overview",
+      "name": "五行清单",
+      "chapter": null,
+      "source_frames": [
+        123,
+        1676
+      ]
+    },
+    {
+      "id": "04-identity",
+      "kind": "identity",
+      "name": "头像与标题",
+      "chapter": null,
+      "source_frames": [
+        1676,
+        1785
+      ]
+    },
+    {
+      "id": "05-chapter",
+      "kind": "chapter",
+      "name": "章节横条",
+      "chapter": 1,
+      "source_frames": [
+        1785,
+        1870
+      ]
+    },
+    {
+      "id": "06-repository",
+      "kind": "repo",
+      "name": "仓库素材槽",
+      "chapter": 1,
+      "source_frames": [
+        1870,
+        2093
+      ]
+    },
+    {
+      "id": "07-product",
+      "kind": "product",
+      "name": "商品素材槽",
+      "chapter": 1,
+      "source_frames": [
+        2093,
+        2818
+      ]
+    },
+    {
+      "id": "08-localization",
+      "kind": "demo",
+      "name": "语言对照素材槽",
+      "chapter": 2,
+      "source_frames": [
+        3135,
+        3859
+      ]
+    },
+    {
+      "id": "09-inventory",
+      "kind": "demo",
+      "name": "库存素材槽",
+      "chapter": 3,
+      "source_frames": [
+        4200,
+        4908
+      ]
+    },
+    {
+      "id": "10-gallery",
+      "kind": "demo",
+      "name": "画廊素材槽",
+      "chapter": 4,
+      "source_frames": [
+        5217,
+        5997
+      ]
+    },
+    {
+      "id": "11-cart",
+      "kind": "demo",
+      "name": "购物车素材槽",
+      "chapter": 5,
+      "source_frames": [
+        6328,
+        7113
+      ]
+    },
+    {
+      "id": "12-resources",
+      "kind": "resources",
+      "name": "扇形资料卡",
+      "chapter": null,
+      "source_frames": [
+        7113,
+        7889
+      ]
+    },
+    {
+      "id": "13-outro",
+      "kind": "ending",
+      "name": "圆环片尾",
+      "chapter": null,
+      "source_frames": [
+        7889,
+        8069
+      ]
+    }
+  ]
+}

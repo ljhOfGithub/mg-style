@@ -1,0 +1,57 @@
+{
+  "components": [
+    {
+      "component": "01-phone",
+      "duration": 3
+    },
+    {
+      "component": "02-brand",
+      "duration": 3
+    },
+    {
+      "component": "03-list",
+      "duration": 3
+    },
+    {
+      "component": "04-identity",
+      "duration": 3
+    },
+    {
+      "component": "05-chapter",
+      "duration": 3
+    },
+    {
+      "component": "06-repository",
+      "duration": 3
+    },
+    {
+      "component": "07-product",
+      "duration": 3
+    },
+    {
+      "component": "08-localization",
+      "duration": 3
+    },
+    {
+      "component": "09-inventory",
+      "duration": 3
+    },
+    {
+      "component": "10-gallery",
+      "duration": 3
+    },
+    {
+      "component": "11-cart",
+      "duration": 3
+    },
+    {
+      "component": "12-resources",
+      "duration": 3
+    },
+    {
+      "component": "13-outro",
+      "duration": 3
+    }
+  ],
+  "background_music": true
+}

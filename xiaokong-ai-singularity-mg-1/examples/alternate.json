@@ -1,0 +1,14 @@
+{
+  "components": [
+    {
+      "component": "03-list",
+      "duration": 6,
+      "title": "五个可以复用的工作步骤"
+    },
+    {
+      "component": "12-resources",
+      "duration": 4
+    }
+  ],
+  "background_music": true
+}

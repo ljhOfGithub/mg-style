@@ -1,0 +1,2 @@
+import fs from 'node:fs';import path from 'node:path';import{build,root}from'../runtime/build.mjs';
+const args=process.argv.slice(2);const value=(name,def)=>args.includes(name)?args[args.indexOf(name)+1]:def;const component=value('--component',null);const input=component?{component,background_music:true}:JSON.parse(fs.readFileSync(path.resolve(root,value('--config','examples/default.json'))));console.log(JSON.stringify(build(input,path.resolve(root,value('--out','exports/default')))));

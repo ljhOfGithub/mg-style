@@ -1,0 +1,9 @@
+{
+  "name": "xiaokong-ai-singularity-mg-1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs"
+  }
+}

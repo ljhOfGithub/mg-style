@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "component": {
+      "const": "08-localization"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "media": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "background_music": {
+      "type": "boolean"
+    }
+  }
+}

@@ -15,6 +15,7 @@
 | nana mg3 | 6类工作台、叠栈、数据双卡、拖动对比、六宫格与仪表盘组件，独立配置和预览 | [打开风格文件夹](<nana mg3/>) · [使用说明](<nana mg3/README.md>) | [原视频](https://www.douyin.com/video/7670130339578183418) |
 | v2code mg 1 | 7个数值、分镜、配音、代码、字幕、汇流与反馈组件，2条独立预览 | [打开风格文件夹](v2code-mg-1/) · [使用说明](v2code-mg-1/README.md) | [原视频](https://www.xiaohongshu.com/explore/6aec5391000000001a020dad) |
 | 栗知AI mg 1 | 20个工作台、任务分工、工作区、逐行审查与片尾组件，可替换文案、素材和时长 | [打开风格文件夹](lizhi-ai-mg-1/) · [使用说明](lizhi-ai-mg-1/README.md) | [原视频](https://www.douyin.com/video/7709356610077871403) |
+| 小孔的 Ai 奇异点 mg 1 | 13组手机、清单、章节、案例槽与圆环动作，含CC0背景音乐 | [打开风格文件夹](xiaokong-ai-singularity-mg-1/) · [使用说明](xiaokong-ai-singularity-mg-1/README.md) | [原视频](https://www.douyin.com/video/7682753169402760498) |
 
 ## 添加新风格
 

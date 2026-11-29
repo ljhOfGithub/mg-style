@@ -1,0 +1,50 @@
+{
+  "component": "03-list",
+  "duration": 51.766666666666666,
+  "title": "5 个项目的自动化工作流",
+  "projects": [
+    {
+      "name": "示例项目 A",
+      "repo": "example/project-a",
+      "tag": "01",
+      "color": "#f16b2f",
+      "summary": "素材整理与图片输出",
+      "detail": "替换成自己的资料与案例"
+    },
+    {
+      "name": "示例项目 B",
+      "repo": "example/project-b",
+      "tag": "02",
+      "color": "#7921bc",
+      "summary": "多语言资料管理",
+      "detail": "替换成自己的资料与案例"
+    },
+    {
+      "name": "示例项目 C",
+      "repo": "example/project-c",
+      "tag": "03",
+      "color": "#12201f",
+      "summary": "库存与运营流程",
+      "detail": "替换成自己的资料与案例"
+    },
+    {
+      "name": "示例项目 D",
+      "repo": "example/project-d",
+      "tag": "04",
+      "color": "#336e80",
+      "summary": "开发文档与页面检查",
+      "detail": "替换成自己的资料与案例"
+    },
+    {
+      "name": "示例项目 E",
+      "repo": "example/project-e",
+      "tag": "05",
+      "color": "#0c5cb1",
+      "summary": "商品与购物车流程",
+      "detail": "替换成自己的资料与案例"
+    }
+  ],
+  "chapter": null,
+  "media": null,
+  "background_music": true
+}

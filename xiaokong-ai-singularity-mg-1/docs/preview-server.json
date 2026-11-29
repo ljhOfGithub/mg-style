@@ -1,0 +1,1 @@
+{"schemaVersion":1,"operation":"start","ok":true,"result":{"state":"started","mode":"background","projectName":"default","projectDir":"../exports/default","host":"127.0.0.1","port":4576,"pid":28624,"serverUrl":"http://127.0.0.1:4576","studioUrl":"http://127.0.0.1:4576/#project/default","ready":true,"logPath":"[host-local-path]"}}
