@@ -1,0 +1,16 @@
+{
+  "previews": [
+    {
+      "id": "comparison",
+      "config": "config/components-v2/comparison.json",
+      "video": "previews/comparison.mp4",
+      "sha256": "8758e4025155057d28a4e27aac797d841d6fac29b4b1ff760a231f9d3589192f",
+      "frames": 116,
+      "fps": 30,
+      "engine": "hyperframes",
+      "ocr": "verification/comparison-ocr.json",
+      "half_second_and_last_ocr_samples": 9,
+      "note": "沿用已实际渲染且无可见私人角色的同内容预览；逐帧可见场景HTML与公开版相同。"
+    }
+  ]
+}

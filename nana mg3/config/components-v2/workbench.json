@@ -1,0 +1,423 @@
+{
+  "id": "nana-mg3-workbench",
+  "version": "2.0.1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 49,
+  "duration": 1.6333333333333333,
+  "mode": "remix",
+  "scenes": [
+    {
+      "id": "s01",
+      "kind": "intro",
+      "frames": [
+        0,
+        25
+      ],
+      "title": "两组资料，\n两种清晰的整理方式。",
+      "chapter": 1,
+      "entry": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": "s02",
+      "kind": "workbench",
+      "frames": [
+        25,
+        74
+      ],
+      "title": "先理清结构，\n再看每一处细节。",
+      "chapter": 1,
+      "entry": [
+        25,
+        33
+      ]
+    },
+    {
+      "id": "s03",
+      "kind": "tool-1",
+      "frames": [
+        74,
+        92
+      ],
+      "title": "资料归档",
+      "chapter": 1,
+      "entry": [
+        74,
+        82
+      ]
+    },
+    {
+      "id": "s04",
+      "kind": "repo-1",
+      "frames": [
+        92,
+        131
+      ],
+      "title": "资料归档",
+      "chapter": 1,
+      "entry": [
+        92,
+        100
+      ]
+    },
+    {
+      "id": "s05",
+      "kind": "hallmark-single",
+      "frames": [
+        131,
+        199
+      ],
+      "title": "先理清结构，\n再看每一处细节。",
+      "chapter": 1,
+      "entry": [
+        131,
+        139
+      ]
+    },
+    {
+      "id": "s06",
+      "kind": "stack",
+      "frames": [
+        199,
+        278
+      ],
+      "title": "重复资料先整理，再逐项核对",
+      "chapter": 1,
+      "entry": [
+        199,
+        207
+      ]
+    },
+    {
+      "id": "s07",
+      "kind": "stats-1",
+      "frames": [
+        278,
+        391
+      ],
+      "title": "把资料变成可检查的结果",
+      "chapter": 1,
+      "entry": [
+        278,
+        286
+      ],
+      "metrics": [
+        {
+          "value": "06",
+          "label": "项检查"
+        },
+        {
+          "value": "12",
+          "label": "份输出"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "kind": "hallmark-compare",
+      "frames": [
+        391,
+        507
+      ],
+      "title": "先理清结构，\n再看每一处细节。",
+      "chapter": 1,
+      "entry": [
+        391,
+        399
+      ]
+    },
+    {
+      "id": "s09",
+      "kind": "tool-2",
+      "frames": [
+        507,
+        518
+      ],
+      "title": "证据核对",
+      "chapter": 2,
+      "entry": [
+        508,
+        516
+      ]
+    },
+    {
+      "id": "s10",
+      "kind": "repo-2",
+      "frames": [
+        518,
+        608
+      ],
+      "title": "证据核对",
+      "chapter": 2,
+      "entry": [
+        518,
+        526
+      ]
+    },
+    {
+      "id": "s11",
+      "kind": "stats-2",
+      "frames": [
+        608,
+        726
+      ],
+      "title": "把资料变成可检查的结果",
+      "chapter": 2,
+      "entry": [
+        608,
+        616
+      ],
+      "metrics": [
+        {
+          "value": "03",
+          "label": "步核对"
+        },
+        {
+          "value": "08",
+          "label": "条记录"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "kind": "grid",
+      "frames": [
+        726,
+        765
+      ],
+      "title": "六项资料检查",
+      "chapter": 2,
+      "entry": [
+        726,
+        734
+      ]
+    },
+    {
+      "id": "s13",
+      "kind": "dashboard-intro",
+      "frames": [
+        765,
+        794
+      ],
+      "title": "先理清结构，\n再看每一处细节。",
+      "chapter": 2,
+      "entry": [
+        765,
+        773
+      ]
+    },
+    {
+      "id": "s14",
+      "kind": "dashboard",
+      "frames": [
+        794,
+        981
+      ],
+      "title": "先理清结构，\n再看每一处细节。",
+      "chapter": 2,
+      "entry": [
+        794,
+        802
+      ]
+    }
+  ],
+  "media": [],
+  "captions": [],
+  "palette": {
+    "background": "#090f1d",
+    "panel": "#10284f",
+    "cyan": "#49dcec",
+    "violet": "#9c78f5",
+    "yellow": "#ffe05e"
+  },
+  "comparison": {
+    "hallmarkKeys": [
+      [
+        391,
+        0.5
+      ],
+      [
+        420,
+        0.5
+      ],
+      [
+        438,
+        0.27
+      ],
+      [
+        456,
+        0.27
+      ],
+      [
+        474,
+        0.73
+      ],
+      [
+        507,
+        0.73
+      ]
+    ],
+    "dashboardKeys": [
+      [
+        794,
+        0.5
+      ],
+      [
+        822,
+        0.5
+      ],
+      [
+        833,
+        0
+      ],
+      [
+        861,
+        0
+      ],
+      [
+        863,
+        1
+      ],
+      [
+        899,
+        1
+      ],
+      [
+        904,
+        0.5
+      ],
+      [
+        939,
+        0.5
+      ],
+      [
+        954,
+        0.342
+      ],
+      [
+        975,
+        0.27
+      ],
+      [
+        980,
+        0.27
+      ]
+    ],
+    "beforeImage": "",
+    "afterImage": ""
+  },
+  "title": "研究记录整理前后",
+  "content": {
+    "navigation": [
+      "资料整理",
+      "结果核查"
+    ],
+    "stackLabel": "重复资料",
+    "stackTitle": "待整理资料",
+    "workbenchSteps": [
+      "收集资料",
+      "核对来源",
+      "整理结构",
+      "生成记录"
+    ],
+    "capabilities": [
+      "来源",
+      "内容",
+      "结构",
+      "逻辑",
+      "版本",
+      "交付"
+    ],
+    "introSubtitle": "保留来源，检查结构。将散落资料整理成可以追溯的研究记录。",
+    "introCases": [
+      {
+        "title": "资料收集\n整理记录",
+        "description": "将资料与来源保存在同一份记录。",
+        "kind": "paper"
+      },
+      {
+        "title": "研究结果\n检查清单",
+        "description": "按问题查过程，按结果查来源。",
+        "kind": "dashboard"
+      }
+    ],
+    "capabilityEnglish": [
+      "自动化能力",
+      "自动化能力",
+      "自动化能力",
+      "自动化能力",
+      "自动化能力",
+      "自动化能力"
+    ],
+    "bannerLabel": "RESEARCH WORKFLOW",
+    "introKicker": "资料整理与结果检查",
+    "paperStamp": "NOTES",
+    "introRoles": [
+      "资料归档",
+      "结果复核"
+    ],
+    "toolDescriptions": [
+      "把材料与来源放在同一记录",
+      "按过程逐项核对结果"
+    ],
+    "toolCommands": [
+      "organize records",
+      "verify results"
+    ],
+    "siteBrands": [
+      "RECORDS",
+      "REVIEW"
+    ],
+    "comparisonSubjects": [
+      "资料结构",
+      "结果概览"
+    ]
+  },
+  "motion": {
+    "workbench": {
+      "from": 25,
+      "windowFadeStart": 68,
+      "windowFadeFrames": 4,
+      "shellFadeStart": 48,
+      "shellFadeFrames": 12,
+      "sidebarFadeStart": 68,
+      "sidebarFadeFrames": 4,
+      "messageFadeStart": 68,
+      "messageFadeFrames": 4,
+      "itemTextFrames": [
+        46,
+        51,
+        56,
+        61
+      ],
+      "itemIconFrames": [
+        28,
+        32,
+        36,
+        40
+      ],
+      "itemTextDuration": 5
+    },
+    "stack": {
+      "from": 199,
+      "count": 8,
+      "spreadStart": 190,
+      "spreadFrames": 9,
+      "gatherStart": 249,
+      "gatherFrames": 9,
+      "gatherCurve": "outCubic",
+      "fadeBack": false,
+      "exitStart": 274,
+      "exitFrames": 2
+    }
+  },
+  "component": {
+    "name": "workbench",
+    "sourceStart": 25
+  },
+  "actorImage": ""
+}

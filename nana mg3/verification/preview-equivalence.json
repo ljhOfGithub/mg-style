@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "visible_scene_markup_equal_frames": 116,
+  "comparison_motion_equal_frames": 116,
+  "room_hidden_in_comparison": true,
+  "motion_and_style_bytes_unchanged": true,
+  "preview_sha256": "8758e4025155057d28a4e27aac797d841d6fac29b4b1ff760a231f9d3589192f",
+  "rerendered": false,
+  "actor_removed_from_public_dependencies": true
+}

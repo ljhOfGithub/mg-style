@@ -73,6 +73,18 @@
       "reference_url": "https://www.douyin.com/video/7712675882543975689",
       "extraction_status": "REJECTED_IMPLEMENTATION",
       "ready_for_recreation": false
+    },
+    {
+      "id": "nana mg3",
+      "name": "nana mg3",
+      "version": "1.0.0",
+      "path": "nana mg3",
+      "engine": "frame-functions",
+      "distribution": "public-components",
+      "component_count": 6,
+      "scene_count": 14,
+      "example_count": 6,
+      "reference_url": "https://www.douyin.com/video/7670130339578183418"
     }
   ]
 }

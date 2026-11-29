@@ -1,0 +1,88 @@
+{
+  "components": [
+    {
+      "id": "workbench",
+      "title": "工作台左推与分层透明",
+      "sourceFrames": [
+        25,
+        74
+      ],
+      "duration": 1.6333333333333333,
+      "method": "src/motion.mjs#workbenchState / workbenchItemState",
+      "parameters": "工作台四条步骤、标题",
+      "build": "node tools/export-component.mjs workbench",
+      "project": "builds/components-v2/workbench",
+      "engine": "纯帧状态与DOM；Hyperframes独立渲染入口"
+    },
+    {
+      "id": "stack",
+      "title": "八页叠栈收拢",
+      "sourceFrames": [
+        199,
+        278
+      ],
+      "duration": 2.6333333333333333,
+      "method": "src/motion.mjs#stackCardState",
+      "parameters": "stackLabel、stackTitle",
+      "build": "node tools/export-component.mjs stack",
+      "project": "builds/components-v2/stack",
+      "engine": "纯帧状态与DOM；Hyperframes独立渲染入口"
+    },
+    {
+      "id": "metrics",
+      "title": "独立两卡建立",
+      "sourceFrames": [
+        278,
+        391
+      ],
+      "duration": 3.7666666666666666,
+      "method": "src/motion.mjs#dualCardState",
+      "parameters": "metrics[].value/label",
+      "build": "node tools/export-component.mjs metrics",
+      "project": "builds/components-v2/metrics",
+      "engine": "纯帧状态与DOM；Hyperframes独立渲染入口"
+    },
+    {
+      "id": "comparison",
+      "title": "连续前后分割比较",
+      "sourceFrames": [
+        391,
+        507
+      ],
+      "duration": 3.8666666666666667,
+      "method": "src/motion.mjs#comparisonState",
+      "parameters": "comparison.beforeImage/afterImage与轨道锚点",
+      "build": "node tools/export-component.mjs comparison",
+      "project": "builds/components-v2/comparison",
+      "engine": "纯帧状态与DOM；Hyperframes独立渲染入口"
+    },
+    {
+      "id": "grid",
+      "title": "六格整组建立",
+      "sourceFrames": [
+        726,
+        765
+      ],
+      "duration": 1.3,
+      "method": "src/motion.mjs#gridGroupState",
+      "parameters": "content.capabilities",
+      "build": "node tools/export-component.mjs grid",
+      "project": "builds/components-v2/grid",
+      "engine": "纯帧状态与DOM；Hyperframes独立渲染入口"
+    },
+    {
+      "id": "dashboard",
+      "title": "全前/全后/拖动对照",
+      "sourceFrames": [
+        794,
+        981
+      ],
+      "duration": 6.233333333333333,
+      "method": "src/motion.mjs#comparisonState",
+      "parameters": "dashboardKeys、比较图与自有媒体",
+      "build": "node tools/export-component.mjs dashboard",
+      "project": "builds/components-v2/dashboard",
+      "engine": "纯帧状态与DOM；Hyperframes独立渲染入口"
+    }
+  ]
+}

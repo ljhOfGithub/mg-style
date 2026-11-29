@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "2314902f6331ab2d6f96544626a41dd4aecd40089a9bfb21465fd0fe48a0cd0e"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "6dfaa55cd0a77f8c2a948f0a8ad88f03d7b629286c7fdeb4ad3a50bc711ee854"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "bbf57c8d75abddbb9900d7f75698c54aff3e03f23e551efc8f10fd3d50427142"
+    },
+    {
+      "path": "README.md",
+      "sha256": "068fefd1e92ce801269af83540da7ea6c80941c67b9527e3e2e8ff3032c78a55"
+    },
+    {
+      "path": "assets/GSAP-NOTICE.txt",
+      "sha256": "fd157f66ec50f9eb018d22b24e3d7ddf27eb821db94da40f6f38a7f1d837a7f5"
+    },
+    {
+      "path": "assets/Noto-OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "path": "assets/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    },
+    {
+      "path": "assets/NotoSerifSC.ttf",
+      "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9"
+    },
+    {
+      "path": "assets/gsap.min.js",
+      "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    {
+      "path": "components/catalog.json",
+      "sha256": "09a8b79c7b45702dee5f44a793598de86eb02a3400240e1b44f1d45006f6cb57"
+    },
+    {
+      "path": "config/components-v2/comparison.json",
+      "sha256": "dbba045799ff529368c62afde1e5ab66724bce28c69805d7849e0ccf9e328ac0"
+    },
+    {
+      "path": "config/components-v2/dashboard.json",
+      "sha256": "583763c5235b0d3dcdfccf06e7a6df22b482da408fe497fb70a5ee0d44402792"
+    },
+    {
+      "path": "config/components-v2/grid.json",
+      "sha256": "ca49842e34f1692f7075f0ef35957d22a400433c708c6d7599a122c6b06d9079"
+    },
+    {
+      "path": "config/components-v2/metrics.json",
+      "sha256": "96d5316b404532fde3b121ab429e03e4c00d142025d7155ccfaee2e42391fe47"
+    },
+    {
+      "path": "config/components-v2/stack.json",
+      "sha256": "5cf3c47546c50c3dc3651148657ba3f0bb6af856cc7ef23e70eb8ec39a66ee66"
+    },
+    {
+      "path": "config/components-v2/workbench.json",
+      "sha256": "cc1051747e2867ff5dfaa7e3de15a429e3916f6630fd7435d3b343d660ed3f50"
+    },
+    {
+      "path": "config/remix-v2.json",
+      "sha256": "5b55ef43b3bf5cbdbcd2c800721962757ce39f24e0de10ef67632eeed29140aa"
+    },
+    {
+      "path": "package.json",
+      "sha256": "de592220473a502f162c09e7b37fddb403c91eabbc6b1a0c1cbeaf265343c5d6"
+    },
+    {
+      "path": "previews/comparison.mp4",
+      "sha256": "8758e4025155057d28a4e27aac797d841d6fac29b4b1ff760a231f9d3589192f"
+    },
+    {
+      "path": "reference/MG-SOURCE-LICENSE.txt",
+      "sha256": "d18e2e8565dc2e1b5b91891c363ebd29d35f50b2251ea2051a5ba8754283d591"
+    },
+    {
+      "path": "src/components.mjs",
+      "sha256": "c8c920b0d360388a15b1f0ed0ea4d7df9a13471a2f967082d69f5a3dc3586f7c"
+    },
+    {
+      "path": "src/motion.mjs",
+      "sha256": "427e612a79e7c2f27d02532a895851b2693576c459f90600143a282f1f90a5e7"
+    },
+    {
+      "path": "src/renderer.mjs",
+      "sha256": "446f6f3660303c585bdc5a7e36de1201e6f57d0a8461e52613a9088171ea282f"
+    },
+    {
+      "path": "src/style.css",
+      "sha256": "4b8294ecd915548e3d29d2af26346240fd1c3cffc8c7debd20c7a743f2f28a42"
+    },
+    {
+      "path": "src/vendor/mg-motion.js",
+      "sha256": "3ce7eece23574c4976ff4d696469333c295f5200c22c8b5400bdb656e3c8c1c7"
+    },
+    {
+      "path": "tests/components.test.mjs",
+      "sha256": "122f41c2c0be8a872c79aabd33dd47ba47f187c01d98c3ae75285c0287d4cf2b"
+    },
+    {
+      "path": "tools/build.mjs",
+      "sha256": "e1e88b664294d769e52b5d78dcdd11c01cc1640b0ed9c933363e4ce7fde4533a"
+    },
+    {
+      "path": "tools/export-component.mjs",
+      "sha256": "04791edc8178bd35dc0e95cee6ea8d3c0e79999f0a739a6504fd8b7430b571b9"
+    },
+    {
+      "path": "tools/verify.mjs",
+      "sha256": "5d772f75d4901664c879793e3a370d86e9b41a428604b93f3fb17ed20139727d"
+    },
+    {
+      "path": "verification/comparison-ocr.json",
+      "sha256": "a48fdb3298099f05e9344a8868e76503f96b3ef934899db4891b1c8401de13a7"
+    },
+    {
+      "path": "verification/preview-equivalence.json",
+      "sha256": "91c7659a3c1eb614ac3354e4c9558cf8c5ae09d079c407544e6d1a86c0d415c8"
+    },
+    {
+      "path": "verification/previews.json",
+      "sha256": "a5ababd9603cf6e2e0af0c41bd198eaf0f6937be86348b46924c7100bb9f9b79"
+    },
+    {
+      "path": "verification/source-binding.json",
+      "sha256": "bad4722808e3f2df25652ace19bd870611f6b5f0451a3bca86a14d9b7f49f3e3"
+    },
+    {
+      "path": "组件接口.md",
+      "sha256": "be600d6cd010c8809ab5fbf666f683bbd7414b2ac12e0f0386b52858c3a496b5"
+    },
+    {
+      "path": "风格.json",
+      "sha256": "6662632f1d5279815a2aa05bfcd46688e5211916c5a97e6903fa7d274ab0a087"
+    }
+  ]
+}
