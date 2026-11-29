@@ -63,16 +63,17 @@
     {
       "id": "fred-mg-2",
       "name": "fred mg2",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "fred-mg-2",
       "engine": "hyperframes",
       "recreation_compositor": "hypit",
-      "scene_count": 43,
-      "component_count": 43,
+      "scene_count": 31,
+      "component_count": 31,
       "distribution": "public-components",
       "reference_url": "https://www.douyin.com/video/7712675882543975689",
-      "extraction_status": "REJECTED_IMPLEMENTATION",
-      "ready_for_recreation": false
+      "component_library": "components",
+      "template_status": "REUSABLE_STYLE_PACKAGED",
+      "default_config": "examples/reuse-gateway.json"
     },
     {
       "id": "nana mg3",

@@ -1,10 +1,7 @@
-import fs from'node:fs';import path from'node:path';import{fileURLToPath}from'node:url';import{execFileSync}from'node:child_process';import{validate}from'../src/motion.mjs';
-const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p))),meta=read('风格.json'),c=read(meta.default_config),source=read('docs/source-events.json');
-validate(c);
-if(c.scenes.length!==43||meta.component_count!==43)throw Error('场景登记不完整');
-if(c.frames!==7872||c.width!==1080||c.height!==1920)throw Error('原时序示例不符');
-if(Object.keys(c.media??{}).length||c.captions.length)throw Error('公开示例不得分发原片媒体或口播');
-if(meta.reference_source.url!=='https://www.douyin.com/video/7712675882543975689')throw Error('参考来源错误');
-if(source.events.length!==96)throw Error('原片事件记录不完整');
-execFileSync(process.execPath,['--test','tests/motion.test.mjs','tests/extraction-status.test.mjs'],{cwd:root,stdio:'inherit'});
-console.log(JSON.stringify({status:'STRUCTURE_CHECKED_NOT_EXTRACTION_APPROVAL',scenes:c.scenes.length,events:source.events.length,visual_status:meta.review_status},null,2));
+import fs from'node:fs';import{execFileSync}from'node:child_process';import{fileURLToPath}from'node:url';import path from'node:path';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p))),meta=read('风格.json'),library=read('components/library.json'),catalog=read('components/catalog.json');
+if(meta.component_count!==library.components.length||catalog.components.length!==library.components.length)throw Error('组件索引与定义数量不一致');
+if(new Set(library.components.map(c=>c.id)).size!==library.components.length)throw Error('组件ID重复');
+if(library.source.url!==meta.reference_source.url)throw Error('来源索引不一致');
+execFileSync(process.execPath,['--test','tests/style.test.mjs'],{cwd:root,stdio:'inherit'});
+console.log(JSON.stringify({status:'REUSABLE_STYLE_STRUCTURE_CHECKED',components:library.components.length,source:library.source.url,fullVideoRequired:false,rendered:false}));

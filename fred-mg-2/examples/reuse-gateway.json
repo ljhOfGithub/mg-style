@@ -1,0 +1,12 @@
+{
+  "component": "plan-gateway",
+  "frames": 240,
+  "texts": {
+    "magpie": "团队工作台",
+    "Claude 套餐": "资料输入",
+    "ChatGPT 套餐": "模型服务",
+    "Kimi Code": "本地工具",
+    "GLM / API Key": "外部接口",
+    "本地统一网关": "统一任务入口"
+  }
+}

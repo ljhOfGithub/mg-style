@@ -1,45 +1,67 @@
 # fred mg2
 
-**当前状态：旧实现已被否决，原视频MG模板尚未提取完成。** 本目录暂供追溯旧实现与查阅原片观察，不作为可用成品模板。
+从[FredTalk《11月GitHub十二大神级项目，三家大厂齐下场》](https://www.douyin.com/video/7712675882543975689)提取的可复用 MG 风格模板。包含31个独立组件，按需选用和换内容，不需要重放原片，也不绑定整条视频的逐帧复刻。
 
-原视频抖音来源：[FredTalk《11月GitHub十二大神级项目，三家大厂齐下场》](https://www.douyin.com/video/7712675882543975689)，[分享链接](https://v.douyin.com/Uh1odKiCyaE/)。
+[抖音分享链接](https://v.douyin.com/Uh1odKiCyaE/) · [组件目录与全部可替换文字/素材槽](components/catalog.json) · [风格规则](docs/style-guide.md) · [来源与许可](NOTICE.md)
 
-这是独立的暖金黑底项目榜单模板，与 `fred mg 1` 分开。模板按原视频的竖版画幅、30fps和原时序登记43个可单独取用的场景，覆盖榜单归位、真实网页入口、标题揭示、星数计数、逐行终端、卡片追加、单焦点轮换、成本条收缩、纸卡展开、任务看板、聊天反馈与评论输入。复刻横版另作场景重排，不能把竖片缩成小窗。
+## 风格与动作
 
-原时序模板保持1080×1920、30fps、7872帧、43场。横版复刻是独立工程：1920×1080、30fps、10097帧，使用336.56秒自然原速旁白，只重排原片已有动作；这不把公开竖版示例改成横版，也不以字幕变化代替正文推进。
+暖黑背景、暖金强调、米白粗体；绿色表示完成，红色表示风险。文字、标题、卡片、状态、媒体各自分层。动作来自该原视频：六条水平切片快切、散卡归位、编号/项目名/统计分批出现、卡片依次接入、额度状态替换、标签换色加勾、逐字输入、压缩条、纸卡分段增高、透视板、四屏焦点、聊天与评论状态。
 
-内部已用专用Python审片流程检查baseline与r1，持续运动候选由18项降到2项；r1、r2和r3均已完成专用审片及全片半秒／末帧526张OCR，程序退出0。r3保留29项候选（28项主候选、1项持续运动候选），结尾清单预览的运动密度差异仍实存。候选减少和OCR执行成功不等于缺陷已确诊、所有文字可读或审美通过，不能写成全部问题归零。原片长阅读停留如实保留在模板；已知动作修订与范围见[修订状态](docs/revision-status.md)。
+复用的是对象关系、几何和动作顺序。字体为附许可的近似字体；未能确定的原始曲线、模糊和透明度仍按估计处理。本包不宣称像素级还原，不再把整片审片当作使用模板的前提。
 
-## 2026-11-29：当前实现已否决
+## 选一个组件并换内容
 
-用户要求从原片反向提取MG模板，而不是套已有MG模板复刻。当前实现的开场主体尺寸、网页裁区、分层及动作已有重大偏离；上文历史检查记录不代表提取完成。默认构建已停止，旧文件保留供追溯。当前方法、来源边界与待提取内容见[从原片提取说明](docs/source-extraction.md)。原片观察清单与旧实现是两类资料，不把旧配置参数当测量值。
-
-
-## 使用
-
-以下仅供查看已被否决的旧实现，不是合格提取模板。需要 Node.js。公开示例只带源码、许可字体和通用媒体插槽，没有原视频、原音、第三方案例、个人角色或凭据。
+在仓库根目录执行，需要 Node.js：
 
 ```sh
-node fred-mg-2/tools/build.mjs --legacy-preview
-node --test fred-mg-2/tests/motion.test.mjs
-python3 -m http.server 8000 --directory fred-mg-2/.build/source
+node fred-mg-2/tools/build-style.mjs --list
+node fred-mg-2/tools/build-style.mjs --config fred-mg-2/examples/reuse-gateway.json
 ```
 
-在系统 Chrome 打开终端显示的本机服务地址，进入 `index.html`。渲染时使用已安装的 Hyperframes 插件入口执行检查、查看时间线并导出；本仓库不内置账号或本机安装路径。
+第二条输出`fred-mg-2/.build/style/index.html`，只构建一个组件的HTML，不渲染视频。也可使用`--out`指定输出目录。现有例子是[工作流卡片](examples/reuse-gateway.json)、[纸卡展开](examples/reuse-paper.json)、[项目与计数](examples/reuse-intro.json)。
 
-配置入口为 [原时序示例](examples/source-timeline.json)。修改场景的 `nodes`、`bounds`、`text`、`media` 与 `tracks`；每个对象有独立标识。键轨格式为 `[帧号, 数值, 缓动]`，以绝对整数帧定位。没有键轨的属性保持固定，不自动添加漂移、弹跳或循环。
+配置文件：
 
-`from` 包含，`to` 不包含。`count` 用于数值或打字进度，`reveal` 用于水平揭示，`x/y/scale/rotate/skew` 控制本对象及子层，`height/width` 用于已有扩展结构。网页案例通过独立媒体槽替换。内部实际Hypit工程按逐帧源time map绑定连续案例，播放速率为1倍；不是抽55张截图再长期保持。公开包只有通用插槽，不能拿占位图冒充真实录屏，也不分发该私有映射对应的案例媒体。
+```json
+{
+  "component": "plan-gateway",
+  "frames": 240,
+  "texts": {
+    "Claude 套餐": "资料输入",
+    "ChatGPT 套餐": "模型服务",
+    "本地统一网关": "统一任务入口"
+  }
+}
+```
 
-## 动作与边界
+`texts`以原标签为键替换内容，也接受对象ID；`frames`设本组件时长（30fps），`palette`替换显式颜色。项目引导组件还可用`growth`替换计数目标。`media`将目录中登记的素材槽ID映射到图片文件路径，路径相对配置文件；不提供图片时显示明确占位槽。
 
-- SEO审计按行累积，前面已完成项保留；Obsidian四窗按单个焦点轮换，前一项回弱。
-- XERJ绿色成本条从长收短，不由零增长。上下文压缩条先整组建立，再于本片原时序4498—4522帧从694收至139，左锚固定；不能误写成一直满宽，也不能缩扁文字。
-- 纸卡按段落整步增高：高度311、581、792；4627和4660帧追加后两段。旧段与底标保留，不把跳变改成长时间高度补间。
-- Handy使用18条波形，3715帧起为弱态，3825帧进入发声态；结果整组显现，不能擅自改成打字。人物和原片个人身份在实际媒体中分别处理；五处头像改用项目文字标识，不冒称官方Logo。
-- 打字、计数和卡片追加不是同一种淡入。任务看板保留真实案例自带的透视，不再叠加skew制造假3D；保留源画面透视也不等于恢复了原工程的三维参数。
-- 结尾的品牌、岗位示例、性能及星数均须按实际内容替换；不会自动继承作者的制作声明或资源承诺。
+开场和散卡组件的`items`可替换12项的标题/标签/数值，保留原有十二项分组。它们也可独立使用，不要求前后拼接原片。这个版本不提供任意卡片数量或自动横版重排。
 
-当前重做的宽斜英文标题采用Orbitron 900作字形近似，正文采用NotoBold；原片字体身份没有认证。公开目录已附[Orbitron字体](assets/fonts/Orbitron-variable.ttf)及[OFL许可](assets/fonts/Orbitron-OFL.txt)，不把字体选型当成字形完全一致。
+## 接入自己的时间线
 
-[风格说明](docs/style-guide.md) · [修订状态](docs/revision-status.md) · [来源与许可](NOTICE.md) · [动作函数](src/motion.mjs) · [绘制器](src/renderer.mjs) · [Hypit原速案例绑定](docs/hypit-binding.md)。
+```js
+import {instantiate, mountComponent} from './src/style.mjs';
+const library = await fetch('./components/library.json').then(r => r.json());
+const instance = instantiate(library, 'plan-gateway', {
+  frames: 240,
+  texts: {'本地统一网关': '统一任务入口'}
+});
+const renderer = mountComponent(container, instance, loadedImages);
+renderer.renderFrame(90); // 当前组件内的局部帧
+```
+
+`loadedImages`按素材槽ID提供已加载图片，或`{image, kind:'case', sourcePackaging:false}`。同一风格可以实例化多次，参数互不污染；位置适配由使用方的外层布局负责。HTML构建器带Hyperframes时间线接口，也可作为后续剪辑使用的独立组件工程。
+
+## 文件与来源边界
+
+- `components/library.json`：提取后整理的组件定义，保留各组件的原片来源时窗。
+- `components/catalog.json`：组件名、参数、文字槽和素材槽。
+- `src/style.mjs`：统一实例化和局部时间入口。
+- `src/extracted/`：由原片对象/分组/几何整理的绘制函数，不调用旧风格绘制器。
+- `examples/reuse-*.json`：换内容示例。
+
+公开包不含原视频、原声、私人角色、软件案例截图或本机路径。案例媒体由使用者另行提供；抖音来源链接不等于第三方素材再分发许可。
+
+`examples/source-timeline.json`及旧`src/renderer.mjs`属于历史逐帧复刻，当前默认命令不调用。历史否决记录保留，不把旧整片检查或尚未渲染的修订当作这个模板的验收结果。本次仅整理模板、接口、说明并验证构建/链接，没有追加视频渲染。

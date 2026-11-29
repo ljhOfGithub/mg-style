@@ -1,0 +1,9 @@
+{
+  "component": "project-intro",
+  "frames": 120,
+  "growth": 8600,
+  "texts": {
+    "magpie": "示例项目",
+    "多套餐汇聚一个本地网关": "把分散资料接入同一流程"
+  }
+}
