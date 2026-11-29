@@ -1,0 +1,397 @@
+{
+  "styleId": "v2code-mg-1",
+  "engine": "shared-frame-api",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "frames": 1527,
+  "duration": 50.9,
+  "theme": {
+    "background": "#080f08",
+    "grid": "#10200f",
+    "panel": "#141b12",
+    "tinted": "#12302c",
+    "line": "#333c2a",
+    "ink": "#f3f4eb",
+    "muted": "#8b9482",
+    "accent": "#67dcc4",
+    "error": "#e86e68"
+  },
+  "tools": [
+    {
+      "name": "选题",
+      "color": "#67dcc4"
+    },
+    {
+      "name": "写稿",
+      "color": "#e7f2ed"
+    },
+    {
+      "name": "设计",
+      "color": "#81b9ff"
+    },
+    {
+      "name": "发布",
+      "color": "#dc9ef0"
+    }
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "heading": "一次内容生产",
+      "oldValue": 8,
+      "oldLabel": "步骤 · 分散执行",
+      "newValue": 4,
+      "newLabel": "模块 · 连成流程",
+      "hub": "内容工作流",
+      "tag": "主题 → 脚本 → 画面 → 发布",
+      "id": "hook",
+      "start": 0,
+      "end": 9.066666666666666,
+      "newCardAt": 4.3,
+      "newCardDuration": 0.23333333333333334
+    },
+    {
+      "kind": "storyboard",
+      "tool": 0,
+      "inputLabel": "输入主题",
+      "topic": "产品上新介绍",
+      "shots": [
+        {
+          "label": "用户问题",
+          "duration": 3
+        },
+        {
+          "label": "功能操作",
+          "duration": 4
+        },
+        {
+          "label": "真实案例",
+          "duration": 5
+        },
+        {
+          "label": "下一步",
+          "duration": 2
+        }
+      ],
+      "file": "launch-plan.json",
+      "inputAt": 1.48,
+      "cardsAt": 2.8333333333333335,
+      "timelineAt": 4.45,
+      "id": "storyboard",
+      "start": 9.066666666666666,
+      "end": 15.9,
+      "linksAt": 2.65,
+      "cardStagger": 0.16666666666666666,
+      "linkDuration": 0.2,
+      "cardDuration": 0.16666666666666666
+    },
+    {
+      "kind": "voice",
+      "tool": 1,
+      "draft": "这次用四个步骤介绍新产品。",
+      "controls": [
+        "重点",
+        "节奏",
+        "间隔"
+      ],
+      "result": "生成讲解初稿",
+      "typeAt": 1.8,
+      "id": "voice",
+      "start": 15.9,
+      "end": 23.6,
+      "typeDuration": 1.0,
+      "textAt": 1.65,
+      "waveAt": 2.25,
+      "sliderStarts": [
+        2.9,
+        3.08,
+        3.2
+      ],
+      "sliderDuration": 0.2,
+      "sliderFrameKeys": [
+        [
+          [
+            87,
+            0.1
+          ],
+          [
+            93,
+            0.2
+          ],
+          [
+            99,
+            0.25
+          ],
+          [
+            105,
+            0.4
+          ],
+          [
+            111,
+            0.6
+          ],
+          [
+            123,
+            0.7
+          ],
+          [
+            159,
+            0.73
+          ],
+          [
+            183,
+            0.65
+          ],
+          [
+            230,
+            0.65
+          ]
+        ],
+        null,
+        null
+      ]
+    },
+    {
+      "kind": "code",
+      "tool": 2,
+      "lines": [
+        "const plan = {",
+        "  title: \"New Product\",",
+        "  case: \"demo.mp4\",",
+        "  format: \"portrait\"",
+        "};"
+      ],
+      "assets": [
+        "标题",
+        "案例",
+        "版式"
+      ],
+      "command": "$ build launch-preview",
+      "id": "code",
+      "start": 23.6,
+      "end": 30.366666666666667,
+      "assetBoxAt": 2.35,
+      "assetBoxDuration": 0.2,
+      "assetsAt": 2.45,
+      "assetStagger": 0.3,
+      "assetDuration": 0.25
+    },
+    {
+      "kind": "captions",
+      "tool": 3,
+      "tokens": [
+        {
+          "text": "新产品",
+          "time": 0.0
+        },
+        {
+          "text": "分",
+          "time": 0.5
+        },
+        {
+          "text": "四步",
+          "time": 1.0
+        },
+        {
+          "text": "讲清楚",
+          "time": 1.5
+        },
+        {
+          "text": "看案例",
+          "time": 2.0
+        },
+        {
+          "text": "再实践",
+          "time": 2.5
+        }
+      ],
+      "method": "整理讲解 → 对齐重点",
+      "result": "重点内容突出",
+      "id": "captions",
+      "start": 30.366666666666667,
+      "end": 36.7,
+      "wordFrameStarts": [
+        82,
+        86,
+        90,
+        94,
+        100,
+        104
+      ],
+      "wordFrames": 8,
+      "highlightFrameStarts": [
+        null,
+        null,
+        130,
+        null,
+        131,
+        132
+      ],
+      "highlightFrames": 7,
+      "playheadFrames": [
+        49,
+        184
+      ]
+    },
+    {
+      "kind": "pipeline",
+      "title": "分散执行 vs 连续协作",
+      "oldNodes": [
+        "选题表",
+        "稿件库",
+        "设计稿",
+        "素材箱",
+        "发布表"
+      ],
+      "oldLabel": "复制 → 查找 → 再整理",
+      "hub": "工作台",
+      "batchCount": 12,
+      "countPrefix": "已准备",
+      "countSuffix": "份内容",
+      "id": "pipeline",
+      "start": 36.7,
+      "end": 44.63333333333333,
+      "birthFrames": [
+        163,
+        168,
+        173,
+        178,
+        183,
+        188,
+        193,
+        198,
+        203,
+        208,
+        213,
+        218
+      ],
+      "settleFrames": 6,
+      "entryDy": 40,
+      "countAt": 5.3,
+      "markersAt": 4.1,
+      "markerPeriod": 1.0,
+      "markerPhases": [
+        0,
+        0.25,
+        0.5,
+        0.75
+      ],
+      "markerRadius": 3.5,
+      "toolsAt": 3.35,
+      "toolStagger": 0.09,
+      "toolDuration": 0.18,
+      "linksAt": 3.45,
+      "linkStagger": 0.1,
+      "linkDuration": 0.25,
+      "paths": [
+        [
+          360,
+          520,
+          295,
+          520,
+          295,
+          382,
+          205,
+          382
+        ],
+        [
+          360,
+          520,
+          425,
+          520,
+          425,
+          382,
+          515,
+          382
+        ],
+        [
+          360,
+          520,
+          425,
+          520,
+          425,
+          663,
+          515,
+          663
+        ],
+        [
+          360,
+          520,
+          295,
+          520,
+          295,
+          663,
+          205,
+          663
+        ]
+      ]
+    },
+    {
+      "kind": "outro",
+      "title": "把四步接成自己的流程",
+      "prompt": "需要检查清单时填写",
+      "keyword": "清单",
+      "save": "保存这套流程",
+      "id": "outro",
+      "start": 44.63333333333333,
+      "end": 50.9,
+      "characterFrames": [
+        75,
+        87
+      ],
+      "starAt": 3.3,
+      "starDuration": 0.6,
+      "starPulseFrames": [
+        101,
+        131
+      ],
+      "starPulseDuration": 18
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.25,
+      "end": 8.816666666666666,
+      "text": "把分散步骤接成内容工作流",
+      "highlight": []
+    },
+    {
+      "start": 9.316666666666666,
+      "end": 15.65,
+      "text": "先选主题，再拆出四个镜头",
+      "highlight": []
+    },
+    {
+      "start": 16.15,
+      "end": 23.35,
+      "text": "把讲解重点和节奏写清楚",
+      "highlight": []
+    },
+    {
+      "start": 23.85,
+      "end": 30.116666666666667,
+      "text": "标题、真实案例和版式独立配置",
+      "highlight": []
+    },
+    {
+      "start": 30.616666666666667,
+      "end": 36.45,
+      "text": "按时间对齐需要突出的关键词",
+      "highlight": []
+    },
+    {
+      "start": 36.95,
+      "end": 44.38333333333333,
+      "text": "在同一套流程里连续准备内容",
+      "highlight": []
+    },
+    {
+      "start": 44.88333333333333,
+      "end": 50.65,
+      "text": "换文字、数据和颜色即可复用",
+      "highlight": []
+    }
+  ],
+  "version": "2.0.0"
+}

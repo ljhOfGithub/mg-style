@@ -85,6 +85,18 @@
       "scene_count": 14,
       "example_count": 6,
       "reference_url": "https://www.douyin.com/video/7670130339578183418"
+    },
+    {
+      "id": "v2code-mg-1",
+      "name": "v2code mg 1",
+      "version": "1.0.0",
+      "path": "v2code-mg-1",
+      "engine": "frame-functions",
+      "distribution": "public-components",
+      "component_count": 7,
+      "scene_count": 7,
+      "example_count": 2,
+      "reference_url": "https://www.xiaohongshu.com/explore/6aec5391000000001a020dad"
     }
   ]
 }

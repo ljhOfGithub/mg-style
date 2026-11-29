@@ -1,0 +1,13 @@
+{
+  "name": "v2code-mg-1",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node tools/build.mjs --config examples/demo.json --out builds/demo",
+    "build:alternate": "node tools/build.mjs --config examples/alternate.json --out builds/alternate",
+    "build:component": "node tools/build.mjs --config examples/demo.json --component pipeline --out builds/component-pipeline",
+    "verify": "node tools/verify.mjs"
+  }
+}

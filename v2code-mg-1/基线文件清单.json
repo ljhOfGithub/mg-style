@@ -1,0 +1,132 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "211f5b4aa70849e25cf30f20ed4c7224fffbe1f00f0b4bd17a93f8a175f9073d"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "6dfaa55cd0a77f8c2a948f0a8ad88f03d7b629286c7fdeb4ad3a50bc711ee854"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "bace10d39f4adfa8c2e6160c0586bfff4e99726449b744aed83b6c64e4dc1eeb"
+    },
+    {
+      "path": "README.md",
+      "sha256": "879d9559154691ea56edacd30fde44543a6833e3d1e4d703c16c2fa1974b3594"
+    },
+    {
+      "path": "assets/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "assets/gsap.min.js",
+      "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    {
+      "path": "components/catalog.json",
+      "sha256": "2bbe536248bf5e9e675aed630dcb30ac2a0ef0bccc8f73217b0c375cf5608c98"
+    },
+    {
+      "path": "examples/alternate.json",
+      "sha256": "547eea5d32afd2df864f2667ab586fab78e798ad88f019cd7c1242c2992a31b5"
+    },
+    {
+      "path": "examples/baseline.json",
+      "sha256": "d85e584666b6813d73ad2b9a8e65a765c61f86885c333d2179579a26a3bb5a95"
+    },
+    {
+      "path": "examples/demo.json",
+      "sha256": "57934cbb9eb0680aadf2b82c40bc52f5dac6a6da88f751bd41d3545de2050bb1"
+    },
+    {
+      "path": "package.json",
+      "sha256": "0bcf3f19b84c1c0832b7da5a97f7a37a68a933c9513e57bd0500b3e695adc7a1"
+    },
+    {
+      "path": "previews/pipeline.mp4",
+      "sha256": "27130a4ba935726f70ef35ffc118c4ee4b639c49afc6dcc5c2bbfce4aadb68a2"
+    },
+    {
+      "path": "previews/voice.mp4",
+      "sha256": "d4d7687d9b3a13d76999043da020efa7535271338e4b289a86f59dd76a8f7b31"
+    },
+    {
+      "path": "sources/mg-styles-15/01-flat-vector.md",
+      "sha256": "7da50c81b50cea091256df8f5196fad279587696b6f6aba69e5a887bae1fdd74"
+    },
+    {
+      "path": "sources/mg-styles-15/LICENSE",
+      "sha256": "7f03fee9299a401615e13e2c636ead0394f47395da4f816ae60b35ed2d91a932"
+    },
+    {
+      "path": "sources/mg-styles-15/index.html",
+      "sha256": "0f30e342c58bbcf3316d1e7cc3763055e247d1d4fdbcf1f1cef650c0be0bf66e"
+    },
+    {
+      "path": "src/frame-renderer.mjs",
+      "sha256": "28732096c3f8125afb75df6840c2b52ba8d457ef65f168f80b2e1d4106358e8b"
+    },
+    {
+      "path": "src/motion.mjs",
+      "sha256": "bec769e68d5a97feb6e9fe868bb2495cbdff38d521a7f9636bf90dff95259ef7"
+    },
+    {
+      "path": "src/render.mjs",
+      "sha256": "ab3f3c0aad8428ab4b3e64b4d754a1b1c3069173ecc40fe3c1a2d3594674ac03"
+    },
+    {
+      "path": "src/runtime.mjs",
+      "sha256": "5d21424a127a0eb9cd071fa7e699f312b30bc7780cc9b202677fbc032e3bd95f"
+    },
+    {
+      "path": "src/style.css",
+      "sha256": "0289b6e2b58c661d962d746e6d4ae2fcc053a11c55f5a58638b5e263d0d10dc5"
+    },
+    {
+      "path": "tests/motion.test.mjs",
+      "sha256": "82cf9756e3794ca68cc0f23bed5d64d169054c98f16873cdbc9404ae378c5e9d"
+    },
+    {
+      "path": "tests/v2.test.mjs",
+      "sha256": "85e733fec4a3c93bf04d8046b142941ba42c229064bc16b341eda91e76b596e8"
+    },
+    {
+      "path": "tools/build.mjs",
+      "sha256": "11bbe92635b37170ab496a4c8505c4879268d8cb23acd4b96e3ee31ae94ebc6f"
+    },
+    {
+      "path": "tools/verify.mjs",
+      "sha256": "824a4ae2a98c2a5c281eb3ba29f2ab160beb3d9f390d38c047b9ff961e9d36a4"
+    },
+    {
+      "path": "verification/pipeline-ocr.json",
+      "sha256": "0da66d0db6754788c01e8910159375f77d0d100d11450a29d31e1891de17e662"
+    },
+    {
+      "path": "verification/previews.json",
+      "sha256": "c34de904af005570aa17164d50bdb2c075423834d258a8fb3cc7690068183513"
+    },
+    {
+      "path": "verification/source-binding.json",
+      "sha256": "51ba4c3c9cf7e803cb2741b68b8a82fe876dea7d531ff61364e18b4921c7a8c4"
+    },
+    {
+      "path": "verification/voice-ocr.json",
+      "sha256": "846ffd099e328e07342ba340e6482861a95029deee861535b269b7fafe8e17a8"
+    },
+    {
+      "path": "组件接口.md",
+      "sha256": "421f01ab342fa23051762fbae9711396b4c050041ea5e78a79117badb50ca1b0"
+    },
+    {
+      "path": "风格.json",
+      "sha256": "416c87c734c9a348aa6814acf2e5fec3fff69874df50fb9035622014fb9bf0de"
+    }
+  ]
+}

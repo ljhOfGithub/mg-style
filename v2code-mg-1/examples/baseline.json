@@ -1,0 +1,184 @@
+{
+  "styleId": "v2code-mg-1-baseline",
+  "engine": "hyperframes",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "frames": 1527,
+  "duration": 50.9,
+  "theme": {
+    "background": "#080f08",
+    "grid": "#10200f",
+    "panel": "#141b12",
+    "tinted": "#12302c",
+    "line": "#333c2a",
+    "ink": "#f3f4eb",
+    "muted": "#8b9482",
+    "accent": "#67dcc4",
+    "error": "#e86e68"
+  },
+  "tools": [
+    {
+      "name": "选题",
+      "color": "#67dcc4"
+    },
+    {
+      "name": "写稿",
+      "color": "#e7f2ed"
+    },
+    {
+      "name": "设计",
+      "color": "#81b9ff"
+    },
+    {
+      "name": "发布",
+      "color": "#dc9ef0"
+    }
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "heading": "一次内容生产",
+      "oldValue": 9,
+      "oldLabel": "步骤 · 分散执行",
+      "newValue": 5,
+      "newLabel": "模块 · 连成流程",
+      "hub": "内容工作流",
+      "tag": "主题 → 脚本 → 画面 → 发布",
+      "id": "hook",
+      "start": 0,
+      "end": 9.066666666666666
+    },
+    {
+      "kind": "storyboard",
+      "tool": 0,
+      "inputLabel": "输入主题",
+      "topic": "通用流程示例",
+      "shots": [
+        {
+          "label": "用户问题",
+          "duration": 2
+        },
+        {
+          "label": "功能操作",
+          "duration": 3
+        },
+        {
+          "label": "真实案例",
+          "duration": 4
+        },
+        {
+          "label": "下一步",
+          "duration": 5
+        }
+      ],
+      "file": "launch-plan.json",
+      "inputAt": 1.48,
+      "cardsAt": 2.65,
+      "timelineAt": 4.45,
+      "id": "storyboard",
+      "start": 9.066666666666666,
+      "end": 15.9
+    },
+    {
+      "kind": "voice",
+      "tool": 1,
+      "draft": "这是一段用于测试输入和输出的通用文本。",
+      "controls": [
+        "重点",
+        "节奏",
+        "间隔"
+      ],
+      "result": "生成讲解初稿",
+      "typeAt": 1.9,
+      "id": "voice",
+      "start": 15.9,
+      "end": 23.6
+    },
+    {
+      "kind": "code",
+      "tool": 2,
+      "lines": [
+        "const plan = {",
+        "  title: \"New Product\",",
+        "  case: \"demo.mp4\",",
+        "  format: \"portrait\"",
+        "};"
+      ],
+      "assets": [
+        "标题",
+        "案例",
+        "版式"
+      ],
+      "command": "$ build launch-preview",
+      "id": "code",
+      "start": 23.6,
+      "end": 30.366666666666667
+    },
+    {
+      "kind": "captions",
+      "tool": 3,
+      "tokens": [
+        {
+          "text": "示例",
+          "time": 0.0
+        },
+        {
+          "text": "分",
+          "time": 0.4
+        },
+        {
+          "text": "四步",
+          "time": 0.8
+        },
+        {
+          "text": "讲清楚",
+          "time": 1.2000000000000002
+        },
+        {
+          "text": "看案例",
+          "time": 1.6
+        },
+        {
+          "text": "再实践",
+          "time": 2.0
+        }
+      ],
+      "method": "整理讲解 → 对齐重点",
+      "result": "重点内容突出",
+      "id": "captions",
+      "start": 30.366666666666667,
+      "end": 36.7
+    },
+    {
+      "kind": "pipeline",
+      "title": "分散执行 vs 连续协作",
+      "oldNodes": [
+        "选题表",
+        "稿件库",
+        "设计稿",
+        "素材箱",
+        "发布表"
+      ],
+      "oldLabel": "复制 → 查找 → 再整理",
+      "hub": "工作台",
+      "batchCount": 12,
+      "countPrefix": "已准备",
+      "countSuffix": "份内容",
+      "id": "pipeline",
+      "start": 36.7,
+      "end": 44.63333333333333
+    },
+    {
+      "kind": "outro",
+      "title": "把四步接成自己的流程",
+      "prompt": "需要检查清单时填写",
+      "keyword": "清单",
+      "save": "保存这套流程",
+      "id": "outro",
+      "start": 44.63333333333333,
+      "end": 50.9
+    }
+  ],
+  "captions": []
+}
