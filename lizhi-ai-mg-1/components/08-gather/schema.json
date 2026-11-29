@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "三窗收拢工作台",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "08-gather"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "brand": {
+          "description": "当前场景实际消费的 brand 参数"
+        },
+        "label": {
+          "description": "当前场景实际消费的 label 参数"
+        },
+        "models": {
+          "description": "当前场景实际消费的 models 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "•"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "给 Codex 一个任务…"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Claude"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "•"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "给 Claude 一个任务…"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Antigravity"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "•"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "给 Antigravity 一个任务…"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Flow"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "agent"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "agent"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "agent"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Flow 工作台"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

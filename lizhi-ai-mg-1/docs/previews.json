@@ -1,0 +1,19 @@
+{
+  "images": [
+    {
+      "path": "docs/preview-makers/contact-sheet.jpg",
+      "sha256": "45b91772e22f35bad288d13f9e48ba409fb8a9b1cf4ffce7ddb74ffed8e9444e"
+    },
+    {
+      "path": "docs/preview-makers/frame-00-at-1s.png",
+      "sha256": "51e19697aa7beb6b70cb5536cf7d2d4c12c3c7b552bd438d50c08482ef14f331"
+    },
+    {
+      "path": "docs/preview-makers/frame-01-at-4s.png",
+      "sha256": "328629bdf69558a418c8ec083c2f869e83a8585617ed8d8f57f3451f09fb262a"
+    }
+  ],
+  "ocr": "docs/preview-ocr.json",
+  "ocr_records": 3,
+  "scope": "此前实际Hyperframes通用makers示例的静帧与OCR，不是当前成片验收"
+}

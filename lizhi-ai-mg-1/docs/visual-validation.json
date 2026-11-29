@@ -1,0 +1,28 @@
+{
+  "scope": "单组件makers的Data品牌与蓝色通用人物输入，非全片验收",
+  "runtime_sha256": "8b0b5e842df197eb71a0ad33fd8f51c640984aea9485941887888b628f469d85",
+  "checks": {
+    "check": {
+      "ok": true,
+      "lint_errors": 0,
+      "runtime_errors": 0,
+      "layout_errors": 0
+    },
+    "inspect": {
+      "ok": true,
+      "lint_errors": null,
+      "runtime_errors": null,
+      "layout_errors": 0
+    }
+  },
+  "snapshot_times": [
+    1,
+    4
+  ],
+  "ocr_completed": true,
+  "visual_observation": "实际快照为主管到两路助手及通用人物分层到场，Data品牌在卡片内完整可见",
+  "snapshot_images": [
+    "preview-makers/frame-00-at-1s.png",
+    "preview-makers/frame-01-at-4s.png"
+  ]
+}

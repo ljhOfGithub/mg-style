@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "缩略时间线与片尾地址",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "05-timeline"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "description": "当前场景实际消费的 actions 参数"
+        },
+        "addressLabel": {
+          "description": "当前场景实际消费的 addressLabel 参数"
+        },
+        "count": {
+          "description": "当前场景实际消费的 count 参数"
+        },
+        "thumbnails": {
+          "description": "当前场景实际消费的 thumbnails 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "★"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": " 120K+"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "0:00"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "FLOW"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "总管"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "工作区"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "DIFF"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "任务"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "代码"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "结果"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "审查"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "完成"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "片尾"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "⌖"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "地址 · 在片尾"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "♡"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "点赞"
+        },
+        "txt_017": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "★"
+        },
+        "txt_018": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "收藏"
+        },
+        "txt_019": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "▶"
+        },
+        "txt_020": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "再看"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {
+            "#time-line": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 1
+            }
+          }
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

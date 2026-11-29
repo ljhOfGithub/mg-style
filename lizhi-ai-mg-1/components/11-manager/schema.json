@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "总管与异常闭环",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "11-manager"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "goal": {
+          "description": "当前场景实际消费的 goal 参数"
+        },
+        "manager": {
+          "description": "当前场景实际消费的 manager 参数"
+        },
+        "tasks": {
+          "description": "当前场景实际消费的 tasks 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        },
+        "workers": {
+          "description": "当前场景实际消费的 workers 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "01 总管"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✳"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Claude"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "agent"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "总管"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "任务 A"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "任务 B"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "A"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Antigravity"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "任务 C"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_017": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "以前 · 逐个派活"
+        },
+        "txt_018": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "现在 · 只给目标"
+        },
+        "txt_019": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "×"
+        },
+        "txt_020": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "×"
+        },
+        "txt_021": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "×"
+        },
+        "txt_022": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "目标：制作一条视频"
+        },
+        "txt_023": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "拆解任务"
+        },
+        "txt_024": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 结果已返回"
+        },
+        "txt_025": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "查询资料"
+        },
+        "txt_026": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 结果已返回"
+        },
+        "txt_027": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "整理结果"
+        },
+        "txt_028": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 结果已返回"
+        },
+        "txt_029": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "!"
+        },
+        "txt_030": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "怎么办？"
+        },
+        "txt_031": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "换个办法"
+        },
+        "txt_032": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 不用一直盯着"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {
+            "#s-worker-0-bar i": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 1
+            },
+            "#s-worker-1-bar i": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 1
+            },
+            "#s-worker-2-bar i": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 1
+            }
+          }
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

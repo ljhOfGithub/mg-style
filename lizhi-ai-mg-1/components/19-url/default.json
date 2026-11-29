@@ -1,0 +1,25 @@
+{
+  "format": "lizhi-component@1",
+  "component": "19-url",
+  "duration": 3.5,
+  "source_duration": 3.5,
+  "kind": "url",
+  "content": {},
+  "text": {},
+  "data": {},
+  "media": {
+    "actor": "assets/placeholders/actor.svg",
+    "app-case": "assets/placeholders/media.svg",
+    "github-case": "assets/placeholders/media.svg"
+  },
+  "navigation": {
+    "series": "工具工作台",
+    "items": [
+      "01 工具介绍",
+      "02 功能拆解",
+      "03 使用示例",
+      "04 相关链接"
+    ],
+    "chapter": 3
+  }
+}

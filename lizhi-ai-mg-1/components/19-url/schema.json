@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "网址与留言",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "19-url"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "button": {
+          "description": "当前场景实际消费的 button 参数"
+        },
+        "question": {
+          "description": "当前场景实际消费的 question 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        },
+        "url": {
+          "description": "当前场景实际消费的 url 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "项目地址"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "◉"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "➤ 跟我说"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {
+            "#s-address-text": {
+              "type": "string",
+              "default": "example.com/flowdesk"
+            },
+            "#s-comment-text": {
+              "type": "string",
+              "default": "下期想看什么项目？"
+            }
+          }
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

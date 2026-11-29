@@ -7,3 +7,5 @@
 `nana mg1`的动作适配、通用示例与资源许可见[nana mg1来源与许可](nana-mg-1/来源与许可.md)。本风格同样不分发参考原片、个人角色或音轨。
 
 - [deverel mg1 来源与许可](<deverel mg1/NOTICE.md>)
+
+- [栗知AI mg 1 来源与许可](lizhi-ai-mg-1/NOTICE.md)

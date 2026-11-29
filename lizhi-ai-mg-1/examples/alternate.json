@@ -1,0 +1,14 @@
+{
+  "format": "lizhi-component@1",
+  "component": "04-counter",
+  "duration": 4,
+  "content": {
+    "brand": "Flow",
+    "note": "278K+ 示例计数"
+  },
+  "data": {
+    "counters": {
+      "#star-value": 278
+    }
+  }
+}

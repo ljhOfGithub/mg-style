@@ -1,0 +1,2750 @@
+{
+  "format": "lizhi-catalog@1",
+  "components": [
+    {
+      "id": "01-opening",
+      "kind": "opening",
+      "name": "环形任务卡与中心两级强调",
+      "duration": 8.3,
+      "source_window": [
+        0,
+        8.3
+      ],
+      "entry": "01-opening/index.mjs",
+      "template": "01-opening/scene.mjs",
+      "default": "01-opening/default.json",
+      "schema": "01-opening/schema.json",
+      "preview_entry": "01-opening/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "✳",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "Claude Code",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "目标：制作工具介绍",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "● 合并冲突",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "运行中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "同时在跑的 AI ",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "实时",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "0",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "个",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "○",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "拆任务",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "○",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "派给 Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "○",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "收结果",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "○",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "剪辑成片",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_021",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_022",
+          "default": "写稿",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_023",
+          "default": "口播稿 · 第 3 版",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_024",
+          "default": "人成了传话筒",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_025",
+          "default": "已生成 5 段 · 等待拍板",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_026",
+          "default": "逐行对比 · orchestrator.ts",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_027",
+          "default": "function split(goal) {",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_028",
+          "default": "− return [goal]",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_029",
+          "default": "+ return plan(goal)",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_030",
+          "default": "+   .map(dispatch)",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_031",
+          "default": "}",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_032",
+          "default": "工作区 · worktree",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_033",
+          "default": "main/",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_034",
+          "default": "wt-拆视频/",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_035",
+          "default": "wt-查资料/",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_036",
+          "default": "wt-写稿/",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_037",
+          "default": "今日推荐",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_038",
+          "default": "爆",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_039",
+          "default": "火",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_040",
+          "default": "的",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_041",
+          "default": "开",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_042",
+          "default": "源",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_043",
+          "default": "项",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_044",
+          "default": "目",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_045",
+          "default": "同时指挥好几个 AI 干活",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_046",
+          "default": "还不让它们打架",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_047",
+          "default": "GITHUB 开源推荐 · EP01",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "state",
+        "fade",
+        "style",
+        "mask",
+        "counter",
+        "typing",
+        "bar",
+        "draw"
+      ],
+      "data_fields": {
+        "typing": [
+          {
+            "target": "#orbit-claude-copy",
+            "default": "目标：制作工具介绍\n拆成 3 个任务\n→ 派给 Codex × 2\n→ 写稿交给 Antigravity"
+          },
+          {
+            "target": "#orbit-conflict-code",
+            "default": "<<<<<<< agent-1\nconst plan = split(goal)\n=======\nconst plan = [goal]\n>>>>>>> agent-2"
+          },
+          {
+            "target": "#orbit-codex-code",
+            "default": "$ codex exec \"拆对标视频\"\n› 核对任务边界\n› 输出 拆解.md"
+          }
+        ],
+        "counters": [
+          {
+            "target": "#orbit-count",
+            "from": 0,
+            "to": 1
+          },
+          {
+            "target": "#orbit-count",
+            "from": 1,
+            "to": 3
+          }
+        ],
+        "bars": [
+          {
+            "target": "#orbit-tree-bar-0",
+            "from": 0.03,
+            "to": 0.98
+          },
+          {
+            "target": "#orbit-tree-bar-1",
+            "from": 0.03,
+            "to": 0.74
+          },
+          {
+            "target": "#orbit-tree-bar-2",
+            "from": 0.03,
+            "to": 0.5
+          },
+          {
+            "target": "#orbit-tree-bar-3",
+            "from": 0.03,
+            "to": 0.89
+          }
+        ]
+      },
+      "content_keys": [
+        "conflictCode",
+        "eyebrow",
+        "hook",
+        "managerText",
+        "punch",
+        "relayText",
+        "series",
+        "tasks",
+        "terminalCode",
+        "title",
+        "tools"
+      ]
+    },
+    {
+      "id": "02-brand",
+      "kind": "brand",
+      "name": "ORCA字形纹理",
+      "duration": 1.299999999999999,
+      "source_window": [
+        8.3,
+        9.6
+      ],
+      "entry": "02-brand/index.mjs",
+      "template": "02-brand/scene.mjs",
+      "default": "02-brand/default.json",
+      "schema": "02-brand/schema.json",
+      "preview_entry": "02-brand/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "◉ OPEN SOURCE",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "FLOW",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "Run a fleet of coding agents.",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "mask",
+        "state",
+        "fade",
+        "style"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "brand",
+        "subtitle"
+      ]
+    },
+    {
+      "id": "03-screen-tease",
+      "kind": "screen-tease",
+      "name": "软件截图分块揭示",
+      "duration": 1.700000000000001,
+      "source_window": [
+        9.6,
+        11.3
+      ],
+      "entry": "03-screen-tease/index.mjs",
+      "template": "03-screen-tease/scene.mjs",
+      "default": "03-screen-tease/default.json",
+      "schema": "03-screen-tease/schema.json",
+      "preview_entry": "03-screen-tease/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "GitHub · 开源",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "mask",
+        "move",
+        "fade"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "label"
+      ]
+    },
+    {
+      "id": "04-counter",
+      "kind": "counter",
+      "name": "星数计数卡",
+      "duration": 2,
+      "source_window": [
+        11.3,
+        13.3
+      ],
+      "entry": "04-counter/index.mjs",
+      "template": "04-counter/scene.mjs",
+      "default": "04-counter/default.json",
+      "schema": "04-counter/schema.json",
+      "preview_entry": "04-counter/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "GITHUB STARS",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "Flow",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "★",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "0",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "120,000+ GITHUB STARS",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "counter",
+        "fade"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [
+          {
+            "target": "#star-value",
+            "from": 0,
+            "to": 120
+          }
+        ],
+        "bars": []
+      },
+      "content_keys": [
+        "brand",
+        "label",
+        "note"
+      ]
+    },
+    {
+      "id": "05-timeline",
+      "kind": "timeline",
+      "name": "缩略时间线与片尾地址",
+      "duration": 3.5,
+      "source_window": [
+        13.3,
+        16.8
+      ],
+      "entry": "05-timeline/index.mjs",
+      "template": "05-timeline/scene.mjs",
+      "default": "05-timeline/default.json",
+      "schema": "05-timeline/schema.json",
+      "preview_entry": "05-timeline/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "★",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": " 120K+",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "0:00",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "FLOW",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "工作区",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "DIFF",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "任务",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "代码",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "结果",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "审查",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "完成",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "片尾",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "⌖",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "地址 · 在片尾",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "♡",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "点赞",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "★",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "收藏",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "▶",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "再看",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "bar",
+        "fade"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": [
+          {
+            "target": "#time-line",
+            "from": 0,
+            "to": 1
+          }
+        ]
+      },
+      "content_keys": [
+        "actions",
+        "addressLabel",
+        "count",
+        "thumbnails"
+      ]
+    },
+    {
+      "id": "06-makers",
+      "kind": "makers",
+      "name": "三助手与成果卡",
+      "duration": 5.800000000000001,
+      "source_window": [
+        16.8,
+        22.6
+      ],
+      "entry": "06-makers/index.mjs",
+      "template": "06-makers/scene.mjs",
+      "default": "06-makers/default.json",
+      "schema": "06-makers/schema.json",
+      "preview_entry": "06-makers/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "流程示例",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "Flow",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "拆任务",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "·",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "执行",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "·",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "核对",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "✳",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "总管 · 协调",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "拆解 · 查资料",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "整理 · 写稿",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "你只需提目标 · 拍板",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "任务拆解",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "资料归纳",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "✓ 拍板",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "draw"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "approval",
+        "brand",
+        "caseLabel",
+        "leftRole",
+        "managerRole",
+        "models",
+        "rightRole",
+        "userRole"
+      ]
+    },
+    {
+      "id": "07-switching",
+      "kind": "switching",
+      "name": "叠窗与传话路径",
+      "duration": 5.599999999999998,
+      "source_window": [
+        22.6,
+        28.2
+      ],
+      "entry": "07-switching/index.mjs",
+      "template": "07-switching/scene.mjs",
+      "default": "07-switching/default.json",
+      "schema": "07-switching/schema.json",
+      "preview_entry": "07-switching/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "•",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "给 Codex 一个任务…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "•",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "给 Claude 一个任务…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "•",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "给 Antigravity 一个任务…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "⌘",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "＋",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "Tab",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "切换 ×",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "0",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "你",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "制作一条工具视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "制作一条工具视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "制作一条工具视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "传话筒",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "state",
+        "draw"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "forEach",
+        "models",
+        "relayLabel",
+        "request",
+        "userLabel"
+      ]
+    },
+    {
+      "id": "08-gather",
+      "kind": "gather",
+      "name": "三窗收拢工作台",
+      "duration": 4.400000000000002,
+      "source_window": [
+        28.2,
+        32.6
+      ],
+      "entry": "08-gather/index.mjs",
+      "template": "08-gather/scene.mjs",
+      "default": "08-gather/default.json",
+      "schema": "08-gather/schema.json",
+      "preview_entry": "08-gather/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "•",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "给 Codex 一个任务…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "•",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "给 Claude 一个任务…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "•",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "给 Antigravity 一个任务…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "Flow",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "agent",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "agent",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "agent",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "Flow 工作台",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "draw",
+        "fade"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "brand",
+        "label",
+        "models"
+      ]
+    },
+    {
+      "id": "09-platforms",
+      "kind": "platforms",
+      "name": "软件、MIT与三系统",
+      "duration": 4.600000000000001,
+      "source_window": [
+        32.6,
+        37.2
+      ],
+      "entry": "09-platforms/index.mjs",
+      "template": "09-platforms/scene.mjs",
+      "default": "09-platforms/default.json",
+      "schema": "09-platforms/schema.json",
+      "preview_entry": "09-platforms/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "LICENSE",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "MIT",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "♧ 开源免费",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "macOS",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "Windows",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "Linux",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "✓",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "freeLabel",
+        "license",
+        "licenseLabel",
+        "platformIcons",
+        "platforms"
+      ]
+    },
+    {
+      "id": "10-feature-cloud",
+      "kind": "feature-cloud",
+      "name": "功能云筛出三卡",
+      "duration": 3.3999999999999986,
+      "source_window": [
+        37.2,
+        40.6
+      ],
+      "entry": "10-feature-cloud/index.mjs",
+      "template": "10-feature-cloud/scene.mjs",
+      "default": "10-feature-cloud/default.json",
+      "schema": "10-feature-cloud/schema.json",
+      "preview_entry": "10-feature-cloud/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "任务",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "终端",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "工作区",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "自动化",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "逐行审查",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "手机端",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "三个",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "功能",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "01",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "♔",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "Orchestrator",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "02",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "⑂",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "工作区",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "Worktree",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "03",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "▤",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "逐行审查",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "Diff review",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "style",
+        "fade",
+        "state",
+        "draw"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "features",
+        "numeral",
+        "selected",
+        "selectedEnglish",
+        "title"
+      ]
+    },
+    {
+      "id": "11-manager",
+      "kind": "manager",
+      "name": "总管与异常闭环",
+      "duration": 11.399999999999999,
+      "source_window": [
+        40.6,
+        52
+      ],
+      "entry": "11-manager/index.mjs",
+      "template": "11-manager/scene.mjs",
+      "default": "11-manager/default.json",
+      "schema": "11-manager/schema.json",
+      "preview_entry": "11-manager/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "01 总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "✳",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "agent",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "任务 A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "任务 B",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "任务 C",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "以前 · 逐个派活",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "现在 · 只给目标",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "×",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "×",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_021",
+          "default": "×",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_022",
+          "default": "目标：制作一条视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_023",
+          "default": "拆解任务",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_024",
+          "default": "✓ 结果已返回",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_025",
+          "default": "查询资料",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_026",
+          "default": "✓ 结果已返回",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_027",
+          "default": "整理结果",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_028",
+          "default": "✓ 结果已返回",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_029",
+          "default": "!",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_030",
+          "default": "怎么办？",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_031",
+          "default": "换个办法",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_032",
+          "default": "✓ 不用一直盯着",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "fade",
+        "style",
+        "draw",
+        "bar"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": [
+          {
+            "target": "#s-worker-0-bar i",
+            "from": 0,
+            "to": 1
+          },
+          {
+            "target": "#s-worker-1-bar i",
+            "from": 0,
+            "to": 1
+          },
+          {
+            "target": "#s-worker-2-bar i",
+            "from": 0,
+            "to": 1
+          }
+        ]
+      },
+      "content_keys": [
+        "goal",
+        "manager",
+        "tasks",
+        "title",
+        "workers"
+      ]
+    },
+    {
+      "id": "12-worktrees",
+      "kind": "worktrees",
+      "name": "项目分出三工作区",
+      "duration": 3.700000000000003,
+      "source_window": [
+        52,
+        55.7
+      ],
+      "entry": "12-worktrees/index.mjs",
+      "template": "12-worktrees/scene.mjs",
+      "default": "12-worktrees/default.json",
+      "schema": "12-worktrees/schema.json",
+      "preview_entry": "12-worktrees/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "02 工作区",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "一个项目",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "main",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "任务 A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "worktree/feat/a",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "独立修改中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "任务 B",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "worktree/feat/b",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "独立修改中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "任务 C",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "worktree/feat/c",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "独立修改中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "worktree · 每个任务一个目录",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "draw",
+        "mask"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "paths",
+        "project",
+        "title",
+        "workers"
+      ]
+    },
+    {
+      "id": "13-conflict",
+      "kind": "conflict",
+      "name": "共用目录冲突",
+      "duration": 3.1999999999999957,
+      "source_window": [
+        55.7,
+        58.9
+      ],
+      "entry": "13-conflict/index.mjs",
+      "template": "13-conflict/scene.mjs",
+      "default": "13-conflict/default.json",
+      "schema": "13-conflict/schema.json",
+      "preview_entry": "13-conflict/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "02 工作区",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "以前 · 共用一个目录",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "✳",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "写入同一目录",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "写入同一目录",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "写入同一目录",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "project/main.ts",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "const task = pickTask();",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "await agent.run(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "return result;",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "save(task.id, output);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "// 共同修改的文件",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "await claude.run(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "await codex.run(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "await agent.run(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "!",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_021",
+          "default": "!",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_022",
+          "default": "!",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_023",
+          "default": "互相覆盖",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "draw",
+        "fade",
+        "style"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "path",
+        "title",
+        "warning"
+      ]
+    },
+    {
+      "id": "14-isolated",
+      "kind": "isolated",
+      "name": "独立目录并行修改",
+      "duration": 3.3000000000000043,
+      "source_window": [
+        58.9,
+        62.2
+      ],
+      "entry": "14-isolated/index.mjs",
+      "template": "14-isolated/scene.mjs",
+      "default": "14-isolated/default.json",
+      "schema": "14-isolated/schema.json",
+      "preview_entry": "14-isolated/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "02 工作区",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "现在 · 各改各的目录",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "任务 A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "worktree/feat/a",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "独立修改中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "任务 B",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "worktree/feat/b",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "独立修改中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "任务 C",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "worktree/feat/c",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "独立修改中",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "✓ 完成",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "✓ 不打架",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "mask"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "paths",
+        "title",
+        "workers"
+      ]
+    },
+    {
+      "id": "15-diff",
+      "kind": "diff",
+      "name": "搜索到行级反馈",
+      "duration": 8.200000000000003,
+      "source_window": [
+        62.2,
+        70.4
+      ],
+      "entry": "15-diff/index.mjs",
+      "template": "15-diff/scene.mjs",
+      "default": "15-diff/default.json",
+      "schema": "15-diff/schema.json",
+      "preview_entry": "15-diff/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "03 逐行审查",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "不用满项目翻",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "● ● ●",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "◉ Flow",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "src/dispatch.ts",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "+4 −2",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "12",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "function dispatch(task) {",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "13",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "  const worker = pickAgent(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "14 −",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "  await worker.run(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "14 +",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "  const out = await worker.run(task);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "15 +",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "  report(out);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "16",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "  return worker.id;",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "17 −",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "  cache.set(task.id, true);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "17 +",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_021",
+          "default": "  cache.set(task.id, out);",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_022",
+          "default": "18",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_023",
+          "default": "}",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_024",
+          "default": "+",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_025",
+          "default": "⊞ diff",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_026",
+          "default": "这里要存结果，不是 true",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_027",
+          "default": "›_ Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_028",
+          "default": "✓ 已收到",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "style",
+        "fade",
+        "typing"
+      ],
+      "data_fields": {
+        "typing": [
+          {
+            "target": "#s-feedback-text",
+            "default": "这里要存结果，不是 true"
+          }
+        ],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "code",
+        "feedback",
+        "filename",
+        "searchLabel",
+        "title"
+      ]
+    },
+    {
+      "id": "16-toggle",
+      "kind": "toggle",
+      "name": "聊天与终端翻面",
+      "duration": 7.3999999999999915,
+      "source_window": [
+        70.4,
+        77.8
+      ],
+      "entry": "16-toggle/index.mjs",
+      "template": "16-toggle/scene.mjs",
+      "default": "16-toggle/default.json",
+      "schema": "16-toggle/schema.json",
+      "preview_entry": "16-toggle/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "随时切换",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "● ● ●",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "◉ Flow",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "▣ 命令行",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "▢ 会话",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "• • •",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "▣ 终端命令行模式",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "▢ 会话模式",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "⇄",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "✓ 想用哪个，随你",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "fade"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "answer",
+        "question",
+        "terminal",
+        "title"
+      ]
+    },
+    {
+      "id": "17-behind",
+      "kind": "behind",
+      "name": "深紫分工案例",
+      "duration": 23.30000000000001,
+      "source_window": [
+        77.8,
+        102.4
+      ],
+      "entry": "17-behind/index.mjs",
+      "template": "17-behind/scene.mjs",
+      "default": "17-behind/default.json",
+      "schema": "17-behind/schema.json",
+      "preview_entry": "17-behind/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "分工示例",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "▣ 视频任务",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "▶",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "制作一条工具视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "示例流程",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "✳",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "Claude",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "总管",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "拆对标视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "›_",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "Codex",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "查 Flow 资料",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "Antigravity",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "写稿",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_017",
+          "default": "目标：制作工具视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_018",
+          "default": "拆对标视频",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_019",
+          "default": "查 Flow 资料",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_020",
+          "default": "!",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_021",
+          "default": "卡住了…",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_022",
+          "default": "不要瞎折腾",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_023",
+          "default": "怎么办？",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_024",
+          "default": "换个办法",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_025",
+          "default": "◉ 核对 Flow",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_026",
+          "default": "安装包",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_027",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_028",
+          "default": "官网",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_029",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_030",
+          "default": "仓库",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_031",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_032",
+          "default": "同名项目",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_033",
+          "default": "同名项目 A ",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_034",
+          "default": "×",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_035",
+          "default": "同名项目 B ",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_036",
+          "default": "×",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_037",
+          "default": "◉ 正版 Flow  ✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_038",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_039",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_040",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_041",
+          "default": "✎ 稿子",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_042",
+          "default": "✓ 拍板",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_043",
+          "default": "✓ 拍板",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_044",
+          "default": "▣ 剪辑",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_045",
+          "default": "画面",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_046",
+          "default": "字幕",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_047",
+          "default": "声音",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_048",
+          "default": "▂▅▃▇▅▂▆▄▅▇▃▅▂▇▅▃▆▂▅▇▅▃▆",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_049",
+          "default": "✓ 成片",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "draw",
+        "bar",
+        "fade",
+        "style",
+        "mask"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": [
+          {
+            "target": "#s-codex-a-bar i",
+            "from": 0.08,
+            "to": 0.72
+          },
+          {
+            "target": "#s-codex-b-bar i",
+            "from": 0.08,
+            "to": 0.72
+          },
+          {
+            "target": "#s-writer-bar i",
+            "from": 0,
+            "to": 1
+          }
+        ]
+      },
+      "content_keys": [
+        "document",
+        "goal",
+        "manager",
+        "taskA",
+        "taskB",
+        "title",
+        "videoLabel",
+        "writerTask"
+      ]
+    },
+    {
+      "id": "18-summary",
+      "kind": "summary",
+      "name": "三功能回收工作台",
+      "duration": 5.3999999999999915,
+      "source_window": [
+        102.4,
+        107.8
+      ],
+      "entry": "18-summary/index.mjs",
+      "template": "18-summary/scene.mjs",
+      "default": "18-summary/default.json",
+      "schema": "18-summary/schema.json",
+      "preview_entry": "18-summary/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "✓",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "三点带走",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "● ● ●",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": " ◉ Flow · 工作台",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "01",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "总管派活",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": "✳ · ›_ · A",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "02",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": "工作区各改各的",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "▱ A　▱ B　▱ C",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "03",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "改动逐行审查",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "☆ 一个工作台",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "labels",
+        "title"
+      ]
+    },
+    {
+      "id": "19-url",
+      "kind": "url",
+      "name": "网址与留言",
+      "duration": 3.5,
+      "source_window": [
+        107.8,
+        111.3
+      ],
+      "entry": "19-url/index.mjs",
+      "template": "19-url/scene.mjs",
+      "default": "19-url/default.json",
+      "schema": "19-url/schema.json",
+      "preview_entry": "19-url/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "项目地址",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "◉",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "➤ 跟我说",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "move",
+        "typing",
+        "mask",
+        "fade"
+      ],
+      "data_fields": {
+        "typing": [
+          {
+            "target": "#s-address-text",
+            "default": "example.com/flowdesk"
+          },
+          {
+            "target": "#s-comment-text",
+            "default": "下期想看什么项目？"
+          }
+        ],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "button",
+        "question",
+        "title",
+        "url"
+      ]
+    },
+    {
+      "id": "20-outro",
+      "kind": "outro",
+      "name": "自有角色与三操作",
+      "duration": 4.766666700000002,
+      "source_window": [
+        111.3,
+        116.0666667
+      ],
+      "entry": "20-outro/index.mjs",
+      "template": "20-outro/scene.mjs",
+      "default": "20-outro/default.json",
+      "schema": "20-outro/schema.json",
+      "preview_entry": "20-outro/preview.mjs",
+      "media_slots": [
+        "actor",
+        "app-case",
+        "github-case"
+      ],
+      "fields": [
+        {
+          "key": "txt_000",
+          "default": "◉",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_001",
+          "default": "继续一起看开源工具",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_002",
+          "default": "☆ 下期见",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_003",
+          "default": "开源工具笔记",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_004",
+          "default": "觉得有用，",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_005",
+          "default": "点赞",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_006",
+          "default": " · ",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_007",
+          "default": "收藏",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_008",
+          "default": " · ",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_009",
+          "default": "关注",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_010",
+          "default": "♡",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_011",
+          "default": "点赞",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_012",
+          "default": "☆",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_013",
+          "default": "收藏",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_014",
+          "default": "＋",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_015",
+          "default": "关注",
+          "maxLength": 80
+        },
+        {
+          "key": "txt_016",
+          "default": "✓ 已关注",
+          "maxLength": 80
+        }
+      ],
+      "action_types": [
+        "state",
+        "move",
+        "fade",
+        "style"
+      ],
+      "data_fields": {
+        "typing": [],
+        "counters": [],
+        "bars": []
+      },
+      "content_keys": [
+        "actions",
+        "bye",
+        "channel",
+        "first",
+        "url"
+      ]
+    }
+  ]
+}

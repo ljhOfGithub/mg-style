@@ -1,0 +1,13 @@
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
+import {textSlots} from '../runtime/core.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');const file=root+'/components/catalog.json';const catalog=JSON.parse(fs.readFileSync(file));
+for(const c of catalog.components){
+ const module=await import('file://'+root+'/components/'+c.id+'/scene.mjs');const def=module.buildScene({kind:c.kind,id:c.id,index:0,duration:c.duration,content:{}});
+ c.content_keys=[...new Set([...fs.readFileSync(root+'/components/'+c.id+'/scene.mjs','utf8').matchAll(/(?:content|q)\.(\w+)/g)].map(m=>m[1]))].sort();
+ c.fields=textSlots(def.html);c.action_types=[...new Set(def.events.map(e=>e.type))];
+ c.data_fields={typing:def.events.filter(e=>e.type==='typing').map(e=>({target:e.target,default:e.text})),counters:def.events.filter(e=>e.type==='counter').map(e=>({target:e.target,from:e.from,to:e.to})),bars:def.events.filter(e=>e.type==='bar').map(e=>({target:e.target,from:e.from,to:e.to}))};
+ const schema={$schema:'https://json-schema.org/draft/2020-12/schema',title:c.name,type:'object',required:['component'],properties:{format:{const:'lizhi-component@1'},component:{const:c.id},duration:{type:'number',exclusiveMinimum:0,maximum:600},source_duration:{type:'number',exclusiveMinimum:0},frame_count:{type:'integer',minimum:1},content:{type:'object',description:'现有语义参数；静态文字可使用text槽'},text:{type:'object',additionalProperties:false,properties:Object.fromEntries(c.fields.map(f=>[f.key,{type:'string',maxLength:f.maxLength,default:f.default}]))},data:{type:'object',properties:{typing:{type:'object',properties:Object.fromEntries(c.data_fields.typing.map(f=>[f.target,{type:'string',default:f.default}]))},counters:{type:'object',properties:Object.fromEntries(c.data_fields.counters.map(f=>[f.target,{type:'number',default:f.to}]))},bars:{type:'object',properties:Object.fromEntries(c.data_fields.bars.map(f=>[f.target,{type:'number',minimum:0,maximum:1,default:f.to}]))},paths:{type:'object',description:'既有SVG路径的d属性，键为data-mg-id选择器'}}},media:{type:'object',properties:Object.fromEntries(['actor','app-case','github-case'].map(k=>[k,{type:'string',description:'调用者图片路径，支持PNG/JPEG/WebP/SVG'}]))},navigation:{type:'object'},motionKnots:{type:'array'},replacements:{type:'object',additionalProperties:{type:'string'}}}};
+ schema.properties.content={type:'object',additionalProperties:false,properties:Object.fromEntries(c.content_keys.map(k=>[k,{description:'当前场景实际消费的 '+k+' 参数'}]))};
+ fs.writeFileSync(root+'/components/'+c.id+'/schema.json',JSON.stringify(schema,null,2));
+}
+fs.writeFileSync(file,JSON.stringify(catalog,null,2));console.log('20个组件目录/schema已更新');

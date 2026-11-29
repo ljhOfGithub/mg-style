@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "scope": "源码、参数行为、独立导出及公开资源边界；非任意输入动态审美保证",
+  "components": 20,
+  "independent_exports": 20,
+  "example_exports": 2,
+  "behavior_combinations": 64,
+  "cta_pointer_regression": true,
+  "media_replacement": true,
+  "standalone_rebuild": true,
+  "public_audio_files": 0,
+  "preview_ocr_records": 3,
+  "files": 157
+}

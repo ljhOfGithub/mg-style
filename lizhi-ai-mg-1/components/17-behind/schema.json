@@ -1,0 +1,384 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "深紫分工案例",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "17-behind"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "document": {
+          "description": "当前场景实际消费的 document 参数"
+        },
+        "goal": {
+          "description": "当前场景实际消费的 goal 参数"
+        },
+        "manager": {
+          "description": "当前场景实际消费的 manager 参数"
+        },
+        "taskA": {
+          "description": "当前场景实际消费的 taskA 参数"
+        },
+        "taskB": {
+          "description": "当前场景实际消费的 taskB 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        },
+        "videoLabel": {
+          "description": "当前场景实际消费的 videoLabel 参数"
+        },
+        "writerTask": {
+          "description": "当前场景实际消费的 writerTask 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "分工示例"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "▣ 视频任务"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "▶"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "制作一条工具视频"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "示例流程"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✳"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Claude"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "总管"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "拆对标视频"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "查 Flow 资料"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "A"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Antigravity"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "写稿"
+        },
+        "txt_017": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "目标：制作工具视频"
+        },
+        "txt_018": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "拆对标视频"
+        },
+        "txt_019": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "查 Flow 资料"
+        },
+        "txt_020": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "!"
+        },
+        "txt_021": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "卡住了…"
+        },
+        "txt_022": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "不要瞎折腾"
+        },
+        "txt_023": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "怎么办？"
+        },
+        "txt_024": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "换个办法"
+        },
+        "txt_025": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "◉ 核对 Flow"
+        },
+        "txt_026": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "安装包"
+        },
+        "txt_027": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_028": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "官网"
+        },
+        "txt_029": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_030": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "仓库"
+        },
+        "txt_031": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_032": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "同名项目"
+        },
+        "txt_033": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "同名项目 A "
+        },
+        "txt_034": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "×"
+        },
+        "txt_035": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "同名项目 B "
+        },
+        "txt_036": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "×"
+        },
+        "txt_037": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "◉ 正版 Flow  ✓"
+        },
+        "txt_038": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_039": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_040": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓"
+        },
+        "txt_041": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✎ 稿子"
+        },
+        "txt_042": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 拍板"
+        },
+        "txt_043": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 拍板"
+        },
+        "txt_044": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "▣ 剪辑"
+        },
+        "txt_045": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "画面"
+        },
+        "txt_046": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "字幕"
+        },
+        "txt_047": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "声音"
+        },
+        "txt_048": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "▂▅▃▇▅▂▆▄▅▇▃▅▂▇▅▃▆▂▅▇▅▃▆"
+        },
+        "txt_049": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✓ 成片"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {
+            "#s-codex-a-bar i": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.72
+            },
+            "#s-codex-b-bar i": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.72
+            },
+            "#s-writer-bar i": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 1
+            }
+          }
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

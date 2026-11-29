@@ -1,0 +1,28 @@
+{
+  "include": [
+    "README.md",
+    "NOTICE.md",
+    "LICENSE",
+    "package.json",
+    ".gitignore",
+    "package-files.json",
+    "components",
+    "runtime",
+    "scripts",
+    "tests",
+    "assets",
+    "licenses",
+    "docs",
+    "风格.json",
+    "基线文件清单.json",
+    "tools",
+    "examples"
+  ],
+  "exclude": [
+    ".test-output",
+    "exports",
+    ".hyperframes",
+    "dist"
+  ],
+  "contains_private_media": false
+}

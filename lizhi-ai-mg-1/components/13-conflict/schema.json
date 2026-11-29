@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "共用目录冲突",
+  "type": "object",
+  "required": [
+    "component"
+  ],
+  "properties": {
+    "format": {
+      "const": "lizhi-component@1"
+    },
+    "component": {
+      "const": "13-conflict"
+    },
+    "duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 600
+    },
+    "source_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "description": "当前场景实际消费的 path 参数"
+        },
+        "title": {
+          "description": "当前场景实际消费的 title 参数"
+        },
+        "warning": {
+          "description": "当前场景实际消费的 warning 参数"
+        }
+      }
+    },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "txt_000": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "02 工作区"
+        },
+        "txt_001": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "以前 · 共用一个目录"
+        },
+        "txt_002": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "✳"
+        },
+        "txt_003": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Claude"
+        },
+        "txt_004": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "写入同一目录"
+        },
+        "txt_005": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "›_"
+        },
+        "txt_006": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Codex"
+        },
+        "txt_007": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "写入同一目录"
+        },
+        "txt_008": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "A"
+        },
+        "txt_009": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "Antigravity"
+        },
+        "txt_010": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "写入同一目录"
+        },
+        "txt_011": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "project/main.ts"
+        },
+        "txt_012": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "const task = pickTask();"
+        },
+        "txt_013": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "await agent.run(task);"
+        },
+        "txt_014": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "return result;"
+        },
+        "txt_015": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "save(task.id, output);"
+        },
+        "txt_016": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "// 共同修改的文件"
+        },
+        "txt_017": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "await claude.run(task);"
+        },
+        "txt_018": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "await codex.run(task);"
+        },
+        "txt_019": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "await agent.run(task);"
+        },
+        "txt_020": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "!"
+        },
+        "txt_021": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "!"
+        },
+        "txt_022": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "!"
+        },
+        "txt_023": {
+          "type": "string",
+          "maxLength": 80,
+          "default": "互相覆盖"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "typing": {
+          "type": "object",
+          "properties": {}
+        },
+        "counters": {
+          "type": "object",
+          "properties": {}
+        },
+        "bars": {
+          "type": "object",
+          "properties": {}
+        },
+        "paths": {
+          "type": "object",
+          "description": "既有SVG路径的d属性，键为data-mg-id选择器"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "app-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        },
+        "github-case": {
+          "type": "string",
+          "description": "调用者图片路径，支持PNG/JPEG/WebP/SVG"
+        }
+      }
+    },
+    "navigation": {
+      "type": "object"
+    },
+    "motionKnots": {
+      "type": "array"
+    },
+    "replacements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}
