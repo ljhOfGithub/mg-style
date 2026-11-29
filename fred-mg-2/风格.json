@@ -12,7 +12,7 @@
   "component_count": 43,
   "scene_count": 43,
   "default_config": "examples/source-timeline.json",
-  "review_status": "已实际运行专用Python审片并按确认问题修订；原时序模板保留长停留。许可字体为近似，结尾预览保留已知内容/运动密度差异；不声称逐像素复原或自动候选全部通过",
+  "review_status": "2026-11-29用户否决：现实现不是合格的原视频MG模板提取；开场主体、裁区、分层及切换存在重大差异。历史技术检查保留，不代表提取完成。",
   "reference_source": {
     "platform": "douyin",
     "url": "https://www.douyin.com/video/7712675882543975689",
@@ -44,5 +44,12 @@
     "half_second_and_last_ocr_frames": 526,
     "execution_exit": 0,
     "candidate_status": "候选不是确诊或审美通过；保留当前结尾预览运动密度差异"
+  },
+  "extraction": {
+    "status": "REJECTED_IMPLEMENTATION",
+    "source": "docs/source-events.json",
+    "contract": "docs/source-extraction.md",
+    "ready_for_recreation": false,
+    "legacy_preview_only": true
   }
 }

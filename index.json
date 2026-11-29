@@ -70,7 +70,9 @@
       "scene_count": 43,
       "component_count": 43,
       "distribution": "public-components",
-      "reference_url": "https://www.douyin.com/video/7712675882543975689"
+      "reference_url": "https://www.douyin.com/video/7712675882543975689",
+      "extraction_status": "REJECTED_IMPLEMENTATION",
+      "ready_for_recreation": false
     }
   ]
 }
