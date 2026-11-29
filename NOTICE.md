@@ -9,3 +9,5 @@
 - [deverel mg1 来源与许可](<deverel mg1/NOTICE.md>)
 
 - [栗知AI mg 1 来源与许可](lizhi-ai-mg-1/NOTICE.md)
+
+- [小孔的 Ai 奇异点 mg 1 来源与许可](xiaokong-ai-singularity-mg-1/NOTICE.md)

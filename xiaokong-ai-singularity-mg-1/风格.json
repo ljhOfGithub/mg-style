@@ -1,0 +1,42 @@
+{
+  "format": "personal-mg-style@1",
+  "id": "xiaokong-ai-singularity-mg-1",
+  "name": "小孔的 Ai 奇异点 mg 1",
+  "version": "1.0.0",
+  "engine": "hyperframes",
+  "recreation_compositor": "hypit",
+  "distribution": "public-components",
+  "project_type": "frame-function-components",
+  "project": ".",
+  "component_count": 13,
+  "scene_count": 13,
+  "example_count": 2,
+  "component_catalog": "components/catalog.json",
+  "default_config": "examples/default.json",
+  "preview": "docs/public-preview.mp4",
+  "verify_command": [
+    "node",
+    "tools/verify.mjs"
+  ],
+  "reference_source": {
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7682753169402760498",
+    "share_url": "https://v.douyin.com/abRGwxDQs1U/",
+    "video_id": "7682753169402760498",
+    "author": "小孔的 Ai 奇异点",
+    "title": "本周Github热点：5个AI跨境电商工作流",
+    "verification": "完整8069帧参考片；57.5至59秒真实画面署名与OCR一致；实际片头为第48期，分享文本为第47期，保留该差异，不冒称获得原作者工程",
+    "rights": "来源仅用于风格与动作分析，不包含原片、原作者头像、个人旁白或第三方案例的再分发许可"
+  },
+  "public_audio_assets": [
+    {
+      "path": "assets/music/plains-of-luminescence-loop.mp3",
+      "sha256": "174f3ed595a40e2157da27d7bdc7991027f9a8fed72948c299b9db5a52b619ab",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://opengameart.org/content/plains-of-luminescence",
+      "author": "vitalezzz"
+    }
+  ],
+  "scope": "13组动作与独立素材槽；公开预览使用通用SVG占位，软件内部案例动作需导入自有视频，不伪造原片案例。"
+}

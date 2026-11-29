@@ -110,6 +110,18 @@
       "component_count": 20,
       "distribution": "public-components",
       "reference_url": "https://www.douyin.com/video/7709356610077871403"
+    },
+    {
+      "id": "xiaokong-ai-singularity-mg-1",
+      "name": "小孔的 Ai 奇异点 mg 1",
+      "version": "1.0.0",
+      "path": "xiaokong-ai-singularity-mg-1",
+      "engine": "hyperframes",
+      "recreation_compositor": "hypit",
+      "component_count": 13,
+      "scene_count": 13,
+      "distribution": "public-components",
+      "reference_url": "https://www.douyin.com/video/7682753169402760498"
     }
   ]
 }
