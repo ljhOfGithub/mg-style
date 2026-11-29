@@ -1,0 +1,2276 @@
+{
+  "format": "mg-component-catalog@1",
+  "source": {
+    "url": "https://www.douyin.com/video/7712675882543975689",
+    "share_url": "https://v.douyin.com/Uh1odKiCyaE/",
+    "author": "FredTalk",
+    "title": "11月GitHub十二大神级项目，三家大厂齐下场"
+  },
+  "components": [
+    {
+      "id": "slice-opening",
+      "name": "六条水平切片快切",
+      "kind": "opening",
+      "sourceRange": [
+        0,
+        60
+      ],
+      "parameters": [
+        "texts",
+        "items",
+        "media",
+        "frames"
+      ],
+      "textSlots": [
+        {
+          "key": "project-12",
+          "default": "Knowledge Work Plugins"
+        },
+        {
+          "key": "project-11",
+          "default": "Obsidian Skills"
+        },
+        {
+          "key": "project-10",
+          "default": "Multica"
+        },
+        {
+          "key": "project-09",
+          "default": "Vercel Skills"
+        },
+        {
+          "key": "project-08",
+          "default": "billion-context"
+        },
+        {
+          "key": "project-07",
+          "default": "Handy"
+        },
+        {
+          "key": "project-06",
+          "default": "App Store Compliance"
+        },
+        {
+          "key": "project-05",
+          "default": "The Agency"
+        },
+        {
+          "key": "project-04",
+          "default": "XERJ"
+        },
+        {
+          "key": "project-03",
+          "default": "Claude SEO"
+        },
+        {
+          "key": "project-02",
+          "default": "Strata"
+        },
+        {
+          "key": "project-01",
+          "default": "magpie"
+        }
+      ],
+      "mediaSlots": [
+        "project-12",
+        "project-11",
+        "project-10",
+        "project-09",
+        "project-08",
+        "project-07",
+        "project-06",
+        "project-05",
+        "project-04",
+        "project-03",
+        "project-02",
+        "project-01"
+      ]
+    },
+    {
+      "id": "scatter-overview",
+      "name": "散卡归位与十二格聚焦",
+      "kind": "overview",
+      "sourceRange": [
+        60,
+        325
+      ],
+      "parameters": [
+        "texts",
+        "items",
+        "media",
+        "frames"
+      ],
+      "textSlots": [
+        {
+          "key": "card-01",
+          "default": "magpie"
+        },
+        {
+          "key": "card-02",
+          "default": "Strata"
+        },
+        {
+          "key": "card-03",
+          "default": "Claude SEO"
+        },
+        {
+          "key": "card-04",
+          "default": "XERJ"
+        },
+        {
+          "key": "card-05",
+          "default": "The Agency"
+        },
+        {
+          "key": "card-06",
+          "default": "App合规守卫"
+        },
+        {
+          "key": "card-07",
+          "default": "Handy"
+        },
+        {
+          "key": "card-08",
+          "default": "十亿上下文"
+        },
+        {
+          "key": "card-09",
+          "default": "Vercel技能"
+        },
+        {
+          "key": "card-10",
+          "default": "Multica"
+        },
+        {
+          "key": "card-11",
+          "default": "Obsidian"
+        },
+        {
+          "key": "card-12",
+          "default": "Anthropic"
+        }
+      ],
+      "mediaSlots": [
+        "card-01",
+        "card-02",
+        "card-03",
+        "card-04",
+        "card-05",
+        "card-06",
+        "card-07",
+        "card-08",
+        "card-09",
+        "card-10",
+        "card-11",
+        "card-12"
+      ]
+    },
+    {
+      "id": "project-intro",
+      "name": "项目引导与计数",
+      "kind": "body",
+      "sourceRange": [
+        325,
+        430
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette",
+        "growth"
+      ],
+      "textSlots": [
+        {
+          "key": "N01-lead:text-43",
+          "default": "No.1"
+        },
+        {
+          "key": "N01-lead:text-58",
+          "default": "magpie"
+        },
+        {
+          "key": "N01-lead:text-66",
+          "default": "11月"
+        },
+        {
+          "key": "N01-lead:text-67",
+          "default": "+20,130"
+        },
+        {
+          "key": "N01-lead:text-68",
+          "default": "总4.2万"
+        },
+        {
+          "key": "N01-lead:text-69",
+          "default": "yetone/magpie"
+        },
+        {
+          "key": "N01-lead:text-70",
+          "default": "多套餐汇聚一个本地网关"
+        },
+        {
+          "key": "N01-lead:rank-ordinal-native",
+          "default": "第一名"
+        }
+      ],
+      "mediaSlots": [
+        "N01-lead:webpage"
+      ]
+    },
+    {
+      "id": "plan-gateway",
+      "name": "套餐汇入网关",
+      "kind": "body",
+      "sourceRange": [
+        430,
+        687
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N01-gateway:header-title",
+          "default": "magpie"
+        },
+        {
+          "key": "N01-gateway:text-0",
+          "default": "No.1"
+        },
+        {
+          "key": "N01-gateway:text-2",
+          "default": "Claude 套餐"
+        },
+        {
+          "key": "N01-gateway:text-3",
+          "default": "已接入"
+        },
+        {
+          "key": "N01-gateway:text-4",
+          "default": "ChatGPT 套餐"
+        },
+        {
+          "key": "N01-gateway:text-5",
+          "default": "已接入"
+        },
+        {
+          "key": "N01-gateway:text-6",
+          "default": "Kimi Code"
+        },
+        {
+          "key": "N01-gateway:text-7",
+          "default": "已接入"
+        },
+        {
+          "key": "N01-gateway:text-8",
+          "default": "GLM / API Key"
+        },
+        {
+          "key": "N01-gateway:text-9",
+          "default": "已接入"
+        },
+        {
+          "key": "N01-gateway:text-10",
+          "default": "magpie"
+        },
+        {
+          "key": "N01-gateway:text-11",
+          "default": "本地统一网关"
+        },
+        {
+          "key": "N01-gateway:text-12",
+          "default": "http://127.0.0.1:3425• 自动协议转换"
+        },
+        {
+          "key": "N01-gateway:text-13",
+          "default": "Claude Code"
+        },
+        {
+          "key": "N01-gateway:text-14",
+          "default": "Codex"
+        },
+        {
+          "key": "N01-gateway:text-15",
+          "default": "Cursor"
+        },
+        {
+          "key": "N01-gateway:text-16",
+          "default": "任意 Agent"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "quota-switch",
+      "name": "额度切换与隐私状态",
+      "kind": "body",
+      "sourceRange": [
+        687,
+        869
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N01-routing:header-title",
+          "default": "magpie"
+        },
+        {
+          "key": "N01-routing:text-0",
+          "default": "No.1"
+        },
+        {
+          "key": "N01-routing:text-2",
+          "default": "magpie routing=smart"
+        },
+        {
+          "key": "N01-routing:text-3",
+          "default": "多订阅池自动切流．Agent 零报错"
+        },
+        {
+          "key": "N01-routing:text-4",
+          "default": "无感续跑"
+        },
+        {
+          "key": "N01-routing:text-5",
+          "default": "主力订阅"
+        },
+        {
+          "key": "N01-routing:text-6",
+          "default": "Claude Max"
+        },
+        {
+          "key": "N01-routing:text-7",
+          "default": "自动接力"
+        },
+        {
+          "key": "N01-routing:text-8",
+          "default": "ChatGPT Pro"
+        },
+        {
+          "key": "N01-routing:text-9",
+          "default": "Kimi /GLM"
+        },
+        {
+          "key": "N01-routing:text-10",
+          "default": "额度用完"
+        },
+        {
+          "key": "N01-routing:text-11",
+          "default": "已接管"
+        },
+        {
+          "key": "N01-routing:text-12",
+          "default": "✓"
+        },
+        {
+          "key": "N01-routing:text-13",
+          "default": "备用池"
+        },
+        {
+          "key": "N01-routing:text-14",
+          "default": "热备"
+        },
+        {
+          "key": "N01-routing:text-15",
+          "default": "90+"
+        },
+        {
+          "key": "N01-routing:text-16",
+          "default": "本地隐私自动脱敏"
+        },
+        {
+          "key": "N01-routing:text-17",
+          "default": "支持 AI编程工具"
+        },
+        {
+          "key": "N01-routing:text-18",
+          "default": "API_KEY=[MASKED_LOCAL_#1] ✓"
+        },
+        {
+          "key": "N01-routing:text-19",
+          "default": "密钥密码先在本机掩码，回复后自动还原"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "model-cards",
+      "name": "双模型信息卡",
+      "kind": "body",
+      "sourceRange": [
+        984,
+        1272
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N02-models:header-title",
+          "default": "Strata"
+        },
+        {
+          "key": "N02-models:text-0",
+          "default": "No.2"
+        },
+        {
+          "key": "N02-models:text-2",
+          "default": "Qwen3.8-Flash-Next"
+        },
+        {
+          "key": "N02-models:text-3",
+          "default": "阿里千问前沿模型•普通消费显卡可跑"
+        },
+        {
+          "key": "N02-models:text-4",
+          "default": "腾讯"
+        },
+        {
+          "key": "N02-models:text-5",
+          "default": "Hy4-Flash"
+        },
+        {
+          "key": "N02-models:text-6",
+          "default": "混元大参数量化包•本地直跑"
+        },
+        {
+          "key": "N02-models:text-7",
+          "default": "完全免费开源"
+        },
+        {
+          "key": "N02-models:text-8",
+          "default": "不用注册账号"
+        },
+        {
+          "key": "N02-models:text-9",
+          "default": "一键本地运行"
+        }
+      ],
+      "mediaSlots": [
+        "N02-models:terminal-example"
+      ]
+    },
+    {
+      "id": "platform-cards",
+      "name": "平台卡与案例窗",
+      "kind": "body",
+      "sourceRange": [
+        1272,
+        1450
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N02-platforms:header-title",
+          "default": "Strata"
+        },
+        {
+          "key": "N02-platforms:text-0",
+          "default": "No.2"
+        },
+        {
+          "key": "N02-platforms:text-2",
+          "default": "macOS"
+        },
+        {
+          "key": "N02-platforms:text-3",
+          "default": "Windows"
+        },
+        {
+          "key": "N02-platforms:text-4",
+          "default": "Linux"
+        },
+        {
+          "key": "N02-platforms:text-5",
+          "default": ".dmg 安装包"
+        },
+        {
+          "key": "N02-platforms:text-6",
+          "default": "setup.exe"
+        },
+        {
+          "key": "N02-platforms:text-7",
+          "default": ".AppImage"
+        },
+        {
+          "key": "N02-platforms:text-34",
+          "default": "本地聊天"
+        },
+        {
+          "key": "N02-platforms:text-35",
+          "default": "AI 写代码"
+        },
+        {
+          "key": "N02-platforms:text-36",
+          "default": "看图理解"
+        },
+        {
+          "key": "N02-platforms:text-37",
+          "default": "实时预览"
+        }
+      ],
+      "mediaSlots": [
+        "N02-platforms:chat-garden-example"
+      ]
+    },
+    {
+      "id": "expert-grid",
+      "name": "专家数量与功能网格",
+      "kind": "body",
+      "sourceRange": [
+        1582,
+        1749
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N03-experts:header-title",
+          "default": "Claude SEO"
+        },
+        {
+          "key": "N03-experts:text-0",
+          "default": "No.3"
+        },
+        {
+          "key": "N03-experts:text-2",
+          "default": "29"
+        },
+        {
+          "key": "N03-experts:text-3",
+          "default": "20"
+        },
+        {
+          "key": "N03-experts:text-4",
+          "default": "个"
+        },
+        {
+          "key": "N03-experts:text-5",
+          "default": "SEO"
+        },
+        {
+          "key": "N03-experts:text-6",
+          "default": "子技能"
+        },
+        {
+          "key": "N03-experts:text-7",
+          "default": "个专家子 Agent"
+        },
+        {
+          "key": "N03-experts:text-8",
+          "default": "技术体检"
+        },
+        {
+          "key": "N03-experts:text-9",
+          "default": "速度诊断"
+        },
+        {
+          "key": "N03-experts:text-10",
+          "default": "Schema 结构化"
+        },
+        {
+          "key": "N03-experts:text-11",
+          "default": "AI 引用 GEO"
+        },
+        {
+          "key": "N03-experts:text-12",
+          "default": "站点地图"
+        },
+        {
+          "key": "N03-experts:text-13",
+          "default": "外链与权重"
+        }
+      ],
+      "mediaSlots": [
+        "N03-experts:repo-example"
+      ]
+    },
+    {
+      "id": "audit-checklist",
+      "name": "审计清单逐项通过",
+      "kind": "body",
+      "sourceRange": [
+        1749,
+        1978
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N03-audit:header-title",
+          "default": "Claude SEO"
+        },
+        {
+          "key": "N03-audit:text-0",
+          "default": "No.3"
+        },
+        {
+          "key": "N03-audit:text-2",
+          "default": "/seo audit https://yoursite.com"
+        },
+        {
+          "key": "N03-audit:text-3",
+          "default": "全面技术体检"
+        },
+        {
+          "key": "N03-audit:text-4",
+          "default": "抓取 / 索引 / Schema 结构化全检"
+        },
+        {
+          "key": "N03-audit:text-5",
+          "default": "网页速度诊断"
+        },
+        {
+          "key": "N03-audit:text-6",
+          "default": "Core Web Vitals 瓶颈定位"
+        },
+        {
+          "key": "N03-audit:text-7",
+          "default": "冲刺传统搜索排名"
+        },
+        {
+          "key": "N03-audit:text-8",
+          "default": "页面权重、站点地图与关键词优化"
+        },
+        {
+          "key": "N03-audit:text-9",
+          "default": "AI 搜索引擎引用优化（GEO）"
+        },
+        {
+          "key": "N03-audit:text-10",
+          "default": "提升被各大 AI 检索回答引用的概率"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "feature-pills",
+      "name": "功能标签换色与完成态",
+      "kind": "body",
+      "sourceRange": [
+        2080,
+        2320
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N04-labels:header-title",
+          "default": "XERJ"
+        },
+        {
+          "key": "N04-labels:text-0",
+          "default": "No.4"
+        },
+        {
+          "key": "N04-labels:text-2",
+          "default": "XERJ官方演示"
+        },
+        {
+          "key": "N04-labels:text-4",
+          "default": "• xerj.org"
+        },
+        {
+          "key": "N04-labels:text-9",
+          "default": "XERJ•PRODUCT TOUR"
+        },
+        {
+          "key": "N04-labels:text-33",
+          "default": "✓ MCP 服务"
+        },
+        {
+          "key": "N04-labels:text-34",
+          "default": "✓ 单 Rust 文件"
+        },
+        {
+          "key": "N04-labels:text-35",
+          "default": "✓ 代码 · 文档"
+        },
+        {
+          "key": "N04-labels:text-36",
+          "default": "✓ 日志全索引"
+        }
+      ],
+      "mediaSlots": [
+        "N04-labels:official-demo"
+      ]
+    },
+    {
+      "id": "benchmark",
+      "name": "延迟与成本对比",
+      "kind": "body",
+      "sourceRange": [
+        2320,
+        2523
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N04-benchmark:header-title",
+          "default": "XERJ"
+        },
+        {
+          "key": "N04-benchmark:text-0",
+          "default": "No.4"
+        },
+        {
+          "key": "N04-benchmark:text-2",
+          "default": "实测单次问答响应时间"
+        },
+        {
+          "key": "N04-benchmark:text-3",
+          "default": "220"
+        },
+        {
+          "key": "N04-benchmark:text-4",
+          "default": "毫秒"
+        },
+        {
+          "key": "N04-benchmark:text-5",
+          "default": "传统 RAG 2.3 秒"
+        },
+        {
+          "key": "N04-benchmark:text-6",
+          "default": "百万次问答计算成本对比"
+        },
+        {
+          "key": "N04-benchmark:text-7",
+          "default": "传统大模型 RAG 方案"
+        },
+        {
+          "key": "N04-benchmark:text-8",
+          "default": "$13,400"
+        },
+        {
+          "key": "N04-benchmark:text-9",
+          "default": "XERJ本地 CPU 引擎"
+        },
+        {
+          "key": "N04-benchmark:text-10",
+          "default": "$42"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "role-grid",
+      "name": "角色分类网格",
+      "kind": "body",
+      "sourceRange": [
+        2645,
+        2905
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N05-experts:header-title",
+          "default": "The Agency"
+        },
+        {
+          "key": "N05-experts:text-0",
+          "default": "No.5"
+        },
+        {
+          "key": "N05-experts:text-3",
+          "default": "230+"
+        },
+        {
+          "key": "N05-experts:text-4",
+          "default": "AI 细分专家角色"
+        },
+        {
+          "key": "N05-experts:text-5",
+          "default": "自带完整工作流与交付标准"
+        },
+        {
+          "key": "N05-experts:text-6",
+          "default": "工程开发"
+        },
+        {
+          "key": "N05-experts:text-7",
+          "default": "23+"
+        },
+        {
+          "key": "N05-experts:text-8",
+          "default": "视觉设计"
+        },
+        {
+          "key": "N05-experts:text-9",
+          "default": "14+"
+        },
+        {
+          "key": "N05-experts:text-10",
+          "default": "前端/后端/架构/DevOps"
+        },
+        {
+          "key": "N05-experts:text-11",
+          "default": "UI / UX /品牌/动效"
+        },
+        {
+          "key": "N05-experts:text-12",
+          "default": "产品策划"
+        },
+        {
+          "key": "N05-experts:text-13",
+          "default": "需求 /路线图/调研"
+        },
+        {
+          "key": "N05-experts:text-14",
+          "default": "12+"
+        },
+        {
+          "key": "N05-experts:text-15",
+          "default": "质量测试"
+        },
+        {
+          "key": "N05-experts:text-16",
+          "default": "11+"
+        },
+        {
+          "key": "N05-experts:text-17",
+          "default": "自动化 QA / 压力测试"
+        },
+        {
+          "key": "N05-experts:text-18",
+          "default": "内容增长"
+        },
+        {
+          "key": "N05-experts:text-19",
+          "default": "文案/运营 / 数据分析"
+        },
+        {
+          "key": "N05-experts:text-20",
+          "default": "28+"
+        },
+        {
+          "key": "N05-experts:text-21",
+          "default": "行业专家"
+        },
+        {
+          "key": "N05-experts:text-22",
+          "default": "法务/财务/科研等全覆盖"
+        },
+        {
+          "key": "N05-experts:text-23",
+          "default": "140+"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "desktop-page",
+      "name": "应用页与平台标签",
+      "kind": "body",
+      "sourceRange": [
+        2905,
+        3035
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N05-desktop:header-title",
+          "default": "The Agency"
+        },
+        {
+          "key": "N05-desktop:text-0",
+          "default": "No.5"
+        },
+        {
+          "key": "N05-desktop:text-17",
+          "default": "macOS"
+        },
+        {
+          "key": "N05-desktop:text-18",
+          "default": "< Windows"
+        },
+        {
+          "key": "N05-desktop:text-19",
+          "default": "< Linux"
+        },
+        {
+          "key": "N05-desktop:text-20",
+          "default": "一键装进 Agent"
+        }
+      ],
+      "mediaSlots": [
+        "N05-desktop:agency-webpage"
+      ]
+    },
+    {
+      "id": "typing-terminal",
+      "name": "终端逐字输入与修复行",
+      "kind": "body",
+      "sourceRange": [
+        3203,
+        3432
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N06-terminal:header-title",
+          "default": "App Store Compliance"
+        },
+        {
+          "key": "N06-terminal:text-0",
+          "default": "No.6"
+        },
+        {
+          "key": "N06-terminal:text-2",
+          "default": "••• app-store-compliance •pre-submission guard"
+        },
+        {
+          "key": "N06-terminal:text-3",
+          "default": "$ git clone mjmirza/app-store-compliance"
+        },
+        {
+          "key": "N06-terminal:text-4",
+          "default": "$ bash scripts/guard.sh ./my-app"
+        },
+        {
+          "key": "N06-terminal:text-5",
+          "default": "BLOCKED. 2 critical rejection risks："
+        },
+        {
+          "key": "N06-terminal:text-6",
+          "default": "Scanning iOS & Android targets..."
+        },
+        {
+          "key": "N06-terminal:text-7",
+          "default": "［CRITICAL］ Missing PrivacyInfo.xcprivacy"
+        },
+        {
+          "key": "N06-terminal:text-8",
+          "default": "［CRITICAL］ Demo account returns 401"
+        },
+        {
+          "key": "N06-terminal:text-9",
+          "default": "fix: add NSPrivacyAccessedAPITypes"
+        },
+        {
+          "key": "N06-terminal:text-10",
+          "default": "CLEAR. Ready for App Store & Play."
+        },
+        {
+          "key": "N06-terminal:late-reviewer-fix",
+          "default": "fix: verify live reviewer login"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "risk-comparison",
+      "name": "风险与修复对照",
+      "kind": "body",
+      "sourceRange": [
+        3432,
+        3610
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N06-risk:header-title",
+          "default": "App Store Compliance"
+        },
+        {
+          "key": "N06-risk:text-0",
+          "default": "No.6"
+        },
+        {
+          "key": "N06-risk:text-2",
+          "default": "拦截拒审雷区•精准对应官方条款"
+        },
+        {
+          "key": "N06-risk:text-3",
+          "default": "Google Play Data Safety • 演示账号不可用"
+        },
+        {
+          "key": "N06-risk:text-4",
+          "default": "Apple Guideline 5.1.1• 缺少隐私权限说明"
+        },
+        {
+          "key": "N06-risk:text-5",
+          "default": "直接给出修复办法 ✓"
+        },
+        {
+          "key": "N06-risk:text-6",
+          "default": "提交审核前先清零高危项，拒绝盲猜拒审原因"
+        },
+        {
+          "key": "N06-risk:text-7",
+          "default": "Claude Code"
+        },
+        {
+          "key": "N06-risk:text-8",
+          "default": "Codex"
+        },
+        {
+          "key": "N06-risk:text-9",
+          "default": "Cursor"
+        },
+        {
+          "key": "N06-risk:text-10",
+          "default": "一键 Hook 接入"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "voice-result",
+      "name": "录音波形与文字反馈",
+      "kind": "body",
+      "sourceRange": [
+        3713,
+        3934
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "N07-hotkey:header-title",
+          "default": "Handy"
+        },
+        {
+          "key": "N07-hotkey:text-0",
+          "default": "No.7"
+        },
+        {
+          "key": "N07-hotkey:text-2",
+          "default": "按住快捷键"
+        },
+        {
+          "key": "N07-hotkey:text-3",
+          "default": "离线识别中"
+        },
+        {
+          "key": "N07-hotkey:text-4",
+          "default": "松开即上屏•任意软件输入框直接打字"
+        },
+        {
+          "key": "N07-hotkey:text-5",
+          "default": "“帮我把今天会议纪要整理成三点待办”"
+        }
+      ],
+      "mediaSlots": [
+        "N07-hotkey:website-example"
+      ]
+    },
+    {
+      "id": "capability-grid",
+      "name": "能力四卡",
+      "kind": "body",
+      "sourceRange": [
+        3934,
+        4126
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "handy-capabilities-chapter-title",
+          "default": "Handy"
+        },
+        {
+          "key": "handy-capabilities-text-000",
+          "default": "No.7"
+        },
+        {
+          "key": "handy-capabilities-text-002",
+          "default": "01•AI"
+        },
+        {
+          "key": "handy-capabilities-text-003",
+          "default": "02•AI"
+        },
+        {
+          "key": "handy-capabilities-text-004",
+          "default": "Whisper"
+        },
+        {
+          "key": "handy-capabilities-text-005",
+          "default": "Parakeet V3"
+        },
+        {
+          "key": "handy-capabilities-text-006",
+          "default": "GPU 加速多语识别"
+        },
+        {
+          "key": "handy-capabilities-text-007",
+          "default": "CPU 优化自动检语"
+        },
+        {
+          "key": "handy-capabilities-text-008",
+          "default": "03•AI"
+        },
+        {
+          "key": "handy-capabilities-text-009",
+          "default": "04•AI"
+        },
+        {
+          "key": "handy-capabilities-text-010",
+          "default": "语音不出本机"
+        },
+        {
+          "key": "handy-capabilities-text-011",
+          "default": "全平台可用"
+        },
+        {
+          "key": "handy-capabilities-text-012",
+          "default": "Silero VAD"
+        },
+        {
+          "key": "handy-capabilities-text-013",
+          "default": "离线处理"
+        },
+        {
+          "key": "handy-capabilities-text-014",
+          "default": "Mac •Windows• Linux"
+        },
+        {
+          "key": "handy-capabilities-text-015",
+          "default": "100% 电脑本地离线跑"
+        },
+        {
+          "key": "handy-capabilities-text-016",
+          "default": "NO CLOUD"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "compress-bar",
+      "name": "压缩条与倍率",
+      "kind": "body",
+      "sourceRange": [
+        4326,
+        4539
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "billion-compress-chapter-title",
+          "default": "billion-context"
+        },
+        {
+          "key": "billion-compress-text-000",
+          "default": "No.8"
+        },
+        {
+          "key": "billion-compress-text-002",
+          "default": "分层上下文压缩•100K 小窗口跑跨月长对话"
+        },
+        {
+          "key": "billion-compress-text-003",
+          "default": "省5倍"
+        },
+        {
+          "key": "billion-compress-text-004",
+          "default": "十亿级 Token："
+        },
+        {
+          "key": "billion-compress-text-005",
+          "default": "会话增量折叠，不失忆不爆炸"
+        },
+        {
+          "key": "billion-compress-text-006",
+          "default": "100K 窗口够用"
+        },
+        {
+          "key": "billion-compress-text-007",
+          "default": "小上下文也能稳跑长项目"
+        },
+        {
+          "key": "billion-compress-text-008",
+          "default": "按需无损展开"
+        },
+        {
+          "key": "billion-compress-text-009",
+          "default": "随时查回任意细节原文"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "growing-paper",
+      "name": "纸卡逐段增高",
+      "kind": "body",
+      "sourceRange": [
+        4539,
+        4681
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "billion-paper-chapter-title",
+          "default": "billion-context"
+        },
+        {
+          "key": "billion-paper-text-000",
+          "default": "No.8"
+        },
+        {
+          "key": "billion-paper-text-002",
+          "default": "ranxianglei/billion-context · README.md"
+        },
+        {
+          "key": "billion-paper-text-003",
+          "default": "compress - fold a message range into"
+        },
+        {
+          "key": "billion-paper-text-004",
+          "default": "a detailed summary."
+        },
+        {
+          "key": "billion-paper-text-005",
+          "default": "分层折叠历史记录，不是粗暴丢弃"
+        },
+        {
+          "key": "billion-paper-text-006",
+          "default": "decompress - restore a compressed"
+        },
+        {
+          "key": "billion-paper-text-007",
+          "default": "range when exact details are needed"
+        },
+        {
+          "key": "billion-paper-text-008",
+          "default": "again."
+        },
+        {
+          "key": "billion-paper-text-009",
+          "default": "需要细节时随时无损展开找回原文"
+        },
+        {
+          "key": "billion-paper-text-010",
+          "default": "search_context — keyword search"
+        },
+        {
+          "key": "billion-paper-text-011",
+          "default": "over compressed summaries."
+        },
+        {
+          "key": "billion-paper-text-012",
+          "default": "跨压缩层直接检索历史上下文"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "market-terminal",
+      "name": "市场页与终端",
+      "kind": "body",
+      "sourceRange": [
+        4847,
+        5123
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "vercel-market-terminal-chapter-title",
+          "default": "Vercel Skills"
+        },
+        {
+          "key": "vercel-market-terminal-text-000",
+          "default": "No.9"
+        },
+        {
+          "key": "vercel-market-terminal-text-015",
+          "default": "•oo Vercel Labs•skills.sh"
+        },
+        {
+          "key": "vercel-market-terminal-text-016",
+          "default": "$npx skills find design"
+        },
+        {
+          "key": "vercel-market-terminal-text-017",
+          "default": "$npx skills add vercel-Labs/agent -skilLs"
+        },
+        {
+          "key": "vercel-market-terminal-text-018",
+          "default": "- 240+ skills ready on skills.sh"
+        },
+        {
+          "key": "vercel-market-terminal-text-019",
+          "default": "＄"
+        },
+        {
+          "key": "vercel-market-terminal-text-020",
+          "default": "/ Installed to Claude Code • Codex •Cursor"
+        },
+        {
+          "key": "vercel-market-terminal-text-021",
+          "default": "npx skills update"
+        }
+      ],
+      "mediaSlots": [
+        "skills-market-page"
+      ]
+    },
+    {
+      "id": "tool-row",
+      "name": "工具图标横排",
+      "kind": "body",
+      "sourceRange": [
+        5123,
+        5312
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "vercel-tool-logos-chapter-title",
+          "default": "Vercel Skills"
+        },
+        {
+          "key": "vercel-tool-logos-text-000",
+          "default": "No.9"
+        },
+        {
+          "key": "vercel-tool-logos-text-002",
+          "default": "80+"
+        },
+        {
+          "key": "vercel-tool-logos-text-004",
+          "default": "Cursor"
+        },
+        {
+          "key": "vercel-tool-logos-text-005",
+          "default": "Copilot"
+        },
+        {
+          "key": "vercel-tool-logos-text-006",
+          "default": "支持工具"
+        },
+        {
+          "key": "vercel-tool-logos-text-007",
+          "default": "告别手动复制文件夹•一键同步"
+        },
+        {
+          "key": "tool-0-name",
+          "default": "Claude Code"
+        },
+        {
+          "key": "tool-1-name",
+          "default": "Codex"
+        }
+      ],
+      "mediaSlots": [
+        "tool-0-brand-symbol",
+        "tool-1-brand-symbol",
+        "tool-2-brand-symbol",
+        "tool-3-brand-symbol"
+      ]
+    },
+    {
+      "id": "perspective-board",
+      "name": "倾斜案例板与局部标记",
+      "kind": "body",
+      "sourceRange": [
+        5426,
+        5638
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "multica-perspective-board-chapter-title",
+          "default": "Multica"
+        },
+        {
+          "key": "multica-perspective-board-text-000",
+          "default": "No.10"
+        },
+        {
+          "key": "multica-perspective-board-text-089",
+          "default": "像给人类同事分活一样，把需求单直接指派给 Agent"
+        }
+      ],
+      "mediaSlots": [
+        "multica-board-source"
+      ]
+    },
+    {
+      "id": "task-status",
+      "name": "任务状态三卡",
+      "kind": "body",
+      "sourceRange": [
+        5638,
+        5882
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "multica-five-status-chapter-title",
+          "default": "Multica"
+        },
+        {
+          "key": "multica-five-status-text-000",
+          "default": "No.10"
+        },
+        {
+          "key": "multica-five-status-text-002",
+          "default": "自己领任务"
+        },
+        {
+          "key": "multica-five-status-text-003",
+          "default": "实时报进度"
+        },
+        {
+          "key": "multica-five-status-text-004",
+          "default": "卡壳会举手"
+        },
+        {
+          "key": "multica-five-status-text-005",
+          "default": "Issue 指派即开工"
+        },
+        {
+          "key": "multica-five-status-text-006",
+          "default": "评论区同步状态"
+        },
+        {
+          "key": "multica-five-status-text-007",
+          "default": "等人工确认不乱改"
+        },
+        {
+          "key": "multica-five-status-text-008",
+          "default": "31种"
+        },
+        {
+          "key": "multica-five-status-text-009",
+          "default": "定时巡检• 日志回放"
+        },
+        {
+          "key": "multica-five-status-text-010",
+          "default": "编程 CLI 自由混搭"
+        },
+        {
+          "key": "multica-five-status-text-011",
+          "default": "每步命令与报错带时间戳完整复盘"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "focus-panels",
+      "name": "四屏单焦点轮换",
+      "kind": "body",
+      "sourceRange": [
+        6067,
+        6286
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "obsidian-four-screens-chapter-title",
+          "default": "Obsidian Skills"
+        },
+        {
+          "key": "obsidian-four-screens-text-000",
+          "default": "No.11"
+        },
+        {
+          "key": "obsidian-four-screens-text-028",
+          "default": "知识库读写"
+        },
+        {
+          "key": "obsidian-four-screens-text-029",
+          "default": "Vault"
+        },
+        {
+          "key": "obsidian-four-screens-text-030",
+          "default": "Markdown"
+        },
+        {
+          "key": "obsidian-four-screens-text-031",
+          "default": "双链语法"
+        },
+        {
+          "key": "obsidian-four-screens-text-042",
+          "default": "Bases 库"
+        },
+        {
+          "key": "obsidian-four-screens-text-043",
+          "default": ".base"
+        },
+        {
+          "key": "obsidian-four-screens-text-044",
+          "default": "Canvas"
+        },
+        {
+          "key": "obsidian-four-screens-text-045",
+          "default": "JSON"
+        },
+        {
+          "key": "obsidian-four-screens-text-046",
+          "default": "画布"
+        }
+      ],
+      "mediaSlots": [
+        "obsidian-screen-0-media",
+        "obsidian-screen-1-media",
+        "obsidian-screen-2-media",
+        "obsidian-screen-3-media"
+      ]
+    },
+    {
+      "id": "market-cards",
+      "name": "插件市场卡与结果",
+      "kind": "body",
+      "sourceRange": [
+        6286,
+        6508
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "obsidian-markets-chapter-title",
+          "default": "Obsidian Skills"
+        },
+        {
+          "key": "obsidian-markets-text-000",
+          "default": "No.11"
+        },
+        {
+          "key": "obsidian-markets-text-002",
+          "default": "Claude 官方市场"
+        },
+        {
+          "key": "obsidian-markets-text-003",
+          "default": "已上架"
+        },
+        {
+          "key": "obsidian-markets-text-004",
+          "default": "Codex / ChatGPT"
+        },
+        {
+          "key": "obsidian-markets-text-005",
+          "default": "已上架<"
+        },
+        {
+          "key": "obsidian-markets-text-006",
+          "default": "Cursor 插件市场"
+        },
+        {
+          "key": "obsidian-markets-text-007",
+          "default": "已上架𠃋"
+        },
+        {
+          "key": "obsidian-markets-text-008",
+          "default": "Antigravity / Kiro"
+        },
+        {
+          "key": "obsidian-markets-text-009",
+          "default": "已上架＜"
+        },
+        {
+          "key": "obsidian-markets-text-010",
+          "default": "一键给笔记接上 AI 大脑"
+        },
+        {
+          "key": "obsidian-markets-text-011",
+          "default": "原生读写双链、Bases 与 Canvas，不破坏本地知识库"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "job-grid",
+      "name": "岗位工具矩阵",
+      "kind": "body",
+      "sourceRange": [
+        6687,
+        6986
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "anthropic-jobs-chapter-title",
+          "default": "Knowledge Work Plugins"
+        },
+        {
+          "key": "anthropic-jobs-text-000",
+          "default": "No.12"
+        },
+        {
+          "key": "anthropic-jobs-text-002",
+          "default": "Anthrapic 官方开源"
+        },
+        {
+          "key": "anthropic-jobs-text-003",
+          "default": "面向 Claude Cowork 的职场办公插件库"
+        },
+        {
+          "key": "anthropic-jobs-text-004",
+          "default": "11套"
+        },
+        {
+          "key": "anthropic-jobs-text-005",
+          "default": "效率管理"
+        },
+        {
+          "key": "anthropic-jobs-text-006",
+          "default": "销售跟进"
+        },
+        {
+          "key": "anthropic-jobs-text-007",
+          "default": "客户支持"
+        },
+        {
+          "key": "anthropic-jobs-text-008",
+          "default": "产品策划"
+        },
+        {
+          "key": "anthropic-jobs-text-009",
+          "default": "市场营销"
+        },
+        {
+          "key": "anthropic-jobs-text-010",
+          "default": "法务审合同"
+        },
+        {
+          "key": "anthropic-jobs-text-011",
+          "default": "财务对账"
+        },
+        {
+          "key": "anthropic-jobs-text-012",
+          "default": "数据分析"
+        },
+        {
+          "key": "anthropic-jobs-text-013",
+          "default": "企业搜索"
+        },
+        {
+          "key": "anthropic-jobs-text-014",
+          "default": "生物科研"
+        },
+        {
+          "key": "anthropic-jobs-text-015",
+          "default": "自建插件"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "command-chat",
+      "name": "命令输入与聊天结果",
+      "kind": "body",
+      "sourceRange": [
+        6986,
+        7136
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "anthropic-chat-chapter-title",
+          "default": "Knowledge Work Plugins"
+        },
+        {
+          "key": "anthropic-chat-text-000",
+          "default": "No.12"
+        },
+        {
+          "key": "anthropic-chat-text-002",
+          "default": "••• Claude Cowork• Plugins"
+        },
+        {
+          "key": "anthropic-chat-text-003",
+          "default": "Isales:call-prep 生成客户背景简报"
+        },
+        {
+          "key": "anthropic-chat-text-004",
+          "default": "自动读取 CRM 与历史会议记录"
+        },
+        {
+          "key": "anthropic-chat-text-005",
+          "default": "匹配团队话术与产品对比卡"
+        },
+        {
+          "key": "anthropic-chat-text-006",
+          "default": "支持开源二改：替换成自己公司专属流程"
+        },
+        {
+          "key": "anthropic-chat-text-007",
+          "default": "给 Claude Cowork•Plugins 发消息"
+        },
+        {
+          "key": "chat-typed-input",
+          "default": "/sales:call-prep 生成客户背景简报"
+        }
+      ],
+      "mediaSlots": []
+    },
+    {
+      "id": "summary-grid",
+      "name": "总结网格聚焦",
+      "kind": "body",
+      "sourceRange": [
+        7136,
+        7545
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "overview-use-3",
+          "default": "模型聚合"
+        },
+        {
+          "key": "overview-use-4",
+          "default": "本地大模型"
+        },
+        {
+          "key": "overview-use-5",
+          "default": "SEO优化"
+        },
+        {
+          "key": "overview-use-9",
+          "default": "极速搜索"
+        },
+        {
+          "key": "overview-use-10",
+          "default": "AI团队"
+        },
+        {
+          "key": "overview-use-11",
+          "default": "防拒审"
+        },
+        {
+          "key": "overview-use-15",
+          "default": "离线语音"
+        },
+        {
+          "key": "overview-use-16",
+          "default": "超长记忆"
+        },
+        {
+          "key": "overview-use-17",
+          "default": "Vercel"
+        },
+        {
+          "key": "overview-use-21",
+          "default": "AI看板"
+        },
+        {
+          "key": "overview-use-22",
+          "default": "Obsidian"
+        },
+        {
+          "key": "overview-use-23",
+          "default": "Anthropic"
+        },
+        {
+          "key": "summary-grid-text-000",
+          "default": "11月"
+        },
+        {
+          "key": "summary-grid-text-001",
+          "default": "GitHub"
+        },
+        {
+          "key": "summary-grid-text-002",
+          "default": "神级项目"
+        },
+        {
+          "key": "overview-label-4",
+          "default": "01 magpie"
+        },
+        {
+          "key": "overview-label-5",
+          "default": "02 Strata"
+        },
+        {
+          "key": "overview-label-6",
+          "default": "03 Claude SEO"
+        },
+        {
+          "key": "overview-label-11",
+          "default": "04 XERJ"
+        },
+        {
+          "key": "overview-label-12",
+          "default": "05 The Agency"
+        },
+        {
+          "key": "overview-label-13",
+          "default": "06 App合规守卫"
+        },
+        {
+          "key": "overview-label-14",
+          "default": "07 Handy"
+        },
+        {
+          "key": "overview-label-15",
+          "default": "Open Source"
+        },
+        {
+          "key": "overview-label-16",
+          "default": "08 十亿上下文"
+        },
+        {
+          "key": "overview-label-17",
+          "default": "09 Vercel技能"
+        },
+        {
+          "key": "overview-label-19",
+          "default": "10 Multica"
+        },
+        {
+          "key": "overview-label-20",
+          "default": "11 Obsidian"
+        },
+        {
+          "key": "overview-label-21",
+          "default": "12 Anthropic"
+        }
+      ],
+      "mediaSlots": [
+        "overview-cell-0-screenshot",
+        "overview-cell-1-screenshot",
+        "overview-cell-2-screenshot",
+        "overview-cell-3-screenshot",
+        "overview-cell-4-screenshot",
+        "overview-cell-5-screenshot",
+        "overview-cell-6-screenshot",
+        "overview-cell-7-screenshot",
+        "overview-cell-8-screenshot",
+        "overview-cell-9-screenshot",
+        "overview-cell-10-screenshot",
+        "overview-cell-11-screenshot"
+      ]
+    },
+    {
+      "id": "choice-list",
+      "name": "双列选择列表",
+      "kind": "body",
+      "sourceRange": [
+        7545,
+        7636
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "question-two-column-list-text-000",
+          "default": "你最想先试"
+        },
+        {
+          "key": "question-two-column-list-text-001",
+          "default": "01"
+        },
+        {
+          "key": "question-two-column-list-text-002",
+          "default": "magpie"
+        },
+        {
+          "key": "question-two-column-list-text-003",
+          "default": "多套餐本地网关"
+        },
+        {
+          "key": "question-two-column-list-text-004",
+          "default": "02"
+        },
+        {
+          "key": "question-two-column-list-text-005",
+          "default": "本地前沿大模型"
+        },
+        {
+          "key": "question-two-column-list-text-006",
+          "default": "Strata"
+        },
+        {
+          "key": "question-two-column-list-text-007",
+          "default": "03"
+        },
+        {
+          "key": "question-two-column-list-text-008",
+          "default": "SEO + GEO 神器"
+        },
+        {
+          "key": "question-two-column-list-text-009",
+          "default": "Claude SEO"
+        },
+        {
+          "key": "question-two-column-list-text-010",
+          "default": "04"
+        },
+        {
+          "key": "question-two-column-list-text-011",
+          "default": "220ms 本地搜索"
+        },
+        {
+          "key": "question-two-column-list-text-012",
+          "default": "XERJ"
+        },
+        {
+          "key": "question-two-column-list-text-013",
+          "default": "05"
+        },
+        {
+          "key": "question-two-column-list-text-014",
+          "default": "230+ 专家角色库"
+        },
+        {
+          "key": "question-two-column-list-text-015",
+          "default": "The"
+        },
+        {
+          "key": "question-two-column-list-text-016",
+          "default": "Agency"
+        },
+        {
+          "key": "question-two-column-list-text-017",
+          "default": "06"
+        },
+        {
+          "key": "question-two-column-list-text-018",
+          "default": "App合规守卫"
+        },
+        {
+          "key": "question-two-column-list-text-019",
+          "default": "上架防拒审扫描"
+        },
+        {
+          "key": "question-two-column-list-text-020",
+          "default": "07"
+        },
+        {
+          "key": "question-two-column-list-text-021",
+          "default": "Handy"
+        },
+        {
+          "key": "question-two-column-list-text-022",
+          "default": "离线语音转文字"
+        },
+        {
+          "key": "question-two-column-list-text-023",
+          "default": "08"
+        },
+        {
+          "key": "question-two-column-list-text-024",
+          "default": "省5倍超长记忆"
+        },
+        {
+          "key": "question-two-column-list-text-025",
+          "default": "billion-context"
+        },
+        {
+          "key": "question-two-column-list-text-026",
+          "default": "09"
+        },
+        {
+          "key": "question-two-column-list-text-027",
+          "default": "Vercel Skills"
+        },
+        {
+          "key": "question-two-column-list-text-028",
+          "default": "官方技能管理器"
+        },
+        {
+          "key": "question-two-column-list-text-029",
+          "default": "10"
+        },
+        {
+          "key": "question-two-column-list-text-031",
+          "default": "Multica"
+        },
+        {
+          "key": "question-two-column-list-text-032",
+          "default": "AI 同事任务看板"
+        },
+        {
+          "key": "question-two-column-list-text-033",
+          "default": "11"
+        },
+        {
+          "key": "question-two-column-list-text-034",
+          "default": "Obsidian"
+        },
+        {
+          "key": "question-two-column-list-text-035",
+          "default": "官方笔记技能包"
+        },
+        {
+          "key": "question-two-column-list-text-036",
+          "default": "Skills"
+        },
+        {
+          "key": "question-two-column-list-text-037",
+          "default": "12"
+        },
+        {
+          "key": "question-two-column-list-text-039",
+          "default": "Anthropic 办公"
+        },
+        {
+          "key": "question-two-column-list-text-040",
+          "default": "11 套职场插件"
+        },
+        {
+          "key": "question-two-column-list-text-041",
+          "default": "评论区告诉我"
+        },
+        {
+          "key": "list-question-second-line",
+          "default": "哪一个？"
+        }
+      ],
+      "mediaSlots": [
+        "list-item-0-icon",
+        "list-item-1-icon",
+        "list-item-2-icon",
+        "list-item-3-icon",
+        "list-item-4-icon",
+        "list-item-5-icon",
+        "list-item-6-icon",
+        "list-item-7-icon",
+        "list-item-8-icon",
+        "list-item-9-icon",
+        "list-item-10-icon",
+        "list-item-11-icon"
+      ]
+    },
+    {
+      "id": "checklist-preview",
+      "name": "清单与预览窗",
+      "kind": "body",
+      "sourceRange": [
+        7636,
+        7732
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "author-promo-checklist-text-000",
+          "default": "本期视频由"
+        },
+        {
+          "key": "author-promo-checklist-text-001",
+          "default": "FredTalk"
+        },
+        {
+          "key": "author-promo-checklist-text-002",
+          "default": "Skill"
+        },
+        {
+          "key": "author-promo-checklist-text-003",
+          "default": "全自动剪辑输出"
+        },
+        {
+          "key": "author-promo-checklist-text-004",
+          "default": "11月月榜"
+        },
+        {
+          "key": "author-promo-checklist-text-007",
+          "default": "合视筛选"
+        },
+        {
+          "key": "author-promo-checklist-text-009",
+          "default": "写口播稿"
+        },
+        {
+          "key": "author-promo-checklist-text-013",
+          "default": "豆包"
+        },
+        {
+          "key": "author-promo-checklist-text-014",
+          "default": "手动剪辑"
+        },
+        {
+          "key": "author-promo-checklist-text-016",
+          "default": "做画店"
+        },
+        {
+          "key": "author-promo-checklist-text-018",
+          "default": "云端出片"
+        }
+      ],
+      "mediaSlots": [
+        "promo-current-video"
+      ]
+    },
+    {
+      "id": "comment-input",
+      "name": "评论输入与发送",
+      "kind": "body",
+      "sourceRange": [
+        7732,
+        7872
+      ],
+      "parameters": [
+        "texts",
+        "media",
+        "frames",
+        "palette"
+      ],
+      "textSlots": [
+        {
+          "key": "comment-interaction-text-000",
+          "default": "本期视频由"
+        },
+        {
+          "key": "comment-interaction-text-001",
+          "default": "FredTalk"
+        },
+        {
+          "key": "comment-interaction-text-002",
+          "default": "Skill"
+        },
+        {
+          "key": "comment-interaction-text-003",
+          "default": "全自动剪辑输出"
+        },
+        {
+          "key": "comment-interaction-text-004",
+          "default": "评论区"
+        },
+        {
+          "key": "comment-interaction-text-005",
+          "default": "我"
+        },
+        {
+          "key": "comment-interaction-text-006",
+          "default": "Fred"
+        },
+        {
+          "key": "comment-interaction-text-007",
+          "default": "刚刚"
+        },
+        {
+          "key": "comment-interaction-text-008",
+          "default": "发送"
+        },
+        {
+          "key": "comment-interaction-text-009",
+          "default": "评论区扣 Fred"
+        },
+        {
+          "key": "comment-typed-text",
+          "default": "Fred"
+        }
+      ],
+      "mediaSlots": []
+    }
+  ]
+}

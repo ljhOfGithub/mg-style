@@ -1,0 +1,8 @@
+{
+  "component": "growing-paper",
+  "frames": 180,
+  "texts": {
+    "compress — fold a message into a detailed summary.": "先把材料压缩成摘要",
+    "分析后压缩成详细摘要，不是丢弃历史": "保留关键事实，再逐段展开"
+  }
+}
