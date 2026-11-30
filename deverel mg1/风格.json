@@ -2,7 +2,7 @@
   "format": "personal-mg-style@1",
   "id": "deverel mg1",
   "name": "deverel mg1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "engine": "hyperframes",
   "distribution": "public-components",
   "project_type": "frame-function-components",
@@ -13,7 +13,7 @@
   "refined_component_count": 15,
   "base_component_count": 23,
   "scene_count": 1,
-  "example_count": 3,
+  "example_count": 7,
   "default_config": "examples/flow-reuse.json",
   "verify_command": [
     "node",

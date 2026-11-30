@@ -1,0 +1,45 @@
+{
+  "id": "workbench-entry-reuse",
+  "revision": "v3",
+  "mode": "component",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sourceFps": 30,
+  "duration": 3.4,
+  "background": {
+    "dark": "#100b20",
+    "light": "#eeebe4",
+    "ink": "#151719",
+    "muted": "#a7a39a",
+    "blue": "#4898e6",
+    "gold": "#e5b534",
+    "green": "#36a170"
+  },
+  "content": {},
+  "timings": {
+    "scenes": [
+      [
+        "component",
+        0,
+        102
+      ]
+    ]
+  },
+  "media": [],
+  "component": {
+    "type": "inputWorkbench",
+    "background": "#100b20",
+    "props": {
+      "at": 0,
+      "exitAt": 96,
+      "caption": "资料到结果",
+      "items": [
+        "整理资料",
+        "处理内容",
+        "导出产物"
+      ],
+      "note": "进入、内容和退出分别计时"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "wave-entry-reuse",
+  "revision": "v3",
+  "mode": "component",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sourceFps": 30,
+  "duration": 3.4,
+  "background": {
+    "dark": "#100b20",
+    "light": "#eeebe4",
+    "ink": "#151719",
+    "muted": "#a7a39a",
+    "blue": "#4898e6",
+    "gold": "#e5b534",
+    "green": "#36a170"
+  },
+  "content": {},
+  "timings": {
+    "scenes": [
+      [
+        "component",
+        0,
+        102
+      ]
+    ]
+  },
+  "media": [],
+  "component": {
+    "type": "audioOverview",
+    "background": "#100b20",
+    "props": {
+      "at": 0,
+      "exitAt": 96,
+      "label": "音频概览",
+      "note": "整板与波形同步建立",
+      "reveal": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0.1
+        ],
+        [
+          4,
+          0.55
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "revealMode": "group"
+    }
+  }
+}

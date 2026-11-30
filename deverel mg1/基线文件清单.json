@@ -11,7 +11,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "9c77f564ab5e6e26e961b837b8b9644cdfccaa75372ddea64b647a6369edf3c8"
+      "sha256": "1f0fe04a053aa8c3fb4397756e0399199618ce430347bf5cbc978e6e67ea2045"
     },
     {
       "path": "assets/FONT-LICENSE.txt",
@@ -27,7 +27,11 @@
     },
     {
       "path": "components/catalog.json",
-      "sha256": "8a02a80e5acb69d4100ee0262459deb270238497d207e22474eae30510a92cb9"
+      "sha256": "537256435f2c1266d2519423c6b6b8dda5f0fd4221ae0c0b9d0a41876612b7c9"
+    },
+    {
+      "path": "examples/closing-entry-reuse.json",
+      "sha256": "65c174fbf52d26b916b67048ab85b537da3ad3a1faa80da22006bbbf86906881"
     },
     {
       "path": "examples/component-quota.json",
@@ -54,28 +58,60 @@
       "sha256": "f3c4b068aa8a8521b7f821bc5079305114f0fc978d617a143ecea1da93118f3b"
     },
     {
+      "path": "examples/receipt-entry-reuse.json",
+      "sha256": "a22e4d7513de6e804fddde76aa57478355eaa498130bfc0d0cb8fb60b09b4ef5"
+    },
+    {
+      "path": "examples/wave-entry-reuse.json",
+      "sha256": "a881e2f3604e4b9e5572beb67eb2bcf3412fc22bd6b53e53e097b9d89acfc42a"
+    },
+    {
+      "path": "examples/workbench-entry-reuse.json",
+      "sha256": "d3256a76038c9b680fbb49e86ae8f71a55e1a7bd8168a97dad529e0da20fb785"
+    },
+    {
       "path": "package.json",
-      "sha256": "080f1daba1bbe838e1ba351eb83a7226632b156d8ec3d1bdc1af8ba5a6aece8c"
+      "sha256": "8be386e35f30c965ba7082a937019c47c91b26ba99846b43eee63fb5ef8409db"
+    },
+    {
+      "path": "previews/closing-entry-reuse.mp4",
+      "sha256": "4e70bc636218c1965c492e91440c9eb52090fa1f2e0dec8f154066e5820c8d24"
     },
     {
       "path": "previews/flow-reuse.mp4",
-      "sha256": "b654313329939ba25476f8d368a65af1986b2665c415f579d66433efeaaec3fb"
+      "sha256": "82671da78f856e6e6e34c082d6501c537500781860086112e1d1a077f389f67c"
     },
     {
       "path": "previews/notebook-reuse.mp4",
-      "sha256": "39622d89b582bf4369e64c9a43875bd24c21cf94bc8f3002aa53b207ae02c259"
+      "sha256": "a9e5f093b340a8317cae8a38c967cbbaca109bb5b5ab8732a6f7cc6b8c708a4b"
     },
     {
       "path": "previews/pulsing-ring-reuse.mp4",
-      "sha256": "7b796cd70619d82135c7a8ddf25de6b2071322d0542f650811e8e7c1c3d7db8b"
+      "sha256": "e39439b030ee8743abb03e54bd03778ee0a7cf19c39e2559df9fcba01111512f"
+    },
+    {
+      "path": "previews/receipt-entry-reuse.mp4",
+      "sha256": "6493c150a50b2a45b29219fb0f5922e4bc4b617a1588331873c7ad8b0a638b72"
+    },
+    {
+      "path": "previews/wave-entry-reuse.mp4",
+      "sha256": "bfb026afd790aed9c75292092d9c323bc8779bc9ab2bd6a6c6b3581d29e5b095"
+    },
+    {
+      "path": "previews/workbench-entry-reuse.mp4",
+      "sha256": "bba65591adcb0ece9a1a43320a5dfe17faa40d5e0b1053f0c6b9296eaac5fb21"
     },
     {
       "path": "src/browser.mjs",
-      "sha256": "e3e33f4b63b3fa4a864313c3fa940b0052bad6b9eed4806c120669b61f160102"
+      "sha256": "114192e068a69f2d5c6f408b5eec30bc1ba66f54b465ad40b729deea371b007e"
     },
     {
       "path": "src/components.mjs",
-      "sha256": "3aee1004c7de3794a7ae3397e5f06a04df596df4b2a3d938f275a518655e8d30"
+      "sha256": "7a1e30d93a5b67d994ef9422c350a8e6bc14cfeb5f1cd166ce1af6bf785c5340"
+    },
+    {
+      "path": "src/entry-motion.mjs",
+      "sha256": "6ba12cf9680ee684bfa56c4790a98c270d18c40e24e7772280ba95869f5d5184"
     },
     {
       "path": "src/gap-ring.mjs",
@@ -87,19 +123,23 @@
     },
     {
       "path": "src/refined-components.mjs",
-      "sha256": "a8493797e9c1ed252ab7eb8a754f8fabdcc85b8d505311801f8cf7330dc08d9a"
+      "sha256": "e1205547dfa4d6108d69a31e096a30f639aa8bb91a51b7590dc8e14aaaf43d80"
     },
     {
       "path": "src/refined-scenes.mjs",
-      "sha256": "f3941eddca94e80d6568d5275200efb0fb7ab88a1bdfd8e05fc280ba4d50af03"
+      "sha256": "4897ebfe4da0f0f067c0fbecb468ea35b87922f858d8a9d42ee12bddab5062f0"
     },
     {
       "path": "src/scene.mjs",
-      "sha256": "69cbc975512472999611522b2f6d5fa80c1cd15a4a67b3bb49f15e579045e638"
+      "sha256": "68dacaa3335c6da29bc0a0accf17dcca39d83c36a9a0b6027005eba865045765"
     },
     {
       "path": "tests/components.test.mjs",
       "sha256": "1b91060daa5c0ca7b3bdddd4151a0567c5b78e5be59559b5500a963e3741b4fb"
+    },
+    {
+      "path": "tests/entry-exit.test.mjs",
+      "sha256": "b13d1935e0c796e81d03add56b9bcebd9c918c7d8ded20574042d76ce1de8808"
     },
     {
       "path": "tools/build.mjs",
@@ -111,23 +151,39 @@
     },
     {
       "path": "tools/verify.mjs",
-      "sha256": "152109e584bacc6978f0e5926a0e96bbd7991c955901d29d66e5934d1bd3ecd6"
+      "sha256": "0482937f9b13ad4c0f4666c9acb27320e4f92110db6f39583399fbdf9c80d7d2"
+    },
+    {
+      "path": "verification/closing-entry-reuse-ocr.json",
+      "sha256": "d3dd66ca7af9bc65b10ed964e73d0c3f7b9c3721e08319320fd22417f9dae792"
     },
     {
       "path": "verification/flow-reuse-ocr.json",
-      "sha256": "72bbc0e8f6180383f0b2be51429918b02cfc1f8ec8c47aacaddf3e0af07e0aae"
+      "sha256": "190c1e2b5e24d140dc00b206681f60c12db8874c2f2f9e347d17ce8b78cc14f3"
     },
     {
       "path": "verification/notebook-reuse-ocr.json",
-      "sha256": "47350180efa08c42e6aecdb684a52b2b99adbed2bda4283c36bb176170edc3da"
+      "sha256": "906156b9228f9296482ac17b689101bca8d8073157eae2d96747f38a51239089"
     },
     {
       "path": "verification/previews.json",
-      "sha256": "ae777d9d81c1eb5673b2714d87217fd1410066e52ab4b3a0debe34a2ccc89f27"
+      "sha256": "323c680793e2c83dd2ac9727d95a2552d2e32880f6c5779644b63fe8df34199d"
     },
     {
       "path": "verification/pulsing-ring-reuse-ocr.json",
-      "sha256": "4731b0e1f1de6c4a4f342d8465d3b18359da212d53c16dc86d9189cfbe7e4f4c"
+      "sha256": "b73f6434873a0a6dde68dd2ea840bc2601bd51a3c7e77d8f581444f29bfad701"
+    },
+    {
+      "path": "verification/receipt-entry-reuse-ocr.json",
+      "sha256": "18cc58bed456a41b38260d82d94c1634b52350c96daffe5e1cbd3b993a359ea6"
+    },
+    {
+      "path": "verification/wave-entry-reuse-ocr.json",
+      "sha256": "5965f3f5d52ce55f06e187ac651c6f01992eddcdc01065e9eac15704b56c338c"
+    },
+    {
+      "path": "verification/workbench-entry-reuse-ocr.json",
+      "sha256": "33530b7b5c156292e168dde6b71826546d918aef1dfccd343f0afb5164d29c1d"
     },
     {
       "path": "基础组件接口.md",
@@ -135,11 +191,15 @@
     },
     {
       "path": "组件接口.md",
-      "sha256": "9960070489ed296b4e87e2574433be05271641852512848a216376ea581a70d2"
+      "sha256": "a11de42d5d8fd7ab36cf2516932784bf7750176b6d05b3b477bda8cb3453ea43"
+    },
+    {
+      "path": "进入退出修订.md",
+      "sha256": "ade32a81c4d6d2ca2ae842816a914b0f682efa658ea27b511b311a37d1f658c2"
     },
     {
       "path": "风格.json",
-      "sha256": "22b9c4d1ba243c0753530284716b278c44e48666f3cc53c17c4a5f0a5d00ac42"
+      "sha256": "7e21b9a2ef26963c5de3e87ba6323f84c0e940d7734b29eb891183b3cfe1527b"
     }
   ]
 }
