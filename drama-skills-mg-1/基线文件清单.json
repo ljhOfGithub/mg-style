@@ -1,0 +1,121 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "2314902f6331ab2d6f96544626a41dd4aecd40089a9bfb21465fd0fe48a0cd0e"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "6dfaa55cd0a77f8c2a948f0a8ad88f03d7b629286c7fdeb4ad3a50bc711ee854"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "ec32b36f4fcb3b2aea2a219aafc2263e93916b7d2e89c8eb89f06ab798020fd1"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0010da5aa8be1978c785f406f54745fbf6e5f7de4fe2709d368f872aeb4c6723"
+    },
+    {
+      "path": "assets/gsap.min.js",
+      "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    {
+      "path": "components/catalog.json",
+      "sha256": "bf9eca1344e5bbdd0cb579862a3e695d51b32d1b31bf38c2839cb1eafeee8dff"
+    },
+    {
+      "path": "examples/component-catalog.json",
+      "sha256": "6b70a43cd2106ef35af96514c660d366abc685548abd56e0fe30954d599353f0"
+    },
+    {
+      "path": "examples/generic-r6.json",
+      "sha256": "82fdf2479237aee2e623e1136c4ca4151ae8ffbe0c186f5071ba30fff15f7e33"
+    },
+    {
+      "path": "examples/neutral.json",
+      "sha256": "7f276336e29338a3f513d763ae41a2c2b22b010a4de0bd16eeadcbe1b3fa5117"
+    },
+    {
+      "path": "examples/releaseFocus.props.json",
+      "sha256": "5115fe992cfafcca8cfa70fe5f117b0a2acb9766e4ed5a2ede1ebf65afeb6d26"
+    },
+    {
+      "path": "examples/toolCanvas.props.json",
+      "sha256": "56c6a6330da7f44c5880365dbe757651a7af2b71fe546982a46e8ad179f935dc"
+    },
+    {
+      "path": "licenses/GSAP-NOTICE.md",
+      "sha256": "51ab911dd787fe0373436ac4b333e5b8ca54acf110dee1eedf1801617b3cb096"
+    },
+    {
+      "path": "licenses/MG-styles-15-MIT.txt",
+      "sha256": "d18e2e8565dc2e1b5b91891c363ebd29d35f50b2251ea2051a5ba8754283d591"
+    },
+    {
+      "path": "package.json",
+      "sha256": "bbae21c40cc249d181f5160100c3eebd535e394e14c9747f2a44813c6199532e"
+    },
+    {
+      "path": "src/browser.mjs",
+      "sha256": "d3c1a052425adee5e0a1810c4705a4a43305fad1703e9ef99493999d046d98ee"
+    },
+    {
+      "path": "src/components-early.mjs",
+      "sha256": "843a67851e49dc2822895a38361adeebf3afe071289d4b855d24bdb1b813f034"
+    },
+    {
+      "path": "src/components-late.mjs",
+      "sha256": "5bf44c42a5a4cb9f03ebd8900823ec4f3414d1ee382b4995c1d3e9619391a0a5"
+    },
+    {
+      "path": "src/components-tool-canvas.mjs",
+      "sha256": "d5f255881f55aae99403ea9454087d86f278abfdc79d2e03074c7259b9fe4190"
+    },
+    {
+      "path": "src/components.mjs",
+      "sha256": "7502e223323c13e0d3947d45fed305ed0e6c4131db6df18e029928af2b70b3fc"
+    },
+    {
+      "path": "src/frame-renderer.mjs",
+      "sha256": "d891f185370c8389fbecd57fa20c9aad6b0c3c7935251bc649d7f90b0c9d1483"
+    },
+    {
+      "path": "src/motion-surface.mjs",
+      "sha256": "b98696612b9c06977113f674e4774de1e7733b2c3329f2f4a6b7ef45a535b9c0"
+    },
+    {
+      "path": "src/primitives.mjs",
+      "sha256": "9e34e0446ddfcb8fb6792db8115bdb3c07e6adac8b54d039feecee64d360f6fb"
+    },
+    {
+      "path": "src/scene.mjs",
+      "sha256": "0d25cc244da02d22eeac923cdaa91ffcbaf6f639d6ed364f4f4d00c36af2b0d3"
+    },
+    {
+      "path": "src/vendor/mg-motion.js",
+      "sha256": "3ce7eece23574c4976ff4d696469333c295f5200c22c8b5400bdb656e3c8c1c7"
+    },
+    {
+      "path": "tests/public-components.test.mjs",
+      "sha256": "5fa3513f1f05bbf587230afe76d3057f65ba63caf4d4b97b28154aa3c1a47290"
+    },
+    {
+      "path": "tools/build.mjs",
+      "sha256": "b89623987f55f0b2f554c49e2dd195b0cdccde4bdd259417141cdd0c5cf2d360"
+    },
+    {
+      "path": "tools/component.mjs",
+      "sha256": "58d88de6bcbc52c6454d6f36e520d8ad3ed25001a7508d01a20165912b2e69ed"
+    },
+    {
+      "path": "tools/verify.mjs",
+      "sha256": "cc95558a44d27056fbbd9958e1d8e16e7911ef3363aa13e3d716eef12a259b36"
+    },
+    {
+      "path": "风格.json",
+      "sha256": "c1f1d60ca70f9c9194e403ccc17ac3fe8d73243da6c7014ee3b3d90c6a4814b7"
+    }
+  ]
+}
