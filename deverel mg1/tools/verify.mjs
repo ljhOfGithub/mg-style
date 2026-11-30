@@ -18,4 +18,4 @@ for(const preview of read('verification/previews.json').previews){
 }
 const manifest=read('基线文件清单.json');
 for(const entry of manifest.files){const p=path.resolve(root,entry.path);if(!p.startsWith(root+path.sep)||sha(p)!==entry.sha256)throw Error('源码基线不符：'+entry.path);}
-console.log(JSON.stringify({status:'PASS',components:catalog.components.length,examples:3,baseline_files:manifest.files.length}));
+console.log(JSON.stringify({status:'PASS',components:catalog.components.length,examples:read('verification/previews.json').previews.length,baseline_files:manifest.files.length}));

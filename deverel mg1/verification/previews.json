@@ -1,28 +1,41 @@
 {
   "format": "existing-render-verification@1",
-  "source_revision": "google-ai-pro-1/v3-r1",
+  "source_revision": "deverel-mg1/1.1.0",
   "source_render_and_review_preserved": true,
   "source_file_hashes": {
-    "src/components.mjs": "3aee1004c7de3794a7ae3397e5f06a04df596df4b2a3d938f275a518655e8d30",
-    "src/refined-components.mjs": "a8493797e9c1ed252ab7eb8a754f8fabdcc85b8d505311801f8cf7330dc08d9a",
-    "src/browser.mjs": "e3e33f4b63b3fa4a864313c3fa940b0052bad6b9eed4806c120669b61f160102",
-    "src/scene.mjs": "69cbc975512472999611522b2f6d5fa80c1cd15a4a67b3bb49f15e579045e638",
-    "src/refined-scenes.mjs": "f3941eddca94e80d6568d5275200efb0fb7ab88a1bdfd8e05fc280ba4d50af03",
+    "src/browser.mjs": "114192e068a69f2d5c6f408b5eec30bc1ba66f54b465ad40b729deea371b007e",
+    "src/components.mjs": "7a1e30d93a5b67d994ef9422c350a8e6bc14cfeb5f1cd166ce1af6bf785c5340",
+    "src/entry-motion.mjs": "6ba12cf9680ee684bfa56c4790a98c270d18c40e24e7772280ba95869f5d5184",
+    "src/gap-ring.mjs": "ae698ad14b0b3953de92702dcddeb7a8d81bcefb4451c044e33559e2f0cbe61e",
     "src/measured-curves.json": "dafe61c66bfd18793a636484ff94b3118082957f21e4b1ad15accf07f096cf42",
-    "src/gap-ring.mjs": "ae698ad14b0b3953de92702dcddeb7a8d81bcefb4451c044e33559e2f0cbe61e"
+    "src/refined-components.mjs": "e1205547dfa4d6108d69a31e096a30f639aa8bb91a51b7590dc8e14aaaf43d80",
+    "src/refined-scenes.mjs": "4897ebfe4da0f0f067c0fbecb468ea35b87922f858d8a9d42ee12bddab5062f0",
+    "src/scene.mjs": "68dacaa3335c6da29bc0a0accf17dcca39d83c36a9a0b6027005eba865045765"
   },
   "previews": [
+    {
+      "id": "closing-entry-reuse",
+      "config": "examples/closing-entry-reuse.json",
+      "video": "previews/closing-entry-reuse.mp4",
+      "frames": 54,
+      "fps": 30,
+      "sha256": "4e70bc636218c1965c492e91440c9eb52090fa1f2e0dec8f154066e5820c8d24",
+      "half_second_and_last_ocr_samples": 5,
+      "ocr": "verification/closing-entry-reuse-ocr.json",
+      "decode_exit_code": 0,
+      "new_render_in_this_publish": true
+    },
     {
       "id": "flow-reuse",
       "config": "examples/flow-reuse.json",
       "video": "previews/flow-reuse.mp4",
       "frames": 135,
       "fps": 30,
-      "sha256": "b654313329939ba25476f8d368a65af1986b2665c415f579d66433efeaaec3fb",
+      "sha256": "82671da78f856e6e6e34c082d6501c537500781860086112e1d1a077f389f67c",
       "half_second_and_last_ocr_samples": 10,
       "ocr": "verification/flow-reuse-ocr.json",
       "decode_exit_code": 0,
-      "new_render_in_this_publish": false
+      "new_render_in_this_publish": true
     },
     {
       "id": "notebook-reuse",
@@ -30,11 +43,11 @@
       "video": "previews/notebook-reuse.mp4",
       "frames": 150,
       "fps": 30,
-      "sha256": "39622d89b582bf4369e64c9a43875bd24c21cf94bc8f3002aa53b207ae02c259",
+      "sha256": "a9e5f093b340a8317cae8a38c967cbbaca109bb5b5ab8732a6f7cc6b8c708a4b",
       "half_second_and_last_ocr_samples": 11,
       "ocr": "verification/notebook-reuse-ocr.json",
       "decode_exit_code": 0,
-      "new_render_in_this_publish": false
+      "new_render_in_this_publish": true
     },
     {
       "id": "pulsing-ring-reuse",
@@ -42,11 +55,47 @@
       "video": "previews/pulsing-ring-reuse.mp4",
       "frames": 120,
       "fps": 30,
-      "sha256": "7b796cd70619d82135c7a8ddf25de6b2071322d0542f650811e8e7c1c3d7db8b",
+      "sha256": "e39439b030ee8743abb03e54bd03778ee0a7cf19c39e2559df9fcba01111512f",
       "half_second_and_last_ocr_samples": 9,
       "ocr": "verification/pulsing-ring-reuse-ocr.json",
       "decode_exit_code": 0,
-      "new_render_in_this_publish": false
+      "new_render_in_this_publish": true
+    },
+    {
+      "id": "receipt-entry-reuse",
+      "config": "examples/receipt-entry-reuse.json",
+      "video": "previews/receipt-entry-reuse.mp4",
+      "frames": 102,
+      "fps": 30,
+      "sha256": "6493c150a50b2a45b29219fb0f5922e4bc4b617a1588331873c7ad8b0a638b72",
+      "half_second_and_last_ocr_samples": 8,
+      "ocr": "verification/receipt-entry-reuse-ocr.json",
+      "decode_exit_code": 0,
+      "new_render_in_this_publish": true
+    },
+    {
+      "id": "wave-entry-reuse",
+      "config": "examples/wave-entry-reuse.json",
+      "video": "previews/wave-entry-reuse.mp4",
+      "frames": 102,
+      "fps": 30,
+      "sha256": "bfb026afd790aed9c75292092d9c323bc8779bc9ab2bd6a6c6b3581d29e5b095",
+      "half_second_and_last_ocr_samples": 8,
+      "ocr": "verification/wave-entry-reuse-ocr.json",
+      "decode_exit_code": 0,
+      "new_render_in_this_publish": true
+    },
+    {
+      "id": "workbench-entry-reuse",
+      "config": "examples/workbench-entry-reuse.json",
+      "video": "previews/workbench-entry-reuse.mp4",
+      "frames": 102,
+      "fps": 30,
+      "sha256": "bba65591adcb0ece9a1a43320a5dfe17faa40d5e0b1053f0c6b9296eaac5fb21",
+      "half_second_and_last_ocr_samples": 8,
+      "ocr": "verification/workbench-entry-reuse-ocr.json",
+      "decode_exit_code": 0,
+      "new_render_in_this_publish": true
     }
   ]
 }

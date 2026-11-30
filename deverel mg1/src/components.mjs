@@ -1,3 +1,4 @@
+import {entryMotion} from './entry-motion.mjs';
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 export const mix=(a,b,t)=>a+(b-a)*t;
@@ -5,6 +6,14 @@ export function keys(t,points){if(t<=points[0][0])return points[0][1];for(let i=
 export function sampled(t,values){let n=values[0][1];for(const[a,v]of values){if(t<a)break;n=v;}return n;}
 const ease=t=>1-(1-clamp(t))**3;
 export function entry(frame,start,duration=10,dy=0){const p=ease((frame-start)/duration);return {alpha:frame<start?0:p,y:(1-p)*dy};}
+export function entryState(kind,props,frame){
+ const plan=entryMotion[kind];if(!plan)throw Error('未登记来源动作：'+kind);
+ const age=frame-(props.at??0),duration=props.duration??plan.duration;
+ if(!(duration>0))throw Error('进入时长必须大于0');
+ const visible=age>=0&&(props.exitAt==null||frame<props.exitAt),sample=age*plan.duration/duration;
+ const alpha=props.opacityMode==='cut'?1:keys(props.opacityKeys?age:sample,props.opacityKeys??plan.opacityKeys);
+ return {visible,alpha:visible?clamp(alpha):0,y:keys(props.offsetKeys?age:sample,props.offsetKeys??plan.offsetKeys)};
+}
 const tx=(x,y,text,size=20,fill='currentColor',weight=500,anchor='start')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" font-weight="${weight}" text-anchor="${anchor}">${esc(text)}</text>`;
 const lines=(x,y,text,size=20,fill='currentColor',weight=500,step=1.2)=>String(text).split('\n').map((s,i)=>tx(x,y+i*size*step,s,size,fill,weight)).join('');
 const group=(x,y,body,alpha=1,extra='')=>`<g transform="translate(${x} ${y})" opacity="${clamp(alpha)}" ${extra}>${body}</g>`;
@@ -31,7 +40,7 @@ export function waveform(props,f,t){if(f<props.at)return'';const bars=Array.from
 export function taskPanel(props,f,t){const en=entry(f,props.at,15,14),alpha=en.alpha;return panel(props.x??40,(props.y??220)+en.y,props.w??575,props.h??275,tx(17,28,'// Objective',17,t.gold)+props.rows.map((s,i)=>f>=props.rowFrames[i]?tx(17,65+i*34,s,16,'#c9d4c5',550):'').join(''),{dark:true,alpha,stroke:'#28243f'});}
 export function receiptCard(props,f,t){const en=entry(f,props.at,12,20);return panel(props.x??665,(props.y??220)+en.y,560,270,props.lines.map(([k,v],i)=>tx(22,63+i*49,k,20,'#22251f',650)+tx(532,63+i*49,v,23,i?t.green:'#22251f',700,'end')).join('')+`<path d="M20 154H540" stroke="#bbb7a7"/>`+tx(25,215,'示例核算',16,'#676a61')+tx(532,224,props.total,48,'#151915',800,'end')+`<g transform="translate(410 -13) rotate(-7)">${rect(0,0,133,35,'none','#a34a34',0)}${tx(66,25,props.stamp??'',22,'#a34a34',700,'middle')}</g>`,{alpha:en.alpha});}
 export function storagePanel(props,f,t){return rect(0,48,674,590,t.light)+tx(45,125,props.title,34,'#171b16',750)+ring({x:225,y:360,r:105,label:props.value,at:props.at,duration:45,color:t.blue},f,t)+Array.from({length:4},(_,i)=>group(365+i*53,255,`<circle cx="18" cy="12" r="12" fill="none" stroke="#272d23" stroke-width="2"/><path d="M0 62V43Q0 28 18 28Q36 28 36 43V62Z" fill="none" stroke="#272d23" stroke-width="2"/>`)).join('')+tx(455,345,props.family,17,'#272d23',600,'middle');}
-export function closingCard(props,f,t){const age=f-props.at,a=clamp(age/3);return group(170,240,`<circle cx="80" cy="80" r="74" fill="none" stroke="${t.gold}" stroke-width="3"/>${tx(80,99,props.symbol??'✓',64,t.gold,700,'middle')}${tx(190,82,props.title,68,'#f4f1e5',750)}${tx(190,137,props.subtitle,30,t.gold,650)}`,a);}
+export function closingCard(props,f,t){const e=entryState('closingCard',props,f);if(!e.visible)return'';const a=e.alpha;return group(170,240,`<circle cx="80" cy="80" r="74" fill="none" stroke="${t.gold}" stroke-width="3"/>${tx(80,99,props.symbol??'✓',64,t.gold,700,'middle')}${tx(190,82,props.title,68,'#f4f1e5',750)}${tx(190,137,props.subtitle,30,t.gold,650)}`,a);}
 export const registry={overviewList,priceCard,modelTimeline,bundleBucket,quotaGrid,gpuCard,formulaCard,verificationRows,terminalPanel,stepList,metricPair,inputChain,ring,modelList,fourMetrics,waveform,taskPanel,receiptCard,storagePanel,closingCard};
 export {tx,lines,rect,group,panel};
 

@@ -1,6 +1,8 @@
 import {refinedBody,refinedMediaState,renderRefinedComponent} from './refined-scenes.mjs';
 import * as C from './components.mjs';
 const {tx,lines,rect,group,panel,entry,clamp,keys}=C;
+// GSAP数值会保留六位小数；先回到最近原生帧，避免0.033333被floor算回第0帧。
+export function frameTime(config,localSeconds){return Math.round((localSeconds+(config.outputOffset??0))*config.sourceFps)/config.sourceFps;}
 export function sceneAt(config,seconds){const f=Math.min(Math.floor(seconds*config.sourceFps+1e-7),config.timings.scenes.at(-1)[2]-1);return {frame:f,scene:config.timings.scenes.find(([,a,b])=>f>=a&&f<b)?.[0]??config.timings.scenes.at(-1)[0]};}
 export function renderScene(config,seconds,curves){const {frame:f,scene}=sceneAt(config,seconds),c=config.content,t=config.background,all=config.timings.scenes;const sf=all.find(x=>x[0]===scene)[1],isReference=config.mode==='reference',dark=['intro','models','browser','flow','jules','outro'].includes(scene);let body='';
  if(config.component)return {frame:f,scene:'component',background:config.component.background??t.light,markup:renderRefinedComponent(config.component,f,t)};

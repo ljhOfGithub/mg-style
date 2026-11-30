@@ -159,7 +159,9 @@
       "family": "基础兼容",
       "kind": "svg",
       "function": "closingCard",
-      "preview_configs": []
+      "preview_configs": [
+        "../examples/closing-entry-reuse.json"
+      ]
     },
     {
       "id": "contrastGroup",
@@ -244,7 +246,9 @@
       "family": "分层组件",
       "kind": "svg",
       "function": "inputWorkbench",
-      "preview_configs": []
+      "preview_configs": [
+        "../examples/workbench-entry-reuse.json"
+      ]
     },
     {
       "id": "flowPreview",
@@ -268,7 +272,9 @@
       "family": "分层组件",
       "kind": "svg",
       "function": "audioOverview",
-      "preview_configs": []
+      "preview_configs": [
+        "../examples/wave-entry-reuse.json"
+      ]
     },
     {
       "id": "taskTerminal",
@@ -292,7 +298,9 @@
       "family": "分层组件",
       "kind": "svg",
       "function": "continuousReceipt",
-      "preview_configs": []
+      "preview_configs": [
+        "../examples/receipt-entry-reuse.json"
+      ]
     },
     {
       "id": "phasedStorage",

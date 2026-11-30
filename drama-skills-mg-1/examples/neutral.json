@@ -1,0 +1,211 @@
+{
+  "id": "drama-skills-mg-1-neutral",
+  "engine": "hyperframes",
+  "version": "1.0.0-source",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 1440,
+  "duration": 24,
+  "theme": {
+    "paper": "#ffffff",
+    "ink": "#15191c",
+    "blue": "#2258c5",
+    "orange": "#ec7232",
+    "red": "#dc2b21",
+    "green": "#20c493",
+    "soft": "#eff3f6"
+  },
+  "skillNames": [
+    "资料整理",
+    "流程设计",
+    "素材一致性",
+    "多图引用",
+    "节点协作",
+    "安全表达"
+  ],
+  "media": {},
+  "scenes": [
+    {
+      "id": "catalog",
+      "startFrame": 0,
+      "endFrame": 240,
+      "sourceStartFrame": 0,
+      "component": "skillList",
+      "props": {
+        "items": [
+          "资料整理",
+          "流程设计",
+          "素材一致性",
+          "多图引用",
+          "节点协作",
+          "安全表达"
+        ],
+        "title": "6 项工作模块"
+      },
+      "chapter": {
+        "number": 1,
+        "title": "资料整理"
+      },
+      "sourceEventId": "drama-02"
+    },
+    {
+      "id": "endpoints",
+      "startFrame": 240,
+      "endFrame": 480,
+      "sourceStartFrame": 240,
+      "component": "endpointFill",
+      "props": {
+        "first": "初始状态",
+        "last": "目标状态",
+        "lastAt": 246,
+        "steps": [
+          265,
+          280,
+          295,
+          310,
+          325,
+          340,
+          355,
+          370
+        ]
+      },
+      "chapter": {
+        "number": 2,
+        "title": "状态补间"
+      },
+      "sourceEventId": "drama-19"
+    },
+    {
+      "id": "refs",
+      "startFrame": 480,
+      "endFrame": 720,
+      "sourceStartFrame": 480,
+      "component": "referencePrompt",
+      "props": {
+        "images": [
+          "场地",
+          "商品",
+          "道具"
+        ],
+        "labels": [
+          "展示空间",
+          "主推商品",
+          "配件"
+        ],
+        "at": [
+          540,
+          600,
+          660
+        ],
+        "tagAt": [
+          486,
+          540,
+          600
+        ]
+      },
+      "chapter": {
+        "number": 3,
+        "title": "素材引用"
+      },
+      "sourceEventId": "drama-23"
+    },
+    {
+      "id": "nodes",
+      "startFrame": 720,
+      "endFrame": 960,
+      "sourceStartFrame": 720,
+      "component": "nodeCanvas",
+      "props": {
+        "names": [
+          "资料",
+          "素材",
+          "方案",
+          "交付"
+        ],
+        "script": [
+          "收集需求",
+          "整理素材",
+          "制作交付"
+        ],
+        "at": [
+          720,
+          748,
+          778,
+          808
+        ],
+        "links": [
+          840,
+          870,
+          900
+        ]
+      },
+      "chapter": {
+        "number": 4,
+        "title": "节点协作"
+      },
+      "sourceEventId": "drama-28"
+    },
+    {
+      "id": "metrics",
+      "startFrame": 960,
+      "endFrame": 1200,
+      "sourceStartFrame": 960,
+      "component": "metricCards",
+      "props": {
+        "title": "交付清单",
+        "values": [
+          12,
+          6,
+          3
+        ],
+        "labels": [
+          "素材",
+          "场景",
+          "版本"
+        ],
+        "at": [
+          990,
+          1040,
+          1100
+        ]
+      },
+      "chapter": {
+        "number": 5,
+        "title": "交付统计"
+      },
+      "sourceEventId": "drama-33"
+    },
+    {
+      "id": "book",
+      "startFrame": 1200,
+      "endFrame": 1440,
+      "sourceStartFrame": 6860,
+      "component": "translationBook",
+      "props": {
+        "original": "模糊描述",
+        "originalLabel": "旧表述",
+        "title": "表达替换",
+        "options": [
+          "对象说清",
+          "过程展开",
+          "结果落地"
+        ],
+        "at": [
+          6960,
+          7000,
+          7040
+        ]
+      },
+      "chapter": {
+        "number": 6,
+        "title": "表达替换"
+      },
+      "sourceEventId": "drama-36"
+    }
+  ],
+  "captions": [],
+  "captionSize": 45,
+  "purpose": "通用换内容配置，不含原片媒体与音轨",
+  "approval_status": "SOURCE_ONLY_NOT_RENDERED"
+}

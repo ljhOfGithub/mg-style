@@ -27,12 +27,12 @@
     {
       "id": "deverel mg1",
       "name": "deverel mg1",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "engine": "hyperframes",
       "distribution": "public-components",
       "component_count": 38,
       "scene_count": 1,
-      "example_count": 3,
+      "example_count": 7,
       "path": "deverel mg1",
       "reference_url": "https://www.douyin.com/video/7709865794791918848"
     },
@@ -122,6 +122,20 @@
       "scene_count": 13,
       "distribution": "public-components",
       "reference_url": "https://www.douyin.com/video/7682753169402760498"
+    },
+    {
+      "id": "drama-skills-mg-1",
+      "name": "短剧工作流 MG 1",
+      "version": "1.0.0",
+      "path": "drama-skills-mg-1",
+      "engine": "frame-functions",
+      "recreation_compositor": "hypit",
+      "component_count": 34,
+      "scene_count": 6,
+      "example_count": 0,
+      "distribution": "public-components",
+      "reference_url": "https://www.douyin.com/video/7692813125939278035",
+      "template_status": "SOURCE_ONLY_PACKAGED"
     }
   ]
 }

@@ -1,0 +1,208 @@
+{
+  "components": [
+    {
+      "id": "phoneFan",
+      "entry": "src/components.mjs",
+      "function": "phoneFan",
+      "default_props": "examples/component-catalog.json#phoneFan"
+    },
+    {
+      "id": "skillList",
+      "entry": "src/components.mjs",
+      "function": "skillList",
+      "default_props": "examples/component-catalog.json#skillList"
+    },
+    {
+      "id": "repoFocus",
+      "entry": "src/components.mjs",
+      "function": "repoFocus",
+      "default_props": "examples/component-catalog.json#repoFocus"
+    },
+    {
+      "id": "beatChart",
+      "entry": "src/components.mjs",
+      "function": "beatChart",
+      "default_props": "examples/component-catalog.json#beatChart"
+    },
+    {
+      "id": "scriptBoard",
+      "entry": "src/components.mjs",
+      "function": "scriptBoard",
+      "default_props": "examples/component-catalog.json#scriptBoard"
+    },
+    {
+      "id": "editTimeline",
+      "entry": "src/components.mjs",
+      "function": "editTimeline",
+      "default_props": "examples/component-catalog.json#editTimeline"
+    },
+    {
+      "id": "approvalQueue",
+      "entry": "src/components.mjs",
+      "function": "approvalQueue",
+      "default_props": "examples/component-catalog.json#approvalQueue"
+    },
+    {
+      "id": "directorTable",
+      "entry": "src/components.mjs",
+      "function": "directorTable",
+      "default_props": "examples/component-catalog.json#directorTable"
+    },
+    {
+      "id": "flipPair",
+      "entry": "src/components.mjs",
+      "function": "flipPair",
+      "default_props": "examples/component-catalog.json#flipPair"
+    },
+    {
+      "id": "cameraLayers",
+      "entry": "src/components.mjs",
+      "function": "cameraLayers",
+      "default_props": "examples/component-catalog.json#cameraLayers"
+    },
+    {
+      "id": "splitReveal",
+      "entry": "src/components.mjs",
+      "function": "splitReveal",
+      "default_props": "examples/component-catalog.json#splitReveal"
+    },
+    {
+      "id": "portraitSelection",
+      "entry": "src/components.mjs",
+      "function": "portraitSelection",
+      "default_props": "examples/component-catalog.json#portraitSelection"
+    },
+    {
+      "id": "commandApply",
+      "entry": "src/components.mjs",
+      "function": "commandApply",
+      "default_props": "examples/component-catalog.json#commandApply"
+    },
+    {
+      "id": "mediaFocus",
+      "entry": "src/components.mjs",
+      "function": "mediaFocus",
+      "default_props": "examples/component-catalog.json#mediaFocus"
+    },
+    {
+      "id": "identityLinks",
+      "entry": "src/components.mjs",
+      "function": "identityLinks",
+      "default_props": "examples/component-catalog.json#identityLinks"
+    },
+    {
+      "id": "endpointFill",
+      "entry": "src/components.mjs",
+      "function": "endpointFill",
+      "default_props": "examples/component-catalog.json#endpointFill"
+    },
+    {
+      "id": "candidateGrid",
+      "entry": "src/components.mjs",
+      "function": "candidateGrid",
+      "default_props": "examples/component-catalog.json#candidateGrid"
+    },
+    {
+      "id": "referenceSlots",
+      "entry": "src/components.mjs",
+      "function": "referenceSlots",
+      "default_props": "examples/component-catalog.json#referenceSlots"
+    },
+    {
+      "id": "referencePrompt",
+      "entry": "src/components.mjs",
+      "function": "referencePrompt",
+      "default_props": "examples/component-catalog.json#referencePrompt"
+    },
+    {
+      "id": "compositeResult",
+      "entry": "src/components.mjs",
+      "function": "compositeResult",
+      "default_props": "examples/component-catalog.json#compositeResult"
+    },
+    {
+      "id": "integrationCards",
+      "entry": "src/components.mjs",
+      "function": "integrationCards",
+      "default_props": "examples/component-catalog.json#integrationCards"
+    },
+    {
+      "id": "packageWindows",
+      "entry": "src/components.mjs",
+      "function": "packageWindows",
+      "default_props": "examples/component-catalog.json#packageWindows"
+    },
+    {
+      "id": "nodeCanvas",
+      "entry": "src/components.mjs",
+      "function": "nodeCanvas",
+      "default_props": "examples/component-catalog.json#nodeCanvas"
+    },
+    {
+      "id": "toolCanvas",
+      "entry": "src/components.mjs",
+      "function": "toolCanvas",
+      "default_props": "examples/component-catalog.json#toolCanvas"
+    },
+    {
+      "id": "releaseFocus",
+      "entry": "src/components.mjs",
+      "function": "releaseFocus",
+      "default_props": "examples/component-catalog.json#releaseFocus"
+    },
+    {
+      "id": "actionPrevis",
+      "entry": "src/components.mjs",
+      "function": "actionPrevis",
+      "default_props": "examples/component-catalog.json#actionPrevis"
+    },
+    {
+      "id": "metricCards",
+      "entry": "src/components.mjs",
+      "function": "metricCards",
+      "default_props": "examples/component-catalog.json#metricCards"
+    },
+    {
+      "id": "fileEditor",
+      "entry": "src/components.mjs",
+      "function": "fileEditor",
+      "default_props": "examples/component-catalog.json#fileEditor"
+    },
+    {
+      "id": "translationBook",
+      "entry": "src/components.mjs",
+      "function": "translationBook",
+      "default_props": "examples/component-catalog.json#translationBook"
+    },
+    {
+      "id": "roleLineup",
+      "entry": "src/components.mjs",
+      "function": "roleLineup",
+      "default_props": "examples/component-catalog.json#roleLineup"
+    },
+    {
+      "id": "closingChecklist",
+      "entry": "src/components.mjs",
+      "function": "closingChecklist",
+      "default_props": "examples/component-catalog.json#closingChecklist"
+    },
+    {
+      "id": "chapterPill",
+      "entry": "src/components.mjs",
+      "function": "chapterPill",
+      "default_props": "examples/component-catalog.json#chapterPill"
+    },
+    {
+      "id": "typewriter",
+      "entry": "src/components.mjs",
+      "function": "typewriter",
+      "default_props": "examples/component-catalog.json#typewriter"
+    },
+    {
+      "id": "mediaGrid",
+      "entry": "src/components.mjs",
+      "function": "mediaGrid",
+      "default_props": "examples/component-catalog.json#mediaGrid"
+    }
+  ]
+}
