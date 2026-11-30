@@ -17,6 +17,7 @@
 | 栗知AI mg 1 | 20个工作台、任务分工、工作区、逐行审查与片尾组件，可替换文案、素材和时长 | [打开风格文件夹](lizhi-ai-mg-1/) · [使用说明](lizhi-ai-mg-1/README.md) | [原视频](https://www.douyin.com/video/7709356610077871403) |
 | 小孔的 Ai 奇异点 mg 1 | 13组手机、清单、章节、案例槽与圆环动作，含CC0背景音乐 | [打开风格文件夹](xiaokong-ai-singularity-mg-1/) · [使用说明](xiaokong-ai-singularity-mg-1/README.md) | [原视频](https://www.douyin.com/video/7682753169402760498) |
 | 短剧工作流 MG 1 | 34个工作流、翻卡、透视节点、工具画布与书页组件；通用配置仅源码，可构建未实渲 | [打开风格文件夹](drama-skills-mg-1/) · [使用说明](drama-skills-mg-1/README.md) | [原视频](https://www.douyin.com/video/7692813125939278035) |
+| 白宇 MG 1 | 33个自动剪辑讲解组件，339条元素绑定；独立进出、遮罩、颗粒和空间运动，默认单组件 | [打开风格文件夹](baiyu-mg-1/) · [使用说明](baiyu-mg-1/README.md) | [原视频](https://www.douyin.com/video/7708030800352740217) |
 
 ## 添加新风格
 

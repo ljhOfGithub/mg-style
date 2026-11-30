@@ -1,0 +1,33 @@
+{
+  "rendered": true,
+  "engine": "hyperframes",
+  "previews": [
+    {
+      "component": "poster",
+      "path": "previews/poster.mp4",
+      "sha256": "95a4d6fa247f757d08c909484126068481981898f0ff0fb7ed9a17109462d1ab",
+      "frames": 84,
+      "fps": 30.0,
+      "duration": 2.8,
+      "audio_present": false,
+      "ocr_frames": 7,
+      "scope": "本次公开通用配置实际渲染，非原片或私有角色媒体；仅对应本组件"
+    },
+    {
+      "component": "orbit",
+      "path": "previews/orbit.mp4",
+      "sha256": "ceaff6d289436bf4db5b08032f84412f3c2857b6b339594985dd41891e085046",
+      "frames": 147,
+      "fps": 30.0,
+      "duration": 4.9,
+      "audio_present": false,
+      "ocr_frames": 11,
+      "scope": "本次公开通用配置实际渲染，非原片或私有角色媒体；仅对应本组件"
+    }
+  ],
+  "visual_approval": false,
+  "observations": [
+    "poster实际帧未见新增收入开场，使用中性128项示例。",
+    "orbit实际帧有分卡公转与收拢，中央卡第三行在中态仍部分裁切。"
+  ]
+}

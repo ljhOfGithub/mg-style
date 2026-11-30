@@ -1,0 +1,2 @@
+// 实片复核后的必要子元素修复：等待行不是整条消息的永久文字。
+export const elementMotionsFixes=[{id:'workbench-diagonal-highlight',scene:'workbench',selector:'.workbench-diagonal',tracks:{alpha:[[168,0],[190,0],[191,1]],clipRight:[[168,100],[191,100],[198,0]]},evidence:{frames:[185,198,204,210,214,218],observation:'源窗内金色斜线185尚无、198已完整，建立时刻在此区间拟合，随工作窗硬切退出。'}},{id:'confirmation-waiting-line',scene:'confirmation',selector:'.status-added small',tracks:{alpha:[[3523,1],[3549,1],[3550,0]]},evidence:{frames:[3523,3550,3553,3565],observation:'确认行出现后等待字样退出，消息底板由各状态节点自行承载。'}}];

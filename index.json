@@ -136,6 +136,19 @@
       "distribution": "public-components",
       "reference_url": "https://www.douyin.com/video/7692813125939278035",
       "template_status": "SOURCE_ONLY_PACKAGED"
+    },
+    {
+      "id": "baiyu-mg-1",
+      "name": "白宇 MG 1",
+      "version": "1.0.0",
+      "engine": "hyperframes",
+      "distribution": "public-components",
+      "component_count": 33,
+      "scene_count": 33,
+      "example_count": 2,
+      "template_status": "REUSABLE_COMPONENTS_PACKAGED",
+      "path": "baiyu-mg-1",
+      "reference_url": "https://www.douyin.com/video/7708030800352740217"
     }
   ]
 }
