@@ -1,0 +1,22 @@
+{
+  "codex": {
+    "file": "codex-official-display.png",
+    "source_url": "https://openai.com/codex/",
+    "processing": "已安装官方应用图标等比解码与缩放，不重画"
+  },
+  "openai": {
+    "file": "openai-blossom-symbol.svg",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/3hUGLn3ypllZ0oa01qOYVq/28e8188e6f11b84c3e876569d492734f/Blossom_Light.svg",
+    "processing": "保留官方完整Blossom path，移除说明网格"
+  },
+  "antigravity": {
+    "file": "antigravity-official-display.png",
+    "source_url": "https://antigravity.google/assets/image/antigravity-logo.png",
+    "processing": "官方透明PNG，未重新描摹"
+  },
+  "gemini": {
+    "file": "gemini-official-display.png",
+    "source_url": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+    "processing": "官方512透明PNG等比缩至256"
+  }
+}

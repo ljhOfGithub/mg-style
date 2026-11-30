@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "duration": 17.9,
+  "samples": [
+    1.8,
+    4.8,
+    10,
+    14.5,
+    16.5
+  ],
+  "tolerance": 2,
+  "strict": false,
+  "collapseStatic": true,
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 0,
+  "infoCount": 1,
+  "issueCount": 1,
+  "totalIssueCount": 1,
+  "truncated": false,
+  "issues": [
+    {
+      "code": "text_occluded",
+      "severity": "info",
+      "time": 1.8,
+      "selector": "div.op-webbar",
+      "message": "Text is hidden beneath an opaque element.",
+      "rect": {
+        "left": 269,
+        "top": 321,
+        "right": 351.77,
+        "bottom": 356,
+        "width": 82.77,
+        "height": 35
+      },
+      "containerSelector": "#op-codex",
+      "text": "● ● ●",
+      "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+      "coveredFraction": 0.33,
+      "lifetime": {
+        "start": 0,
+        "end": 17.9
+      },
+      "firstSeen": 1.8,
+      "lastSeen": 1.8,
+      "occurrences": 1,
+      "heldMs": 0,
+      "times": [
+        1.8
+      ]
+    }
+  ],
+  "_meta": {
+    "version": "0.10.2",
+    "updateAvailable": false,
+    "deprecated": true
+  }
+}

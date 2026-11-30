@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "build-example.mjs",
+      "sha256": "b0f8e1091e29e937ad896e835732f4dba37ce4b44f7b7bd692f3422a37abde7b"
+    },
+    {
+      "path": "config/brief.json",
+      "sha256": "0afd996e9f54448a94be1d6c48f0292404d9a1667d8c178a9a24cacf3feab1a0"
+    },
+    {
+      "path": "config/chapter.json",
+      "sha256": "32639f5e709111a4e2d2b310bbc2b708d29e32a3d5844c0009aedabb9e7b3f1c"
+    },
+    {
+      "path": "config/commands.json",
+      "sha256": "2ebd56886e0948b3cdb261d7855de326e992aebe612f3ccd7744fb56eb1612fb"
+    },
+    {
+      "path": "config/example.json",
+      "sha256": "caf5425c6cf6743ea3b051e2259bbc31c74433ad0c0dc298f96adec92a95619b"
+    },
+    {
+      "path": "example/assets/Noto-OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "path": "example/assets/actor.svg",
+      "sha256": "eba24e8ddc1fdacf5e8f9990bbe0d4bdf44a8cb805fc30d8477eb8ce441f95dc"
+    },
+    {
+      "path": "example/assets/cn.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    },
+    {
+      "path": "example/assets/gsap.min.js",
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    {
+      "path": "sources/brands/antigravity-official-display.png",
+      "sha256": "c55a80fe9e3d14d63e9db5c2f3ed099d3f1a21168b0b8265f81aff2eddf88186"
+    },
+    {
+      "path": "sources/brands/codex-official-display.png",
+      "sha256": "fc9d87efcc57dccff38c71add7fa4ff9b3a7209890948a5f722d75df80a5545d"
+    },
+    {
+      "path": "sources/brands/gemini-official-display.png",
+      "sha256": "d7f8522f57964f36b547c373d256c42cb31cb8307f9940f457a69da74bc9e6d2"
+    },
+    {
+      "path": "sources/brands/openai-blossom-symbol.svg",
+      "sha256": "73f5dfa7c4c295edcf1a5edd770a731713bb5933d3bb7f37ff8b8be705322605"
+    },
+    {
+      "path": "sources/brands/sources.json",
+      "sha256": "7de5ee666bb05ab579a38ef67c1ed52d11173c8a4d41567817cbf44d7c75e3a5"
+    },
+    {
+      "path": "src/brief.mjs",
+      "sha256": "cf6f39d294b6a537443f4fc3e8aa11d2f3e0c7a49b1ad37f85acd408d8a6040d"
+    },
+    {
+      "path": "src/case-shell.mjs",
+      "sha256": "2148668d2943831ea2963a1e6ab64a8d0c1518617fe775dfc9a3e99f2f576241"
+    },
+    {
+      "path": "src/commands.mjs",
+      "sha256": "40482a6f00d6e0499654df58269455a6c3aedc4eebfae308587c4991129140bb"
+    },
+    {
+      "path": "src/opening.mjs",
+      "sha256": "8c44833aa0242db3d6086f0739db0e0584e9f95cef0818547d8cc5feb46202ce"
+    }
+  ]
+}

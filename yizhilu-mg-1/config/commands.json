@@ -1,0 +1,11 @@
+{
+  "scene": "commands",
+  "duration": 12,
+  "sourceStart": 109.5,
+  "prompt": "整理本周项目计划",
+  "steps": [
+    "列出目标",
+    "明确待改文件",
+    "给出执行顺序"
+  ]
+}
