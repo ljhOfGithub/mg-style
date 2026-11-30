@@ -15,3 +15,5 @@
 - [短剧工作流 MG 1 来源与许可](drama-skills-mg-1/NOTICE.md)
 
 - [白宇 MG 1 来源与许可](baiyu-mg-1/NOTICE.md)
+
+- [yizhilu mg 1 来源与许可](yizhilu-mg-1/NOTICE.md)

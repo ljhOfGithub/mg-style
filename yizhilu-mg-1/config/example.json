@@ -1,0 +1,41 @@
+{
+  "scene": "opening",
+  "duration": 17.9,
+  "sourceWindow": [
+    0,
+    17.9
+  ],
+  "mainTool": "Antigravity",
+  "partnerTool": "Gemini",
+  "leftTool": "Codex",
+  "rightTool": "GPT",
+  "aestheticWord": "模板化画面",
+  "features": [
+    "界面本地化",
+    "额度监控",
+    "浏览器连接",
+    "任务命令"
+  ],
+  "featureDescriptions": [
+    "切换语言，读懂设置",
+    "查看额度与消耗",
+    "复用已有登录状态",
+    "先规划，再执行"
+  ],
+  "motion": {
+    "codexEnterY": 120,
+    "codexEnterAngle": -10,
+    "codexRestAngle": -4,
+    "codexExitX": -520,
+    "codexExitY": -130,
+    "codexExitTurn": -135,
+    "gptEnterAngle": 13,
+    "gptRestAngle": 5,
+    "gptExitTurn": 105
+  },
+  "timing": {},
+  "origins": {
+    "op-codex": "50% 50%",
+    "op-gpt": "50% 50%"
+  }
+}

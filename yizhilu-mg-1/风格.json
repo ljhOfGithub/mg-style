@@ -1,0 +1,30 @@
+{
+  "format": "personal-mg-style@1",
+  "id": "yizhilu-mg-1",
+  "name": "yizhilu mg 1",
+  "version": "1.0.0",
+  "engine": "hyperframes",
+  "recreation_compositor": "hypit",
+  "distribution": "public-components",
+  "project_type": "frame-function-components",
+  "project": ".",
+  "component_count": 4,
+  "scene_count": 4,
+  "default_config": "config/example.json",
+  "verify_command": [
+    "node",
+    "tools/verify.mjs"
+  ],
+  "reference_source": {
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7712309744517549362",
+    "share_url": "https://v.douyin.com/X0Vnn9twCPg/",
+    "video_id": "7712309744517549362",
+    "author": "一只鹿",
+    "title": "antigravity反重力的汉化与使用技巧",
+    "verification": "用户分享短链解析记录及本地完整5083帧原片；作者名依据用户分享文案，下载站没有独立返回作者名。观察后重新实现，未取得原作者工程。",
+    "rights": "来源用于说明动作与风格依据，不分发原片、原声、私人角色或第三方案例。"
+  },
+  "public_audio_assets": [],
+  "scope": "4个基础组件、可替换内容与时间映射；公开默认使用通用人物槽，不附个人旁白、原片或音乐文件。"
+}

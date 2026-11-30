@@ -149,6 +149,17 @@
       "template_status": "REUSABLE_COMPONENTS_PACKAGED",
       "path": "baiyu-mg-1",
       "reference_url": "https://www.douyin.com/video/7708030800352740217"
+    },
+    {
+      "id": "yizhilu-mg-1",
+      "name": "yizhilu mg 1",
+      "version": "1.0.0",
+      "engine": "hyperframes",
+      "distribution": "public-components",
+      "component_count": 4,
+      "scene_count": 4,
+      "path": "yizhilu-mg-1",
+      "reference_url": "https://www.douyin.com/video/7712309744517549362"
     }
   ]
 }

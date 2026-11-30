@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 1,
+  "infoCount": 0,
+  "findings": [
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 4 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARQAAAEUCAYAAADqcMl5AABKL0lEQVR4nO19C5hkVXXu2qcaCaABo/iMGhFzEQFBxAcqEJABFRxExReKUQmJD4wRoWvEixJhgOHhM2LU+Iqo8Yl4NUaUK4rMAMN0rpoYja+oQa+CL7wqTJ19v71ee+19TjfMTHdXd9f...",
+      "file": "yizhilu-mg-1/example/index.html"
+    }
+  ],
+  "filesScanned": 1,
+  "unmountedCompositions": [],
+  "_meta": {
+    "version": "0.10.2",
+    "updateAvailable": false
+  }
+}
