@@ -16,3 +16,11 @@ test('默认只构建独立组件，并声明不使用参考作者音轨',()=>{
  assert.equal(config.narrationPolicy.referenceAuthorAudioAllowed,false);
  assert.equal(config.actor,'assets/template-placeholder.svg');assert(!filmHtml(config).includes('<audio'));
 });
+
+test('用户命名同步到风格、包名和全部组件配置',()=>{
+ const meta=JSON.parse(fs.readFileSync(new URL('../风格.json',import.meta.url)));assert.equal(meta.name,'nana mg 2');assert.equal(meta.id,'nana-mg-2');
+ const pkg=JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url)));assert.equal(pkg.name,meta.id);
+ for(const name of ['original','remix','components/orbit','components/poster','components/handoff','components/confirmation']){
+  const c=JSON.parse(fs.readFileSync(new URL('../config/'+name+'.json',import.meta.url)));assert(c.id.startsWith(meta.id+'-'));
+ }
+});

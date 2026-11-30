@@ -1,5 +1,5 @@
 {
-  "id": "baiyu-mg-1-original",
+  "id": "nana-mg-2-remix",
   "version": "1.0.0",
   "width": 1920,
   "height": 1080,
@@ -27,7 +27,7 @@
         84
       ],
       "background": "purple",
-      "title": "百万播放",
+      "title": "资料完成整理",
       "source_effect": "八张作品卡从两侧建立、透视分层；标题按词出现，数字从0增长至138.8万",
       "implementation": "posterState",
       "entry": [
@@ -123,7 +123,7 @@
         493
       ],
       "background": "purple",
-      "title": "两份资料，一份文档",
+      "title": "两份资料，一套记录",
       "source_effect": "奶白工作流卡先居中，横移至左；右技能卡自画外进入并透视摆正；底部两条说明后建立",
       "implementation": "documentState",
       "entry": [
@@ -395,7 +395,7 @@
         2868
       ],
       "background": "black",
-      "title": "Remotion + aipacking",
+      "title": "资料 + 检查 + 记录",
       "source_effect": "环线渐绘，四节点分镜/素材/字幕/渲染依次建立，发光束沿环运动，缩略素材加入，右说明分层出现",
       "implementation": "pipelineState",
       "entry": [
@@ -411,7 +411,7 @@
         3093
       ],
       "background": "black",
-      "title": "风格重做？",
+      "title": "结构重做？",
       "source_effect": "曲线路径逐步绘制→先确认提醒→粒子云散聚→红叉→金色直线快速通向文件，成片标题由模糊转清晰",
       "implementation": "reworkState",
       "entry": [
@@ -459,7 +459,7 @@
         3437
       ],
       "background": "cream",
-      "title": "先看风格，再做整片",
+      "title": "先看结构，再整理全文",
       "source_effect": "三张候选透视卡同屏；B卡抬起/放大、其他两卡退暗，黄色认可→红色退回修改→全卡恢复",
       "implementation": "galleryState",
       "entry": [
@@ -539,7 +539,7 @@
         4047
       ],
       "background": "room",
-      "title": "一条口播的三个步骤",
+      "title": "资料整理的三个步骤",
       "source_effect": "左条目剪好原片→确认分镜和风格→开始制作；右一键/成片分词及下划线建立",
       "implementation": "talkState",
       "entry": [
@@ -560,47 +560,43 @@
     "mint": "#9bd6c0"
   },
   "content": {
-    "total": 128,
-    "heading": "素材整理进度",
-    "counterSuffix": "项",
+    "total": 24,
+    "heading": "资料完成整理",
+    "counterSuffix": "份",
     "workflow": [
-      "01 · 读懂内容与字幕",
-      "02 · 标素材和修改",
-      "03 · 开始制作"
+      "01 · 读取资料",
+      "02 · 核对记录",
+      "03 · 输出清单"
     ],
     "skills": [
-      "HyperFrames",
-      "Remotion",
-      "aipacking"
+      "资料读取",
+      "结构整理",
+      "版本检查"
     ],
-    "prompt": "安装并调用这个skill：aipacking。为这段口播做视频剪辑包装。先读字幕文件，再决定真人、图解、对比和真实证据各在何处出现。先给5–8秒样片。字幕单行、下方居中；辅助画面不挡人物和关键信息。确认样片后再完成整片，并保存可复用规则。",
+    "prompt": "先读材料和来源，再给出记录结构。区分事实、推断和待查问题。确认一页示例后，再按同样格式处理其余材料。保留每条结论对应的证据位置。",
     "shotRows": [
       [
         "00:00",
-        "片头打开作品封面",
-        "八张作品截图"
+        "问题与材料",
+        "来源清单"
       ],
       [
         "00:36",
-        "识别字幕和校对",
-        "剪映操作示意"
+        "整理与核对",
+        "逐项检查"
       ],
       [
         "01:48",
-        "先看风格预览",
-        "候选实例与确认"
+        "结果与复用",
+        "记录模板"
       ]
     ],
     "gallery": [
-      "A · 拼贴图排",
-      "B · 图标绕入",
-      "C · 模块游艺"
+      "A · 表格清单",
+      "B · 关系图解",
+      "C · 证据摘要"
     ],
-    "command": "按确认的风格，把这段口播做成完整视频。",
-    "headingWords": [
-      "素材",
-      "整理"
-    ]
+    "command": "按确认的结构，把这批资料整理成可复查的记录。"
   },
   "media": [
     {

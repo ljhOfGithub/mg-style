@@ -138,8 +138,8 @@
       "template_status": "SOURCE_ONLY_PACKAGED"
     },
     {
-      "id": "baiyu-mg-1",
-      "name": "白宇 MG 1",
+      "id": "nana-mg-2",
+      "name": "nana mg 2",
       "version": "1.0.0",
       "engine": "hyperframes",
       "distribution": "public-components",
@@ -147,7 +147,7 @@
       "scene_count": 33,
       "example_count": 2,
       "template_status": "REUSABLE_COMPONENTS_PACKAGED",
-      "path": "baiyu-mg-1",
+      "path": "nana-mg-2",
       "reference_url": "https://www.douyin.com/video/7708030800352740217"
     },
     {

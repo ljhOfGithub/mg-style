@@ -1,11 +1,11 @@
 {
-  "id": "baiyu-mg-1-confirmation",
+  "id": "nana-mg-2-original",
   "version": "1.0.0",
   "width": 1920,
   "height": 1080,
   "fps": 30,
-  "frames": 89,
-  "duration": 2.966666666666667,
+  "frames": 4047,
+  "duration": 134.9,
   "mode": "remix",
   "source": {
     "sha256": "20bb893278c2a30b6205145487e42c47b80c4d8bfe72a45781d16b5ad5029a13",
@@ -622,7 +622,7 @@
     "逐元素进出轨保留，新增收入开场已移除。"
   ],
   "status": "PUBLIC_REUSABLE_TEMPLATE",
-  "outputFrames": 89,
+  "outputFrames": 4047,
   "effects": {
     "handoffParticles": 3072
   },
@@ -630,9 +630,5 @@
     "source": "user-voice",
     "referenceAuthorAudioAllowed": false,
     "naturalSpeed": true
-  },
-  "component": {
-    "scene": "confirmation",
-    "sourceStart": 3523
   }
 }
