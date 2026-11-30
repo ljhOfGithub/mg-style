@@ -24,4 +24,4 @@ function scan(d){for(const x of fs.readdirSync(d,{withFileTypes:true})){
   const t=fs.readFileSync(p,'utf8');if(t.includes(['/','Users','/'].join(''))||t.includes('codex'+':'+'//'))throw Error('发现本机私有路径：'+p);
  }
 }}
-scan(root);console.log(JSON.stringify({status:'PASS_PUBLIC_TEMPLATE',components:33,tests:30,addedOpening:false,privateAudioIncluded:false}));
+scan(root);console.log(JSON.stringify({status:'PASS_PUBLIC_TEMPLATE',components:33,tests:31,addedOpening:false,privateAudioIncluded:false}));
