@@ -1,0 +1,638 @@
+{
+  "id": "baiyu-mg-1-handoff",
+  "version": "1.0.0",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 129,
+  "duration": 4.3,
+  "mode": "remix",
+  "source": {
+    "sha256": "20bb893278c2a30b6205145487e42c47b80c4d8bfe72a45781d16b5ad5029a13",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 4047,
+    "duration": 134.9,
+    "url": "https://www.douyin.com/video/7708030800352740217",
+    "short_url": "https://v.douyin.com/QUEbRfVFcfI/",
+    "local_media_included": false
+  },
+  "actor": "assets/template-placeholder.svg",
+  "scenes": [
+    {
+      "id": "poster",
+      "frames": [
+        0,
+        84
+      ],
+      "background": "purple",
+      "title": "百万播放",
+      "source_effect": "八张作品卡从两侧建立、透视分层；标题按词出现，数字从0增长至138.8万",
+      "implementation": "posterState",
+      "entry": [
+        0,
+        12
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "title",
+      "frames": [
+        84,
+        102
+      ],
+      "background": "purple",
+      "title": "AI 自动剪辑",
+      "source_effect": "倾斜深色标题板建立，右侧自有角色槽",
+      "implementation": "titleState",
+      "entry": [
+        84,
+        96
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "intro-talk",
+      "frames": [
+        102,
+        168
+      ],
+      "background": "room",
+      "title": "保姆级教程",
+      "source_effect": "人物主镜头；左侧短条上下两层建立后退场",
+      "implementation": "talkState",
+      "entry": [
+        102,
+        114
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "workbench",
+      "frames": [
+        168,
+        219
+      ],
+      "background": "purple",
+      "title": "不用工作台",
+      "source_effect": "左示意编辑窗、右人物画框；窗口内斜线/推移示意",
+      "implementation": "windowState",
+      "entry": [
+        168,
+        180
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "send",
+      "frames": [
+        219,
+        254
+      ],
+      "background": "purple",
+      "title": "一键出成片",
+      "source_effect": "对话输入逐字建立；发送按钮突出，随后切结果",
+      "implementation": "typeState",
+      "entry": [
+        216,
+        228
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "preview",
+      "frames": [
+        254,
+        310
+      ],
+      "background": "purple",
+      "title": "成片预览",
+      "source_effect": "在独立播放器框中复述已完成的作品卡组合；内部时间另起",
+      "implementation": "previewState",
+      "entry": [
+        249,
+        261
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "documents",
+      "frames": [
+        310,
+        493
+      ],
+      "background": "purple",
+      "title": "两份资料，一份文档",
+      "source_effect": "奶白工作流卡先居中，横移至左；右技能卡自画外进入并透视摆正；底部两条说明后建立",
+      "implementation": "documentState",
+      "entry": [
+        312,
+        324
+      ],
+      "chapter": 0
+    },
+    {
+      "id": "chapter",
+      "frames": [
+        493,
+        538
+      ],
+      "background": "cream",
+      "title": "先做初剪",
+      "source_effect": "先/做/初剪按词建立，先有间距再收拢",
+      "implementation": "typeState",
+      "entry": [
+        493,
+        505
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "rough-talk",
+      "frames": [
+        538,
+        623
+      ],
+      "background": "room",
+      "title": "剪气口",
+      "source_effect": "剪气口先建立、调色修脸次之，右侧补短句",
+      "implementation": "talkState",
+      "entry": [
+        538,
+        550
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "pause",
+      "frames": [
+        623,
+        797
+      ],
+      "background": "room",
+      "title": "先听停顿",
+      "source_effect": "左侧留白/太紧两块先后出现，静态主观听感对照；不是音频试听任务",
+      "implementation": "pauseState",
+      "entry": [
+        623,
+        635
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "compare",
+      "frames": [
+        797,
+        972
+      ],
+      "background": "purple",
+      "title": "原片与调色示意",
+      "source_effect": "同一主镜头拆左右窗口，右窗由遮罩/透明建立；下方标签先后推进，保留自身比例",
+      "implementation": "compareState",
+      "entry": [
+        797,
+        809
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "selfcut",
+      "frames": [
+        972,
+        1104
+      ],
+      "background": "room",
+      "title": "自己先粗剪",
+      "source_effect": "自己→先粗剪分层建立并附字幕说明",
+      "implementation": "talkState",
+      "entry": [
+        972,
+        984
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "editor",
+      "frames": [
+        1104,
+        1296
+      ],
+      "background": "purple",
+      "title": "把剪画面和字幕拆开",
+      "source_effect": "原片明确为操作路径示意：编辑窗推近/回落，播放头与指针移动，按钮识别后文字行出现，字幕轨建立并移出预览",
+      "implementation": "editorState",
+      "entry": [
+        1104,
+        1116
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "clean",
+      "frames": [
+        1296,
+        1450
+      ],
+      "background": "purple",
+      "title": "干净初剪原片",
+      "source_effect": "大主镜头保持清晰，左下干净初剪与不到5分钟依次建立",
+      "implementation": "cleanState",
+      "entry": [
+        1296,
+        1308
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "export-intro",
+      "frames": [
+        1450,
+        1511
+      ],
+      "background": "cream",
+      "title": "字幕另存为 SRT",
+      "source_effect": "大主镜头落入深色画框，底部说明建立",
+      "implementation": "exportState",
+      "entry": [
+        1450,
+        1462
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "outputs",
+      "frames": [
+        1511,
+        1576
+      ],
+      "background": "teal",
+      "title": "两份输出",
+      "source_effect": "主镜头左窗、右侧双行标题先后建立",
+      "implementation": "exportState",
+      "entry": [
+        1511,
+        1523
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "mp4-srt",
+      "frames": [
+        1576,
+        1749
+      ],
+      "background": "teal",
+      "title": "MP4 与 SRT 字幕时间轴",
+      "source_effect": "画面窗先退白再以透视角重建MP4；SRT卡从右入；MP4退白后SRT和时码移位",
+      "implementation": "exportState",
+      "entry": [
+        1576,
+        1588
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "orbit",
+      "frames": [
+        1749,
+        1896
+      ],
+      "background": "purple",
+      "title": "三个 Skill 就绪",
+      "source_effect": "六个卡片围绕中心公转、透视保持正向；向中心聚合并透明，变为安装成功标识",
+      "implementation": "orbitState",
+      "entry": [
+        1749,
+        1761
+      ],
+      "chapter": 2
+    },
+    {
+      "id": "prompt",
+      "frames": [
+        1896,
+        2076
+      ],
+      "background": "cream",
+      "title": "工作流提示词",
+      "source_effect": "左右文档与提示词大气泡；工作流行框选/下划线推进，最后正文局部模糊退场",
+      "implementation": "promptState",
+      "entry": [
+        1896,
+        1908
+      ],
+      "chapter": 2
+    },
+    {
+      "id": "handoff",
+      "frames": [
+        2076,
+        2205
+      ],
+      "background": "black",
+      "title": "把文件交给 Agent",
+      "source_effect": "竖视频与SRT纸页以前后透视叠放，左侧状态词轮换；接收后变为附件徽标，再以粒子点阵交接补充图",
+      "implementation": "handoffState",
+      "entry": [
+        2076,
+        2088
+      ],
+      "chapter": 2
+    },
+    {
+      "id": "received",
+      "frames": [
+        2205,
+        2256
+      ],
+      "background": "blue",
+      "title": "素材如何交给 Agent",
+      "source_effect": "三条曲线连接输入和接收面板，状态行变分镜卡",
+      "implementation": "receivedState",
+      "entry": [
+        2205,
+        2217
+      ],
+      "chapter": 2
+    },
+    {
+      "id": "storyboard",
+      "frames": [
+        2256,
+        2532
+      ],
+      "background": "cream",
+      "title": "这句口播，配哪一个镜头？",
+      "source_effect": "表格逐行建立，右预览按段切换；下方命令条逐字输入，两次反馈与对应行/关键帧联动",
+      "implementation": "storyboardState",
+      "entry": [
+        2256,
+        2268
+      ],
+      "chapter": 2
+    },
+    {
+      "id": "boards",
+      "frames": [
+        2532,
+        2682
+      ],
+      "background": "black",
+      "title": "分镜与关键帧交接",
+      "source_effect": "分镜表近景→三种风格关键帧近景；以黑底技术框承接",
+      "implementation": "boardsState",
+      "entry": [
+        2532,
+        2544
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "pipeline",
+      "frames": [
+        2682,
+        2868
+      ],
+      "background": "black",
+      "title": "Remotion + aipacking",
+      "source_effect": "环线渐绘，四节点分镜/素材/字幕/渲染依次建立，发光束沿环运动，缩略素材加入，右说明分层出现",
+      "implementation": "pipelineState",
+      "entry": [
+        2682,
+        2694
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "rework",
+      "frames": [
+        2868,
+        3093
+      ],
+      "background": "black",
+      "title": "风格重做？",
+      "source_effect": "曲线路径逐步绘制→先确认提醒→粒子云散聚→红叉→金色直线快速通向文件，成片标题由模糊转清晰",
+      "implementation": "reworkState",
+      "entry": [
+        2868,
+        2880
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "cost",
+      "frames": [
+        3093,
+        3234
+      ],
+      "background": "purple",
+      "title": "推翻重渲染",
+      "source_effect": "左侧标题先后改时间+Token、先确认风格；右人物窗，绿线绘至上扬端点",
+      "implementation": "costState",
+      "entry": [
+        3093,
+        3105
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "wall",
+      "frames": [
+        3234,
+        3295
+      ],
+      "background": "black",
+      "title": "先看风格预览",
+      "source_effect": "三种案例卡组成曲面透视墙，左右视差横移，逐排错位，不是整幅截图平移",
+      "implementation": "wallState",
+      "entry": [
+        3234,
+        3246
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "gallery",
+      "frames": [
+        3295,
+        3437
+      ],
+      "background": "cream",
+      "title": "先看风格，再做整片",
+      "source_effect": "三张候选透视卡同屏；B卡抬起/放大、其他两卡退暗，黄色认可→红色退回修改→全卡恢复",
+      "implementation": "galleryState",
+      "entry": [
+        3295,
+        3307
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "reference",
+      "frames": [
+        3437,
+        3523
+      ],
+      "background": "purple",
+      "title": "把对标视频拖进去",
+      "source_effect": "左风格卡、右标题；源段无可见鼠标拖拽，不另补拖动动作",
+      "implementation": "referenceState",
+      "entry": [
+        3437,
+        3449
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "confirmation",
+      "frames": [
+        3523,
+        3612
+      ],
+      "background": "purple",
+      "title": "先确认，才开始制作",
+      "source_effect": "左参考卡缩小；右等待确认→已确认→制作中→开始整条视频，按源阶段反馈",
+      "implementation": "confirmationState",
+      "entry": [
+        3523,
+        3535
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "wait",
+      "frames": [
+        3612,
+        3699
+      ],
+      "background": "blue",
+      "title": "开始制作后，等待出片",
+      "source_effect": "左侧主镜头/1分钟口播标签，右侧短句建立",
+      "implementation": "waitState",
+      "entry": [
+        3612,
+        3624
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "terminal",
+      "frames": [
+        3699,
+        3823
+      ],
+      "background": "blue",
+      "title": "约 10 分钟",
+      "source_effect": "真实静态Codex终端截图由右侧局部建立，随后移至左并放大；右侧历史用时说明建立",
+      "implementation": "terminalState",
+      "entry": [
+        3699,
+        3711
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "closing",
+      "frames": [
+        3823,
+        4047
+      ],
+      "background": "room",
+      "title": "一条口播的三个步骤",
+      "source_effect": "左条目剪好原片→确认分镜和风格→开始制作；右一键/成片分词及下划线建立",
+      "implementation": "talkState",
+      "entry": [
+        3823,
+        3835
+      ],
+      "chapter": 3
+    }
+  ],
+  "captions": [],
+  "palette": {
+    "purple": "#20132e",
+    "teal": "#123933",
+    "cream": "#f5edcf",
+    "blue": "#142d3b",
+    "black": "#040b08",
+    "gold": "#efd18a",
+    "mint": "#9bd6c0"
+  },
+  "content": {
+    "total": 128,
+    "heading": "素材整理进度",
+    "counterSuffix": "项",
+    "workflow": [
+      "01 · 读懂内容与字幕",
+      "02 · 标素材和修改",
+      "03 · 开始制作"
+    ],
+    "skills": [
+      "HyperFrames",
+      "Remotion",
+      "aipacking"
+    ],
+    "prompt": "安装并调用这个skill：aipacking。为这段口播做视频剪辑包装。先读字幕文件，再决定真人、图解、对比和真实证据各在何处出现。先给5–8秒样片。字幕单行、下方居中；辅助画面不挡人物和关键信息。确认样片后再完成整片，并保存可复用规则。",
+    "shotRows": [
+      [
+        "00:00",
+        "片头打开作品封面",
+        "八张作品截图"
+      ],
+      [
+        "00:36",
+        "识别字幕和校对",
+        "剪映操作示意"
+      ],
+      [
+        "01:48",
+        "先看风格预览",
+        "候选实例与确认"
+      ]
+    ],
+    "gallery": [
+      "A · 拼贴图排",
+      "B · 图标绕入",
+      "C · 模块游艺"
+    ],
+    "command": "按确认的风格，把这段口播做成完整视频。",
+    "headingWords": [
+      "素材",
+      "整理"
+    ]
+  },
+  "media": [
+    {
+      "id": "codex-terminal",
+      "kind": "image",
+      "file": "template-placeholder.svg",
+      "sourceFrame": 3795,
+      "crop": [
+        254,
+        313,
+        1074,
+        829
+      ],
+      "source_content": "只保留原模板槽位来源映射；本包无截图，默认remix分支为代码文档占位"
+    }
+  ],
+  "notes": [
+    "公开可复用模板；默认使用代码占位素材，无个人旁白或参考原片。",
+    "逐元素进出轨保留，新增收入开场已移除。"
+  ],
+  "status": "PUBLIC_REUSABLE_TEMPLATE",
+  "outputFrames": 129,
+  "effects": {
+    "handoffParticles": 3072
+  },
+  "narrationPolicy": {
+    "source": "user-voice",
+    "referenceAuthorAudioAllowed": false,
+    "naturalSpeed": true
+  },
+  "component": {
+    "scene": "handoff",
+    "sourceStart": 2076
+  }
+}

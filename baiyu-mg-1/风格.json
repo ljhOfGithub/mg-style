@@ -1,0 +1,34 @@
+{
+  "format": "personal-mg-style@1",
+  "id": "baiyu-mg-1",
+  "name": "白宇 MG 1",
+  "version": "1.0.0",
+  "engine": "hyperframes",
+  "distribution": "public-components",
+  "project_type": "frame-function-components",
+  "project": ".",
+  "component_library": "src",
+  "component_catalog": "components.json",
+  "component_count": 33,
+  "element_binding_count": 339,
+  "scene_count": 33,
+  "example_count": 2,
+  "default_config": "config/components/orbit.json",
+  "verify_command": [
+    "node",
+    "tools/verify.mjs"
+  ],
+  "template_status": "REUSABLE_COMPONENTS_PACKAGED",
+  "render_status": "poster和orbit公开通用配置已由Hyperframes实际渲染，无声；其他组件沿用已渲染的逐元素源码，本次未逐个重渲染。",
+  "reference_source": {
+    "platform": "douyin",
+    "url": "https://www.douyin.com/video/7708030800352740217",
+    "share_url": "https://v.douyin.com/QUEbRfVFcfI/",
+    "video_id": "7708030800352740217",
+    "author": "港大白宇讲 AI",
+    "verification": "沿用本片既有作者来源记录；正式链接、原片SHA与33段事件映射保持一致，本次没有重新核验作者账号。",
+    "rights": "来源链接仅说明可见动作分析依据，不授予原片、原声、人物或第三方案例素材的再分发权。"
+  },
+  "public_audio_assets": [],
+  "preview_manifest": "verification/previews.json"
+}

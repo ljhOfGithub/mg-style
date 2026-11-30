@@ -1,0 +1,398 @@
+[
+  {
+    "id": "poster",
+    "sourceFrames": [
+      0,
+      84
+    ],
+    "duration": 2.8,
+    "source_effect": "八张作品卡从两侧建立、透视分层；标题按词出现，数字从0增长至138.8万",
+    "method": "posterState",
+    "project": "builds/components/poster",
+    "build": "node tools/export-component.mjs poster"
+  },
+  {
+    "id": "title",
+    "sourceFrames": [
+      84,
+      102
+    ],
+    "duration": 0.6,
+    "source_effect": "倾斜深色标题板建立，右侧自有角色槽",
+    "method": "titleState",
+    "project": "builds/components/title",
+    "build": "node tools/export-component.mjs title"
+  },
+  {
+    "id": "intro-talk",
+    "sourceFrames": [
+      102,
+      168
+    ],
+    "duration": 2.2,
+    "source_effect": "人物主镜头；左侧短条上下两层建立后退场",
+    "method": "talkState",
+    "project": "builds/components/intro-talk",
+    "build": "node tools/export-component.mjs intro-talk"
+  },
+  {
+    "id": "workbench",
+    "sourceFrames": [
+      168,
+      219
+    ],
+    "duration": 1.7,
+    "source_effect": "左示意编辑窗、右人物画框；窗口内斜线/推移示意",
+    "method": "windowState",
+    "project": "builds/components/workbench",
+    "build": "node tools/export-component.mjs workbench"
+  },
+  {
+    "id": "send",
+    "sourceFrames": [
+      219,
+      254
+    ],
+    "duration": 1.1666666666666667,
+    "source_effect": "对话输入逐字建立；发送按钮突出，随后切结果",
+    "method": "typeState",
+    "project": "builds/components/send",
+    "build": "node tools/export-component.mjs send"
+  },
+  {
+    "id": "preview",
+    "sourceFrames": [
+      254,
+      310
+    ],
+    "duration": 1.8666666666666667,
+    "source_effect": "在独立播放器框中复述已完成的作品卡组合；内部时间另起",
+    "method": "previewState",
+    "project": "builds/components/preview",
+    "build": "node tools/export-component.mjs preview"
+  },
+  {
+    "id": "documents",
+    "sourceFrames": [
+      310,
+      493
+    ],
+    "duration": 6.1,
+    "source_effect": "奶白工作流卡先居中，横移至左；右技能卡自画外进入并透视摆正；底部两条说明后建立",
+    "method": "documentState",
+    "project": "builds/components/documents",
+    "build": "node tools/export-component.mjs documents"
+  },
+  {
+    "id": "chapter",
+    "sourceFrames": [
+      493,
+      538
+    ],
+    "duration": 1.5,
+    "source_effect": "先/做/初剪按词建立，先有间距再收拢",
+    "method": "typeState",
+    "project": "builds/components/chapter",
+    "build": "node tools/export-component.mjs chapter"
+  },
+  {
+    "id": "rough-talk",
+    "sourceFrames": [
+      538,
+      623
+    ],
+    "duration": 2.8333333333333335,
+    "source_effect": "剪气口先建立、调色修脸次之，右侧补短句",
+    "method": "talkState",
+    "project": "builds/components/rough-talk",
+    "build": "node tools/export-component.mjs rough-talk"
+  },
+  {
+    "id": "pause",
+    "sourceFrames": [
+      623,
+      797
+    ],
+    "duration": 5.8,
+    "source_effect": "左侧留白/太紧两块先后出现，静态主观听感对照；不是音频试听任务",
+    "method": "pauseState",
+    "project": "builds/components/pause",
+    "build": "node tools/export-component.mjs pause"
+  },
+  {
+    "id": "compare",
+    "sourceFrames": [
+      797,
+      972
+    ],
+    "duration": 5.833333333333333,
+    "source_effect": "同一主镜头拆左右窗口，右窗由遮罩/透明建立；下方标签先后推进，保留自身比例",
+    "method": "compareState",
+    "project": "builds/components/compare",
+    "build": "node tools/export-component.mjs compare"
+  },
+  {
+    "id": "selfcut",
+    "sourceFrames": [
+      972,
+      1104
+    ],
+    "duration": 4.4,
+    "source_effect": "自己→先粗剪分层建立并附字幕说明",
+    "method": "talkState",
+    "project": "builds/components/selfcut",
+    "build": "node tools/export-component.mjs selfcut"
+  },
+  {
+    "id": "editor",
+    "sourceFrames": [
+      1104,
+      1296
+    ],
+    "duration": 6.4,
+    "source_effect": "原片明确为操作路径示意：编辑窗推近/回落，播放头与指针移动，按钮识别后文字行出现，字幕轨建立并移出预览",
+    "method": "editorState",
+    "project": "builds/components/editor",
+    "build": "node tools/export-component.mjs editor"
+  },
+  {
+    "id": "clean",
+    "sourceFrames": [
+      1296,
+      1450
+    ],
+    "duration": 5.133333333333334,
+    "source_effect": "大主镜头保持清晰，左下干净初剪与不到5分钟依次建立",
+    "method": "cleanState",
+    "project": "builds/components/clean",
+    "build": "node tools/export-component.mjs clean"
+  },
+  {
+    "id": "export-intro",
+    "sourceFrames": [
+      1450,
+      1511
+    ],
+    "duration": 2.033333333333333,
+    "source_effect": "大主镜头落入深色画框，底部说明建立",
+    "method": "exportState",
+    "project": "builds/components/export-intro",
+    "build": "node tools/export-component.mjs export-intro"
+  },
+  {
+    "id": "outputs",
+    "sourceFrames": [
+      1511,
+      1576
+    ],
+    "duration": 2.1666666666666665,
+    "source_effect": "主镜头左窗、右侧双行标题先后建立",
+    "method": "exportState",
+    "project": "builds/components/outputs",
+    "build": "node tools/export-component.mjs outputs"
+  },
+  {
+    "id": "mp4-srt",
+    "sourceFrames": [
+      1576,
+      1749
+    ],
+    "duration": 5.766666666666667,
+    "source_effect": "画面窗先退白再以透视角重建MP4；SRT卡从右入；MP4退白后SRT和时码移位",
+    "method": "exportState",
+    "project": "builds/components/mp4-srt",
+    "build": "node tools/export-component.mjs mp4-srt"
+  },
+  {
+    "id": "orbit",
+    "sourceFrames": [
+      1749,
+      1896
+    ],
+    "duration": 4.9,
+    "source_effect": "六个卡片围绕中心公转、透视保持正向；向中心聚合并透明，变为安装成功标识",
+    "method": "orbitState",
+    "project": "builds/components/orbit",
+    "build": "node tools/export-component.mjs orbit"
+  },
+  {
+    "id": "prompt",
+    "sourceFrames": [
+      1896,
+      2076
+    ],
+    "duration": 6.0,
+    "source_effect": "左右文档与提示词大气泡；工作流行框选/下划线推进，最后正文局部模糊退场",
+    "method": "promptState",
+    "project": "builds/components/prompt",
+    "build": "node tools/export-component.mjs prompt"
+  },
+  {
+    "id": "handoff",
+    "sourceFrames": [
+      2076,
+      2205
+    ],
+    "duration": 4.3,
+    "source_effect": "竖视频与SRT纸页以前后透视叠放，左侧状态词轮换；接收后变为附件徽标，再以粒子点阵交接补充图",
+    "method": "handoffState",
+    "project": "builds/components/handoff",
+    "build": "node tools/export-component.mjs handoff"
+  },
+  {
+    "id": "received",
+    "sourceFrames": [
+      2205,
+      2256
+    ],
+    "duration": 1.7,
+    "source_effect": "三条曲线连接输入和接收面板，状态行变分镜卡",
+    "method": "receivedState",
+    "project": "builds/components/received",
+    "build": "node tools/export-component.mjs received"
+  },
+  {
+    "id": "storyboard",
+    "sourceFrames": [
+      2256,
+      2532
+    ],
+    "duration": 9.2,
+    "source_effect": "表格逐行建立，右预览按段切换；下方命令条逐字输入，两次反馈与对应行/关键帧联动",
+    "method": "storyboardState",
+    "project": "builds/components/storyboard",
+    "build": "node tools/export-component.mjs storyboard"
+  },
+  {
+    "id": "boards",
+    "sourceFrames": [
+      2532,
+      2682
+    ],
+    "duration": 5.0,
+    "source_effect": "分镜表近景→三种风格关键帧近景；以黑底技术框承接",
+    "method": "boardsState",
+    "project": "builds/components/boards",
+    "build": "node tools/export-component.mjs boards"
+  },
+  {
+    "id": "pipeline",
+    "sourceFrames": [
+      2682,
+      2868
+    ],
+    "duration": 6.2,
+    "source_effect": "环线渐绘，四节点分镜/素材/字幕/渲染依次建立，发光束沿环运动，缩略素材加入，右说明分层出现",
+    "method": "pipelineState",
+    "project": "builds/components/pipeline",
+    "build": "node tools/export-component.mjs pipeline"
+  },
+  {
+    "id": "rework",
+    "sourceFrames": [
+      2868,
+      3093
+    ],
+    "duration": 7.5,
+    "source_effect": "曲线路径逐步绘制→先确认提醒→粒子云散聚→红叉→金色直线快速通向文件，成片标题由模糊转清晰",
+    "method": "reworkState",
+    "project": "builds/components/rework",
+    "build": "node tools/export-component.mjs rework"
+  },
+  {
+    "id": "cost",
+    "sourceFrames": [
+      3093,
+      3234
+    ],
+    "duration": 4.7,
+    "source_effect": "左侧标题先后改时间+Token、先确认风格；右人物窗，绿线绘至上扬端点",
+    "method": "costState",
+    "project": "builds/components/cost",
+    "build": "node tools/export-component.mjs cost"
+  },
+  {
+    "id": "wall",
+    "sourceFrames": [
+      3234,
+      3295
+    ],
+    "duration": 2.033333333333333,
+    "source_effect": "三种案例卡组成曲面透视墙，左右视差横移，逐排错位，不是整幅截图平移",
+    "method": "wallState",
+    "project": "builds/components/wall",
+    "build": "node tools/export-component.mjs wall"
+  },
+  {
+    "id": "gallery",
+    "sourceFrames": [
+      3295,
+      3437
+    ],
+    "duration": 4.733333333333333,
+    "source_effect": "三张候选透视卡同屏；B卡抬起/放大、其他两卡退暗，黄色认可→红色退回修改→全卡恢复",
+    "method": "galleryState",
+    "project": "builds/components/gallery",
+    "build": "node tools/export-component.mjs gallery"
+  },
+  {
+    "id": "reference",
+    "sourceFrames": [
+      3437,
+      3523
+    ],
+    "duration": 2.8666666666666667,
+    "source_effect": "左风格卡、右标题；源段无可见鼠标拖拽，不另补拖动动作",
+    "method": "referenceState",
+    "project": "builds/components/reference",
+    "build": "node tools/export-component.mjs reference"
+  },
+  {
+    "id": "confirmation",
+    "sourceFrames": [
+      3523,
+      3612
+    ],
+    "duration": 2.966666666666667,
+    "source_effect": "左参考卡缩小；右等待确认→已确认→制作中→开始整条视频，按源阶段反馈",
+    "method": "confirmationState",
+    "project": "builds/components/confirmation",
+    "build": "node tools/export-component.mjs confirmation"
+  },
+  {
+    "id": "wait",
+    "sourceFrames": [
+      3612,
+      3699
+    ],
+    "duration": 2.9,
+    "source_effect": "左侧主镜头/1分钟口播标签，右侧短句建立",
+    "method": "waitState",
+    "project": "builds/components/wait",
+    "build": "node tools/export-component.mjs wait"
+  },
+  {
+    "id": "terminal",
+    "sourceFrames": [
+      3699,
+      3823
+    ],
+    "duration": 4.133333333333334,
+    "source_effect": "真实静态Codex终端截图由右侧局部建立，随后移至左并放大；右侧历史用时说明建立",
+    "method": "terminalState",
+    "project": "builds/components/terminal",
+    "build": "node tools/export-component.mjs terminal"
+  },
+  {
+    "id": "closing",
+    "sourceFrames": [
+      3823,
+      4047
+    ],
+    "duration": 7.466666666666667,
+    "source_effect": "左条目剪好原片→确认分镜和风格→开始制作；右一键/成片分词及下划线建立",
+    "method": "talkState",
+    "project": "builds/components/closing",
+    "build": "node tools/export-component.mjs closing"
+  }
+]
